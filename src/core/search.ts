@@ -23,6 +23,7 @@ export interface Hit {
 const FILLER = [
   '能不能带进美国', '能不能带去美国', '能带进美国吗', '能带去美国吗', '可以带进美国吗', '可以带去美国吗',
   '能不能带', '可以带吗', '能带吗', '让带吗', '带进美国', '带去美国', '入境美国', '美国入境', '美国海关', '海关', '入境', '美国', '过海关',
+  'what about', 'how about', 'is it ok to bring', 'is it okay to bring', 'am i allowed to bring', 'can i take', 'can i carry',
   'can i bring', 'can you bring', 'into the us', 'into us', 'to the us', 'to us', 'through customs', 'customs', 'allowed',
   'puis-je apporter', 'peut-on apporter', 'puis je apporter', 'aux etats-unis', 'aux etats unis', 'aux usa', 'a la douane', 'douane', 'autorise',
   'puedo llevar', 'se puede llevar', 'a estados unidos', 'a los estados unidos', 'a ee.uu.', 'a eeuu', 'a usa', 'aduana', 'permitido',
@@ -38,6 +39,9 @@ const MODIFIERS = ['妈妈做的', '家里做的', '自己做的', '自家做的
 const TRAD = '餅饼麵面雞鸡鴨鸭魚鱼蝦虾臘腊腸肠醬酱蘿萝蔔卜薑姜蔥葱參参棗枣黃黄蓮莲銀银燒烧鹹咸葉叶豬猪乾干鮮鲜龍龙筍笋條条涼凉麥麦漿浆鹽盐紅红綠绿蘋苹種种魷鱿貝贝蠔蚝窩窝膠胶藥药頭头餃饺湯汤圓圆絲丝優优鳳凤糰团閘闸雜杂糧粮穀谷餡馅鬆松鍋锅餞饯凍冻熱热螄蛳牛牛滷卤糖糖際际國国葯药蟲虫雙双罐罐乳乳脫脱餐餐飯饭茶茶點点鬱郁貢贡橘橘醃腌燻熏蠶蚕蘇苏東东瑪玛';
 const TRAD_MAP = new Map<string, string>();
 for (let k = 0; k < TRAD.length; k += 2) TRAD_MAP.set(TRAD[k], TRAD[k + 1]);
+
+// Words too generic to match on their own ('food' must not fuzzy-match 'wood').
+const STOP = new Set(['food', 'foods', 'the', 'a', 'an', 'some', 'my', 'of', 'and', 'or', 'with', 'from', 'china', 'chinese', 'de', 'du', 'des', 'la', 'le', 'les', 'el', 'los', 'las', 'y', 'et', 'aliment', 'aliments', 'comida', 'alimento', 'alimentos']);
 
 const HAN = /\p{Script=Han}/u;
 
@@ -108,7 +112,7 @@ function scoreLatin(q: string, row: IndexRow): number {
     else if (q.length >= 3 && name.includes(q)) best = Math.max(best, 65);
     else {
       const words = name.split(/[^a-z']+/).filter(Boolean);
-      const qWords = q.split(' ').filter(Boolean);
+      const qWords = q.split(' ').filter((w) => w && !STOP.has(w));
       let matched = 0;
       for (const qw of qWords) {
         if (words.some((w) => w === qw || (qw.length >= 3 && w.startsWith(qw)) || (qw.length >= 4 && levenshtein(qw, w, 2) <= (qw.length >= 7 ? 2 : 1)))) matched++;

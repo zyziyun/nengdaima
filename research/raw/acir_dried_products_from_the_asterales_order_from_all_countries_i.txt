@@ -11,3 +11,77 @@ Import Requirements
 2 This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 319.56-3.
 
 Capture notes: Header lists genus Chrysanthemum; All Plant Parts Including Seed. Not a tea-specific document; no tea-specific doc was returned for Chrysanthemum morifolium. Region on document: All Countries (document was also returned by ACIR search with Country = China).
+
+Header (verbatim, captured 2026-12-08):
+Commodities:
+Arctium lappa
+Arnica
+Artemisia
+Artemisia dracunculus
+Artemisia vulgaris
+Calendula
+Campanula
+Campanula rapunculus
+Chrysanthemum
+Cichorium endivia
+Cichorium intybus
+Cirsium
+Codonopsis
+Codonopsis lanceolata
+Cynara cardunculus
+Doellingeria scabra
+Echinacea
+Glebionis coronaria
+Gundelia
+Gymnarrhena
+Helianthus
+Helianthus tuberosus
+Helichrysum
+Lactuca sativa
+Lobelia
+Matricaria
+Matricaria chamomilla
+Neurolaena
+Omalotheca
+Platycodon grandiflorus
+Porophyllum
+Pseudopodospermum hispanicum
+Santolina
+Saussurea
+Solidago
+Tagetes
+Tanacetum
+Taraxacum officinale
+Tithonia
+Common/Approved Name
+Aster Greens
+Belgian Endive
+Black Salsify
+Bonnet Bellflower
+Burdock
+Chamomile
+Chicory
+Chinese Bellflower
+Chrysanthemum Greens
+Dandelion Greens
+Edible Flowers
+Endive
+German Chamomile
+Globe Artichoke
+Jerusalem Artichoke
+Lettuce
+Mugwort
+Radicchio
+Rampion
+Sunflower
+Tarragon
+Port Groups:
+All Ports
+Plant Part:
+All Plant Parts Including Seed
+Processed State:
+Dried
+Intended Use:
+Not for Planting or Propagation
+Region:
+All Countries

@@ -11,3 +11,49 @@ Import Requirements
 2 This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 330.105
 
 Capture notes: Header lists Tremella fuciformis (also Ganoderma lucidum, Auricularia auricula). Region: All countries except Mexico. Doc 1 of the same series (shiitake, wood ear, Cordyceps militaris) has identical requirements.
+
+Header (verbatim, captured 2026-12-08):
+Commodities:
+Agaricus bitorquis
+Agaricus blazei
+Auricularia auricula
+Ganoderma lucidum
+Hypsizygus marmoreus
+Lyophyllum fumosum
+Morchella
+Phallus
+Pleurotus
+Rhizopogon aestivus
+Stropharia
+Tremella fuciformis
+Tuber borchii
+Tuber brumale
+Tuber canaliculatum
+Tuber indicum
+Tuber lyonii
+Tuber magnatum
+Tuber melanosporum
+Common/Approved Name
+Mushroom, Nonregulated
+Truffle, Nonregulated
+Synonym
+Tricholoma conglobatum
+Tuber aestivum
+Port Groups:
+All Ports
+Plant Part:
+All Plant Parts
+Processed State:
+Cooked
+Dried
+Fresh
+Fresh Cut
+Ground
+Juiced
+Juiced, Frozen
+Quick Frozen
+Sterilized
+Intended Use:
+Not for Planting or Propagation
+Region:
+All countries except Mexico

@@ -1,0 +1,10 @@
+---
+// Category icon from Lucide (ISC license), inlined at build time so it inherits the text color.
+import fs from 'node:fs';
+const { name, size = 24 } = Astro.props as { name: string; size?: number };
+const svg = fs.readFileSync(`node_modules/lucide-static/icons/${name}.svg`, 'utf8')
+  .replace(/<!--.*?-->/s, '')
+  .replace(/width="24"/, `width="${size}"`).replace(/height="24"/, `height="${size}"`)
+  .replace('<svg', '<svg aria-hidden="true" focusable="false"');
+---
+<span class="ci" set:html={svg} />

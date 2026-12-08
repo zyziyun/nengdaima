@@ -13,3 +13,75 @@ Import Requirements
 4 Dried Concoctions to be Boiled, including Leaves and Roots 4.1 Commercially Packaged (remaining lines not captured; page text truncated)
 
 Capture notes: Header lists genus Zanthoxylum. covers_china inferred: region is 'Citrus Peel Prohibited Countries', returned by ACIR search with Country=China. Whether whole Sichuan peppercorn husks count as 'peel' under item 2.3 is my reading, not stated for Zanthoxylum specifically. Item 4 text was cut off in my capture.
+
+Header (verbatim, captured 2026-12-08):
+Commodities:
+Murraya
+Skimmia
+Spathelia
+Spiranthera
+Stauranthus
+Swinglea
+Tetractomia
+Tetradium
+Thamnosma
+Ticorea
+Toddalia
+Toxosiphon
+Tractocopevodia
+Triphasia
+Vepris
+Wenzelia
+Zanthoxylum
+Zieria
+×Citremocitrus
+×Citrofortunella
+×Citromicrocitrus
+×Citroncirus
+×Coleara
+×Fortucitrocirus
+×Microcirus
+×Microcitronella
+×Microcitrus
+×Microfortunella
+×Poncirus
+Common/Approved Name
+(empty on the page)
+Port Groups:
+All Ports Except Guam
+Plant Part:
+Bark
+Flower
+Fruit
+Leaf (Leaves)
+Peel
+Root
+Processed State:
+Dried
+Fully Manufactured
+Ground
+Peeled or Shelled
+Intended Use:
+Not for Planting or Propagation
+Tea
+Pest:
+Tephritidae
+Xanthomonas axonopodis pv. citri
+Common/Approved Name
+Citrus Canker Disease
+Fruit Fly
+Synonym
+(empty on the page)
+Region:
+Citrus Peel Prohibited Countries
+Capture note: the Commodities list on the rendered page starts at Murraya; no genera before it were shown in the page text.
+
+Requirement 4 (verbatim):
+4 Dried Concoctions to be Boiled, including Leaves and Roots
+4.1 Commercially Packaged
+4.1.1 No permit is required for this commodity. Letter of No Permit Required is optional and may facilitate clearance of the commodity through the port of entry. To obtain a Letter of No Permit Required go to APHIS eFile and submit a PPQ587 application.
+4.1.2 This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 319.56-3.
+4.1.3 The commodity is admissible without further documentation if commercially packaged and ready to be boiled, steeped, or microwaved in liquid.
+4.2 Not Commercially Packaged or Intended for Processing into Tea or other Concoction
+4.2.1 Refer to the Related Document section for cooked citrus leaves and roots
+(As above, ACIR prints numbers with no space; one space was added after each number.)

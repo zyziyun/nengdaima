@@ -1,4 +1,5 @@
 ---
+import CatIcon from '../../components/CatIcon.astro';
 import Base from '../../layouts/Base.astro';
 import ItemCard from '../../components/ItemCard.astro';
 import Mark from '../../components/Mark.astro';
@@ -7,15 +8,15 @@ import AdSlot from '../../components/AdSlot.astro';
 import Report from '../../components/Report.astro';
 import { SITE } from '../../config/site';
 import { t, fmt, localePath, type Locale } from '../../core/i18n';
-import { ITEMS, CATEGORIES, bySlug, countIn } from '../../core/items';
-import { LABEL_KEYS, MARKS } from '../../core/labels';
+import { ITEMS, CATEGORIES, POPULAR, bySlug, countIn } from '../../core/items';
+import { LABEL_KEYS } from '../../core/labels';
 import { langPaths, splitAt } from '../../lib/paths';
 
 export const getStaticPaths = langPaths;
 const { locale } = Astro.props as { locale: Locale };
 const m = t(locale);
 const h = m.home;
-const popular = ['pork-floss', 'egg-yolk-mooncake', 'chinese-sausage', 'tea-leaves', 'dried-shiitake', 'instant-noodles', 'latiao', 'milk-powder', 'beef-jerky', 'red-dates', 'chenpi', 'fresh-fruit']
+const popular = POPULAR
   .map((s) => bySlug(s)!)
   .filter(Boolean);
 const jsonld = {
@@ -28,7 +29,7 @@ const jsonld = {
 };
 const [toolsA, toolsRest] = splitAt(h.missTools, 'acir');
 const [toolsB, toolsC] = splitAt(toolsRest, 'vs');
-const client = { locale, labels: Object.fromEntries(LABEL_KEYS.map((k) => [k, m.labels[k].full])), marks: MARKS, found: h.found, none: h.none, missLead: h.missLead };
+const client = { locale, labels: Object.fromEntries(LABEL_KEYS.map((k) => [k, m.labels[k].full])), found: h.found, none: h.none, missLead: h.missLead };
 ---
 <Base locale={locale} title={h.title} description={fmt(h.description, { n: ITEMS.length })} path="/" jsonld={jsonld}>
   <section class="hero">
@@ -50,6 +51,7 @@ const client = { locale, labels: Object.fromEntries(LABEL_KEYS.map((k) => [k, m.
 
   <p id="search-status" class="muted small" aria-live="polite"></p>
   <ul class="results" id="results" aria-label={h.resultsLabel}></ul>
+  <ItemCard locale={locale} template />
   <div id="no-result" class="empty" hidden>
     <p><span class="badge unknown">{m.labels.unknown.full}</span></p>
     <p id="miss-lead"></p>
@@ -74,7 +76,7 @@ const client = { locale, labels: Object.fromEntries(LABEL_KEYS.map((k) => [k, m.
     <h2>{h.browse}</h2>
     <ul class="cats">
       {CATEGORIES.map((c) => (
-        <li><a href={localePath(locale, `/c/${c.key}/`)}><span class="ic" aria-hidden="true">{c.icon}</span><span><span class="n">{m.cats[c.key as keyof typeof m.cats]}</span><span class="c">{fmt(h.count, { n: countIn(c.key) })}</span></span></a></li>
+        <li><a href={localePath(locale, `/c/${c.key}/`)}><span class="ic"><CatIcon name={c.icon} size={26} /></span><span><span class="n">{m.cats[c.key as keyof typeof m.cats]}</span><span class="c">{fmt(h.count, { n: countIn(c.key) })}</span></span></a></li>
       ))}
     </ul>
   </div>
@@ -87,7 +89,9 @@ const client = { locale, labels: Object.fromEntries(LABEL_KEYS.map((k) => [k, m.
 <script>
   import { search, type IndexRow } from '../../core/search';
   import { fmt } from '../../core/i18n';
-  const C = JSON.parse(document.getElementById('home-i18n')!.textContent!) as { locale: string; labels: Record<string, string>; marks: Record<string, string>; found: string; none: string; missLead: string };
+  import { fillCard } from '../../lib/card';
+  import type { Label } from '../../core/labels';
+  const C = JSON.parse(document.getElementById('home-i18n')!.textContent!) as { locale: string; labels: Record<string, string>; found: string; none: string; missLead: string };
   const input = document.getElementById('q') as HTMLInputElement;
   const clear = document.querySelector('.search .clear') as HTMLButtonElement;
   const list = document.getElementById('results')!;
@@ -100,15 +104,15 @@ const client = { locale, labels: Object.fromEntries(LABEL_KEYS.map((k) => [k, m.
   let timer = 0;
   let lastLogged = '';
   const mobile = () => window.matchMedia('(max-width: 1023px)').matches;
-  const altLang = C.locale === 'zh' ? 'en' : 'zh-CN';
 
   const load = () => (loading ??= fetch(`/search/${C.locale}.json`).then((r) => r.json()).then((d) => (index = d)));
-  const esc = (s: string) => s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!);
+  const tpl = document.getElementById('card-tpl') as HTMLTemplateElement;
   const row = (r: IndexRow) =>
-    `<li class="result"><span class="mark ${r.l}" aria-hidden="true">${C.marks[r.l]}</span><div class="head"><a class="title" href="/${C.locale}/item/${r.s}/">${esc(r.d ?? r.z)}</a><span class="en" lang="${altLang}">${esc(C.locale === 'zh' ? r.e : r.z)}</span></div><span class="badge ${r.l}">${esc(C.labels[r.l])}</span>${r.w ? `<p class="why">${esc(r.w)}</p>` : ''}</li>`;
+    fillCard(tpl, C.locale, { slug: r.s, label: r.l as Label, name: r.d ?? r.z, alt: C.locale === 'zh' ? r.e : r.z, badge: C.labels[r.l], why: r.w });
 
   async function run(q: string, push = true) {
     clear.hidden = !q;
+    document.body.classList.toggle('searching', !!q.trim());
     const url = new URL(location.href);
     if (q) url.searchParams.set('q', q); else url.searchParams.delete('q');
     if (push) history.replaceState(null, '', url);
@@ -130,7 +134,7 @@ const client = { locale, labels: Object.fromEntries(LABEL_KEYS.map((k) => [k, m.
     } else {
       none.hidden = true;
       status.textContent = fmt(C.found, { n: hits.length });
-      list.innerHTML = hits.map((h) => row(h.row)).join('');
+      list.replaceChildren(...hits.map((h) => row(h.row)));
     }
     const w = window as unknown as { plausible?: (n: string, o?: object) => void };
     clearTimeout(timer);

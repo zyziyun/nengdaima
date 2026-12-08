@@ -11,3 +11,54 @@ Import Requirements
 2 This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 319.56-3.
 
 Capture notes: Header lists Ziziphus and Ziziphus jujuba; All Plant Parts Including Seed; Not for Planting or Propagation. Region on document: All Countries (document was also returned by ACIR search with Country = China).
+
+Header (verbatim, captured 2026-12-08):
+Commodities:
+Celtis
+Chaenomeles
+Elatostema
+Helinus
+Lonicera caerulea
+Physocarpus
+Potentilla
+Pyrus
+Pyrus communis
+Pyrus pyrifolia var. culta
+Pyrus ×bretschneideri
+Rhamnus
+Ribes
+Ribes uva-crispa
+Rosa
+Rubus
+Rubus glaucus
+Rubus idaeus
+Rubus × loganobaccus
+Sibbaldia
+Treculia
+Urtica
+Ziziphus
+Ziziphus jujuba
+Common/Approved Name
+Blackberry
+Boysenberry
+Cherry
+Currant
+Fragrant Pear
+Gooseberry
+Haskap
+Pear
+Raspberry
+Rose Hip
+Sand Pear
+Sea Buckthorn Berry
+Ya Pear
+Port Groups:
+All Ports
+Plant Part:
+All Plant Parts Including Seed
+Processed State:
+Dried
+Intended Use:
+Not for Planting or Propagation
+Region:
+All Countries

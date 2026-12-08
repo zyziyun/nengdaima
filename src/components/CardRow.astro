@@ -1,0 +1,14 @@
+---
+// Markup of one result row. ItemCard fills it on the server; the search script fills a cloned empty copy.
+interface Card { label: string; mark: string; href: string; name: string; alt: string; badge: string; why: string }
+const { card, altLang } = Astro.props as { card: Card; altLang: string };
+---
+<li class="result">
+  <span class={`mark ${card.label}`} aria-hidden="true" data-f="mark">{card.mark}</span>
+  <div class="head">
+    <a class="title" href={card.href} data-f="title">{card.name}</a>
+    <span class="en" lang={altLang} data-f="alt">{card.alt}</span>
+  </div>
+  <span class={`badge ${card.label}`} data-f="badge">{card.badge}</span>
+  <p class="why" data-f="why">{card.why}</p>
+</li>

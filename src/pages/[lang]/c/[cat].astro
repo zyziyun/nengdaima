@@ -1,4 +1,5 @@
 ---
+import CatIcon from '../../../components/CatIcon.astro';
 import Base from '../../../layouts/Base.astro';
 import ItemCard from '../../../components/ItemCard.astro';
 import Disclaimer from '../../../components/Disclaimer.astro';
@@ -18,7 +19,7 @@ const names = items.slice(0, 6).map((i) => itemText(i, locale).name).join(m.meta
 ---
 <Base locale={locale} title={fmt(m.cat.title, { cat: name, n: items.length })} description={fmt(m.cat.description, { names, cat: name })} path={`/c/${cat.key}/`} cat={cat.key}>
   <p class="crumbs"><a href={localePath(locale, '/')}>{m.item.home}</a> / <a href={localePath(locale, '/c/')}>{m.cat.crumb}</a></p>
-  <h1><span aria-hidden="true">{cat.icon}</span> {name}</h1>
+  <h1 class="cat-h"><CatIcon name={cat.icon} size={36} />{name}</h1>
   <p class="lede">{m.cat.lede}</p>
   {groups.map((g) => (
     <section>

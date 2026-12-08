@@ -15,6 +15,7 @@
     "@astrojs/sitemap": "^3.7.7",
     "@radix-ui/colors": "^3.0.0",
     "astro": "^7.4.14",
+    "lucide-static": "^1.89.0",
     "pinyin-pro": "^3.29.5"
   },
   "devDependencies": {

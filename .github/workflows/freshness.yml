@@ -1,0 +1,31 @@
+name: freshness
+# Weekly: confirm every quoted rule is still on the official pages, and that the live site answers.
+on:
+  schedule:
+    - cron: '17 14 * * 1'
+  workflow_dispatch:
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Official quotes still present
+        run: node scripts/check-sources.mjs
+      - name: Live site answers
+        run: |
+          for p in /en/ /zh/ /fr/ /es/ /zh/item/pork-floss/ /search/zh.json /sitemap-index.xml; do
+            code=$(curl -s -o /dev/null -w '%{http_code}' "https://nengdaima-us.vercel.app$p")
+            echo "$code $p"; test "$code" = 200
+          done
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci
+      - run: node scripts/build-data.mjs && npx vitest run

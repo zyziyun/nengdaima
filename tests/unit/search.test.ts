@@ -89,3 +89,14 @@ describe('round 2 queries', () => {
     expect(search(index, '海鲜').map((h) => h.row.c)).toContain('seafood');
   });
 });
+
+describe('v2 review queries', () => {
+  it('dried fruit goes to the dried row, dried shrimp synonyms work', () => {
+    expect(top('榴莲干')).toBe('freeze-dried-fruit');
+    expect(top('虾干')).toBe('dried-shrimp');
+  });
+  it('generic English words do not fuzzy-match unrelated items', () => {
+    expect(search(index, 'dog food')).toEqual([]);
+    expect(top('what about mooncake')).toMatch(/mooncake/);
+  });
+});

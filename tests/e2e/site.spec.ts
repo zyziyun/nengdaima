@@ -83,7 +83,7 @@ test.describe('pages', () => {
   test('unknown item points to an official lookup tool', async ({ page }) => {
     await page.goto('/zh/item/bird-nest/');
     await expect(page.getByTestId('verdict')).toContainText('没查到官方规定，建议不带或申报');
-    await expect(page.locator('.source a[href*="aphis.usda.gov"]')).toBeVisible();
+    await expect(page.locator('.source a[href^="https://efile.aphis.usda.gov/"]')).toBeVisible();
   });
 
   test('404 page renders', async ({ page }) => {
@@ -158,6 +158,14 @@ test.describe('sizing', () => {
           .filter((r) => r.h < 47.5),
       );
       expect(small, url).toEqual([]);
+    }
+  });
+
+  test('text never touches the screen edge on a phone', async ({ page }) => {
+    for (const url of ['/zh/item/egg-yolk-mooncake/', '/zh/c/meat/', '/fr/', '/es/list/']) {
+      await page.goto(url);
+      const minX = await page.evaluate(() => Math.min(...[...document.querySelectorAll<HTMLElement>('main h1, main p, main h2, .crumbs')].filter((e) => e.offsetParent).map((e) => e.getBoundingClientRect().left)));
+      expect(minX, url).toBeGreaterThanOrEqual(12);
     }
   });
 

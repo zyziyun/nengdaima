@@ -1,20 +1,22 @@
 ---
-import Badge from './Badge.astro';
-import Mark from './Mark.astro';
-import { localePath, type Locale } from '../core/i18n';
+// One result row. Rendered on the server for static lists; with `template` it renders an empty copy inside a
+// <template> that the search script clones and fills (see fillCard in src/lib/card.ts), so both use this markup.
+import { t, localePath, type Locale } from '../core/i18n';
 import { itemText, labelOf, type ItemRow } from '../core/items';
-const { item, locale } = Astro.props as { item: ItemRow; locale: Locale };
-const tx = itemText(item, locale);
-const label = labelOf(item);
-// Second line: the Chinese name on non-Chinese pages, the English name on Chinese pages.
-const alt = locale === 'zh' ? item.en : item.zh;
+import { MARKS } from '../core/labels';
+import CardRow from './CardRow.astro';
+const { item, locale, template = false } = Astro.props as { item?: ItemRow; locale: Locale; template?: boolean };
+const tx = item ? itemText(item, locale) : null;
+const label = item ? labelOf(item) : null;
+const altLang = locale === 'zh' ? 'en' : 'zh-CN';
+const card = {
+  label: label ?? '',
+  mark: label ? MARKS[label] : '',
+  href: item ? localePath(locale, `/item/${item.slug}/`) : '',
+  name: tx?.name ?? '',
+  alt: item ? (locale === 'zh' ? item.en : item.zh) : '',
+  badge: label ? t(locale).labels[label].full : '',
+  why: tx?.why ?? '',
+};
 ---
-<li class="result">
-  <Mark label={label} />
-  <div class="head">
-    <a class="title" href={localePath(locale, `/item/${item.slug}/`)}>{tx.name}</a>
-    <span class="en" lang={locale === 'zh' ? 'en' : 'zh-CN'}>{alt}</span>
-  </div>
-  <Badge label={label} locale={locale} />
-  <p class="why">{tx.why}</p>
-</li>
+{template ? <template id="card-tpl"><CardRow card={card} altLang={altLang} /></template> : <CardRow card={card} altLang={altLang} />}

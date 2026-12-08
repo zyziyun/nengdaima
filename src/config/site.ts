@@ -26,8 +26,8 @@ export const ANALYTICS = {
 // Google AdSense. Off until the owner sets a real client ID and slot IDs.
 export const ADS = {
   enabled: false,
-  client: 'ca-pub-XXXXXXXXXXXXXXXX',
-  slots: { item: '0000000000', home: '0000000000' },
+  client: '', // e.g. ca-pub-1234567890123456
+  slots: { item: '', home: '' },
 };
 
 // Travel insurance affiliate. Off until the owner sets a real tracking URL.

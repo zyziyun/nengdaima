@@ -11,3 +11,44 @@ Import Requirements
 2 This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 319.56-3.
 
 Capture notes: Header lists Juglans, Juglans regia (Walnut); Plant Part: Nut. Important Information: unshelled nuts, i.e. in their shell but without the fleshy husk. Region on document: All Countries (document was also returned by ACIR search with Country = China). Fresh walnut: Walnut from Inadmissible Countries into All Ports (not opened).
+
+Header (verbatim, captured 2026-12-08):
+Commodities:
+Archidendron
+Bertholletia
+Bertholletia excelsa
+Carya illinoinensis
+Corylus
+Corylus americana
+Corylus avellana
+Jubaea
+Juglans
+Juglans hindsii
+Juglans nigra
+Juglans regia
+Myristica fragrans
+Pistacia
+Pistacia vera
+Plukenetia conophora
+Strychnos potatorum
+Common/Approved Name
+Brazil Nut
+Filbert
+Hazel
+Hazelnut
+Jengkol
+Nutmeg
+Pecan
+Pistachio
+Walnut
+Port Groups:
+All Ports
+Plant Part:
+Nut
+Processed State:
+Dried
+Husked
+Intended Use:
+Not for Planting or Propagation
+Region:
+All Countries

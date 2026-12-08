@@ -11,3 +11,51 @@ Import Requirements
 2 This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 319.56-3.
 
 Capture notes: Header lists Sesamum, Sesamum indicum (Sesame); Plant Part: Seed. Region on document: All Countries (document was also returned by ACIR search with Country = China).
+
+Header (verbatim, captured 2026-12-08):
+Commodities:
+Ajuga
+Anisotes
+Bacopa
+Bignonia
+Callitriche
+Ceratotheca
+Forsythia
+Handroanthus
+Harpagophytum
+Hyssopus
+Jasminum
+Jasminum officinale
+Lavandula
+Leonurus
+Ligustrum
+Lycopus
+Mimulus
+Minthostachys
+Monarda
+Noronhia
+Osmanthus
+Prunella
+Rehmannia
+Ruellia
+Satureja
+Schizonepeta
+Scrophularia
+Sesamum
+Sesamum indicum
+Common/Approved Name
+Sesame
+Port Groups:
+All Ports
+Plant Part:
+Seed
+Processed State:
+Cooked
+Dried
+Extracted
+Ground
+Roasted
+Intended Use:
+Not for Planting or Propagation
+Region:
+All Countries

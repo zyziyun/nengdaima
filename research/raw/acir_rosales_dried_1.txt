@@ -11,3 +11,64 @@ Import Requirements
 2 This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 319.56-3.
 
 Capture notes: Header lists genus Crataegus (Hawthorn). Region on document: All Countries (document was also returned by ACIR search with Country = China).
+
+Header (verbatim, captured 2026-12-08):
+Commodities:
+Acaena
+Alchemilla
+Amelanchier alnifolia
+Artocarpus
+Artocarpus altilis
+Artocarpus camansi
+Artocarpus heterophyllus
+Artocarpus odoratissimus
+Brosimum alicastrum
+Broussonetia
+Cecropia peltata
+Comarum
+Crataegus
+Crataegus mexicana
+Cydonia
+Cydonia oblonga
+Discaria
+Elaeagnus
+Eriobotrya japonica
+Ficus
+Ficus carica
+Fragaria
+Fragaria × ananassa
+Gouania
+Hippophae rhamnoides
+Malus
+Malus domestica
+Malus prunifolia
+Morus
+Myrianthus
+Ochetophila
+Paullinia
+Common/Approved Name
+Apple
+Bread Nut
+Breadfruit
+Breadnut
+Crab Apple
+Fig
+Hawthorn
+Juneberry
+Loquat
+Marang
+Quince
+Shield Leaf
+Sloeberry
+Strawberry
+Tejocote
+Port Groups:
+All Ports
+Plant Part:
+All Plant Parts Including Seed
+Processed State:
+Dried
+Intended Use:
+Not for Planting or Propagation
+Region:
+All Countries

@@ -21,3 +21,6 @@ export const itemsIn = (cat: string) => ITEMS.filter((i) => i.cat === cat);
 export const countIn = (cat: string) => itemsIn(cat).length;
 /** Distinct agencies quoted for an item, in first-seen order. */
 export const agenciesOf = (item: ItemRow) => [...new Set(item.sources.map((s) => s.agency))];
+
+/** Items shown under "most asked" on the home page of every shell. */
+export const POPULAR = ['pork-floss', 'egg-yolk-mooncake', 'chinese-sausage', 'tea-leaves', 'dried-shiitake', 'instant-noodles', 'latiao', 'milk-powder', 'beef-jerky', 'red-dates', 'chenpi', 'fresh-fruit'];

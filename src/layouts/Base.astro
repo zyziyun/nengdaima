@@ -1,4 +1,5 @@
 ---
+import CatIcon from '../components/CatIcon.astro';
 import '../styles/global.css';
 import { SITE, ANALYTICS } from '../config/site';
 import { color } from '../core/tokens';
@@ -104,7 +105,7 @@ const hreflang: Record<Locale, string> = { zh: 'zh-CN', en: 'en', fr: 'fr', es: 
       <p class="panel-label">{m.nav.cats}</p>
       <ul>
         {CATEGORIES.map((c) => (
-          <li><a href={href(`/c/${c.key}/`)} aria-current={cat === c.key ? 'page' : undefined}><span aria-hidden="true">{c.icon}</span>{m.cats[c.key as keyof typeof m.cats]}<small>{countIn(c.key)}</small></a></li>
+          <li><a href={href(`/c/${c.key}/`)} aria-current={cat === c.key ? 'page' : undefined}><CatIcon name={c.icon} />{m.cats[c.key as keyof typeof m.cats]}<small>{countIn(c.key)}</small></a></li>
         ))}
       </ul>
     </aside>

@@ -9,20 +9,21 @@
 
 export const VERIFIED = '2026-12-08';
 
+// icon: a Lucide icon name (lucide.dev, ISC license), available for web, React Native and mini program shells.
 export const CATEGORIES = [
-  { key: 'mooncake', zh: '月饼', en: 'Mooncakes', icon: '🥮', kw: ['月饼'] },
-  { key: 'bakery', zh: '糕点饼干', en: 'Pastries and cookies', icon: '🍪', kw: ['糕点', '点心', '饼干', '零食'] },
-  { key: 'meat', zh: '肉和肉制品', en: 'Meat products', icon: '🥓', kw: ['肉', '肉类', '肉制品', '熟食', '卤味'] },
-  { key: 'egg_dairy', zh: '蛋和奶', en: 'Eggs and dairy', icon: '🥚', kw: ['蛋', '鸡蛋', '奶', '奶制品', '乳制品'] },
-  { key: 'snack', zh: '零食糖果', en: 'Snacks and candy', icon: '🍬', kw: ['零食', '糖', '糖果', '小吃'] },
-  { key: 'sauce', zh: '调料酱料', en: 'Sauces and seasonings', icon: '🫙', kw: ['调料', '酱', '酱料', '调味料', '佐料'] },
-  { key: 'instant', zh: '方便速食', en: 'Instant and frozen food', icon: '🍜', kw: ['速食', '速冻', '方便食品'] },
-  { key: 'tea_drink', zh: '茶和饮品', en: 'Tea and drinks', icon: '🍵', kw: ['茶', '饮料', '饮品'] },
-  { key: 'dried', zh: '干货坚果', en: 'Dried goods and nuts', icon: '🍄', kw: ['干货', '坚果', '南北货'] },
-  { key: 'tcm', zh: '中药材补品', en: 'Herbs and tonics', icon: '🌿', kw: ['中药', '药材', '补品', '中药材', '保健品'] },
-  { key: 'fresh', zh: '新鲜蔬果', en: 'Fresh fruit and vegetables', icon: '🍎', kw: ['水果', '蔬菜', '蔬果', '生鲜'] },
-  { key: 'seafood', zh: '水产海鲜', en: 'Seafood', icon: '🦐', kw: ['海鲜', '水产', '海产品', '鱼'] },
-  { key: 'seed_plant', zh: '种子植物', en: 'Seeds and plants', icon: '🌱', kw: ['种子', '植物', '花', '苗'] },
+  { key: 'mooncake', zh: '月饼', en: 'Mooncakes', icon: 'cake-slice', kw: ['月饼'] },
+  { key: 'bakery', zh: '糕点饼干', en: 'Pastries and cookies', icon: 'cookie', kw: ['糕点', '点心', '饼干', '零食'] },
+  { key: 'meat', zh: '肉和肉制品', en: 'Meat products', icon: 'beef', kw: ['肉', '肉类', '肉制品', '熟食', '卤味'] },
+  { key: 'egg_dairy', zh: '蛋和奶', en: 'Eggs and dairy', icon: 'egg', kw: ['蛋', '鸡蛋', '奶', '奶制品', '乳制品'] },
+  { key: 'snack', zh: '零食糖果', en: 'Snacks and candy', icon: 'candy', kw: ['零食', '糖', '糖果', '小吃'] },
+  { key: 'sauce', zh: '调料酱料', en: 'Sauces and seasonings', icon: 'chef-hat', kw: ['调料', '酱', '酱料', '调味料', '佐料'] },
+  { key: 'instant', zh: '方便速食', en: 'Instant and frozen food', icon: 'cooking-pot', kw: ['速食', '速冻', '方便食品'] },
+  { key: 'tea_drink', zh: '茶和饮品', en: 'Tea and drinks', icon: 'coffee', kw: ['茶', '饮料', '饮品'] },
+  { key: 'dried', zh: '干货坚果', en: 'Dried goods and nuts', icon: 'nut', kw: ['干货', '坚果', '南北货'] },
+  { key: 'tcm', zh: '中药材补品', en: 'Herbs and tonics', icon: 'leaf', kw: ['中药', '药材', '补品', '中药材', '保健品'] },
+  { key: 'fresh', zh: '新鲜蔬果', en: 'Fresh fruit and vegetables', icon: 'apple', kw: ['水果', '蔬菜', '蔬果', '生鲜'] },
+  { key: 'seafood', zh: '水产海鲜', en: 'Seafood', icon: 'fish', kw: ['海鲜', '水产', '海产品', '鱼'] },
+  { key: 'seed_plant', zh: '种子植物', en: 'Seeds and plants', icon: 'sprout', kw: ['种子', '植物', '花', '苗'] },
 ];
 
 export const ITEMS = [
@@ -710,7 +711,7 @@ export const ITEMS = [
     tip: '这条只管活的绒螯蟹。熟的、冷冻的大闸蟹我们没查到官方规定。',
     q: ['fwsMitten'] },
   { slug: 'dried-shrimp', zh: '虾米', en: 'Dried shrimp', cat: 'seafood', label: 'ok',
-    alias: ['虾皮', '海米', '开洋'],
+    alias: ['虾干', '干虾', '虾皮', '海米', '开洋'],
     why: 'APHIS 不管大多数海产品，干海产申报后一般放行。',
     why_en: 'APHIS does not regulate most seafood items.',
     tip: '海产品还归 FDA 和鱼类野生动物局管，珍稀品种除外。',
@@ -798,7 +799,7 @@ export const ITEMS = [
     why_en: 'APHIS does not regulate most seafood items.',
     q: ['seafood'] },
   { slug: 'freeze-dried-fruit', zh: '冻干水果', en: 'Freeze-dried fruit', cat: 'snack', label: 'depends',
-    alias: ['冻干草莓', '水果干', '芒果干', '果干'],
+    alias: ['冻干草莓', '水果干', '芒果干', '果干', '榴莲干', '菠萝干', '香蕉干', '草莓干', '黄桃干', '冻干榴莲', 'dried fruit', 'freeze dried fruit'],
     why: '干果大多要满足特殊条件才能进，包装零食由官员按成分判断。',
     why_en: 'Most dried fruit needs special clearance. Packaged snacks are judged by the officer.',
     q: ['driedMost'] },

@@ -2,7 +2,7 @@
 import { ADS } from '../config/site';
 import { t, type Locale } from '../core/i18n';
 const { slot, locale } = Astro.props as { slot: keyof typeof ADS.slots; locale: Locale };
-const on = ADS.enabled && !ADS.client.includes('X');
+const on = ADS.enabled && ADS.client.startsWith('ca-pub-') && Boolean(ADS.slots[slot]);
 ---
 {on && (
   <div class="ad no-print">

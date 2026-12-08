@@ -11,3 +11,60 @@ Import Requirements
 2 APHIS does not restrict the importation of this commodity.
 
 Capture notes: Header lists Phaeophyceae (brown algae class), Laminaria digitata, Neopyropia, Ulva, Sargassum and others; Saccharina and Porphyra are NOT named individually. Important Information: dried and processed algae and seaweed intended for consumption in soups, foods and medicines. Region on document: All Countries (document was also returned by ACIR search with Country = China).
+
+Header (verbatim, captured 2026-12-08):
+Commodities:
+Ascophyllum
+Asparagopsis
+Caulerpa
+Chlamydomonas reinhardtii
+Chlorella
+Chondracanthus
+Chondrus
+Chondrus crispus
+Cladosiphon
+Cladosiphon okamuranus
+Ecklonia
+Eucheuma
+Fucus vesiculosus
+Gelidium amansii
+Gracilaria
+Halimeda
+Halophila
+Kappaphycus
+Laminaria digitata
+Macrocystis
+Monostroma
+Neopyropia
+Nostoc
+Phaeophyceae
+Posidonia
+Sargassum
+Scenedesmus
+Spirulina
+Thalassia
+Ulva
+Common/Approved Name
+Algae
+Bladder Wrack
+Irish Moss
+Red Algae
+Seaweed
+Umutgasari
+Port Groups:
+All Ports
+Plant Part:
+All Plant Parts
+Processed State:
+Cooked
+Dried
+Extracted
+Ground
+Pickled
+Preserved in Liquid
+Quick Frozen
+Sterilized
+Intended Use:
+Not for Planting or Propagation
+Region:
+All Countries
