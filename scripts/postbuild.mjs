@@ -17,7 +17,7 @@ const files = [];
 
 const urls = files
   .map((f) => '/' + path.relative(DIST, f).split(path.sep).join('/'))
-  .filter((u) => !u.endsWith('.map') && u !== '/sw.js' && !u.startsWith('/og') && !u.endsWith('.xml') && u !== '/robots.txt')
+  .filter((u) => !u.endsWith('.map') && u !== '/sw.js' && !u.startsWith('/og') && !u.endsWith('.xml') && u !== '/robots.txt' && u !== '/_headers' && u !== '/_redirects')
   .map((u) => (u.endsWith('/index.html') ? u.slice(0, -'index.html'.length) : u))
   .filter((u) => u !== '/' && u !== '/index.html')
   .sort();

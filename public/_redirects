@@ -1,0 +1,9 @@
+# Old Chinese URLs from before the language routes.
+/item/:slug/  /zh/item/:slug/  301
+/item/:slug   /zh/item/:slug/  301
+/c/:cat/      /zh/c/:cat/      301
+/c/           /zh/c/           301
+/declare/     /zh/declare/     301
+/list/        /zh/list/        301
+/about/       /zh/about/       301
+/privacy/     /zh/privacy/     301

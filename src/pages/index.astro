@@ -1,5 +1,5 @@
 ---
-// Language landing. On Vercel, vercel.json redirects '/' by cookie and Accept-Language before this page is served.
+// Language landing. On Cloudflare Pages, functions/index.ts redirects '/' by cookie and Accept-Language before this page is served.
 // This page is the fallback: it repeats the same choice in the browser and lists all four languages.
 import { SITE } from '../config/site';
 import { LOCALES, t, localePath } from '../core/i18n';
