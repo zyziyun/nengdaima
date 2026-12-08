@@ -184,7 +184,8 @@
    "alias": [
     "beef jerky",
     "niu rou gan",
-    "viande séchée"
+    "viande séchée",
+    "bœuf séché"
    ]
   },
   "chinese-sausage": {
@@ -207,7 +208,7 @@
   },
   "jinhua-ham": {
    "name": "jambon de Jinhua",
-   "why": "Un produit à base de porc. Il ne peut pas entrer.",
+   "why": "Le jambon est un produit à base de porc. La CBP indique que la viande fraîche, séchée ou en conserve et les produits carnés de la plupart des pays sont interdits.",
    "alias": [
     "jinhua ham",
     "jambon chinois",
@@ -216,7 +217,7 @@
   },
   "pork-jerky": {
    "name": "porc séché",
-   "why": "Un produit à base de porc. Il ne peut pas entrer.",
+   "why": "Le porc séché est un produit à base de porc. La CBP indique que la viande fraîche, séchée ou en conserve et les produits carnés de la plupart des pays sont interdits.",
    "alias": [
     "pork jerky",
     "rou fu",
@@ -485,7 +486,7 @@
   },
   "vinegar": {
    "name": "vinaigre chinois",
-   "why": "Un condiment. Il peut en général entrer.",
+   "why": "Le vinaigre est un condiment. La CBP indique que les vinaigres et condiments sont en général admis. Déclarez-le.",
    "alias": [
     "vinaigre",
     "cu",
@@ -494,7 +495,7 @@
   },
   "sesame-oil": {
    "name": "huile de sésame",
-   "why": "Les huiles alimentaires peuvent en général entrer.",
+   "why": "L’huile de sésame est une huile alimentaire. La CBP indique que les huiles sont en général admises. Déclarez-la.",
    "alias": [
     "huile de sésame",
     "xiang you",
@@ -553,7 +554,7 @@
   },
   "fermented-tofu": {
    "name": "tofu fermenté",
-   "why": "Un condiment. Il peut en général entrer.",
+   "why": "Le tofu fermenté est un condiment sans viande. La CBP indique que les condiments sont en général admis. Déclarez-le.",
    "alias": [
     "fu ru",
     "tofu fermenté",
@@ -581,7 +582,7 @@
   },
   "msg": {
    "name": "glutamate monosodique",
-   "why": "Un assaisonnement sans viande.",
+   "why": "Le glutamate est un assaisonnement sans viande. La CBP indique que les condiments sont en général admis. Déclarez-le.",
    "alias": [
     "glutamate",
     "msg",
@@ -1216,7 +1217,7 @@
   },
   "potted-plant": {
    "name": "plantes en pot avec terre",
-   "why": "Les plantes avec de la terre sont interdites.",
+   "why": "L’APHIS indique que les plantes en terre sont interdites, et une plante en pot a presque toujours de la terre.",
    "alias": [
     "plante en pot",
     "bonsaï",

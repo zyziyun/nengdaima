@@ -37,6 +37,7 @@ export const es: Messages = {
     scopes: { tobacco: 'Tabaco', pet: 'Comida para mascotas', medicine: 'Medicamentos y suplementos' },
     popular: 'Lo más consultado', legend: 'Los cuatro veredictos',
     legendNote: 'No existe un veredicto de “permitido” a secas. APHIS y la CBP exigen declarar todos los alimentos y productos agrícolas. Si lo declaras, lo peor que puede pasar es que te lo quiten. No te van a multar.',
+    diff: "Qué lo hace distinto: solo cubre salidas desde China continental, da un veredicto por producto, cita la página oficial de EE. UU. con la fecha de revisión y lo dice cuando no se encontró ninguna norma.",
     browse: 'Ver por categoría', count: '{n} productos',
   },
   item: {
@@ -158,7 +159,7 @@ export const es: Messages = {
     sections: [
       { h: 'De dónde salen los veredictos', ps: [
         'Cada veredicto viene de un sitio del gobierno de EE. UU.: las páginas para viajeros del USDA APHIS y la base de datos ACIR, la CBP, la FDA y el US Fish and Wildlife Service. Cada producto cita el texto oficial palabra por palabra e indica cuándo lo revisamos.',
-        'Ninguna IA redacta respuestas al momento. Todos los veredictos vienen de una lista hecha a mano, y pruebas automáticas verifican que cada cita aparezca de verdad en nuestra copia guardada de la página oficial. Cada mes, un proceso vuelve a descargar las páginas oficiales y marca cualquier cita que haya cambiado.',
+        'Ninguna IA redacta respuestas al momento. Todos los veredictos vienen de una lista hecha a mano, y pruebas automáticas verifican que cada cita aparezca de verdad en nuestra copia guardada de la página oficial. Cada semana, un proceso vuelve a descargar las páginas oficiales y marca cualquier cita que haya cambiado.',
         'Cuando las páginas oficiales no son claras, ponemos “No encontramos una norma oficial” en lugar de adivinar a partir de foros.',
       ] },
     ],

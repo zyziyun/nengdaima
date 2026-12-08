@@ -30,10 +30,10 @@ const FILLER = [
 ];
 
 /** Lowercase and drop accents so 'thé' matches 'the' and 'té' matches 'te'. */
-export const fold = (s: string) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+export const fold = (s: string) => s.toLowerCase().replace(/œ/g, 'oe').replace(/æ/g, 'ae').normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 
 // Words that describe how the food was made or who made it. The rule depends on the food, so drop them.
-const MODIFIERS = ['妈妈做的', '家里做的', '自己做的', '自家做的', '老家的', '自家', '自制', '手工', '家做', '一点', '一些', 'homemade', 'home made'];
+const MODIFIERS = ['给孩子带的', '给孩子吃的', '孩子吃的', '宝宝吃的', '给孩子的', '妈妈做的', '家里做的', '自己做的', '自家做的', '老家的', '自家', '自制', '手工', '家做', '一点', '一些', 'homemade', 'home made'];
 
 // Traditional characters that show up in food names, mapped to simplified.
 const TRAD = '餅饼麵面雞鸡鴨鸭魚鱼蝦虾臘腊腸肠醬酱蘿萝蔔卜薑姜蔥葱參参棗枣黃黄蓮莲銀银燒烧鹹咸葉叶豬猪乾干鮮鲜龍龙筍笋條条涼凉麥麦漿浆鹽盐紅红綠绿蘋苹種种魷鱿貝贝蠔蚝窩窝膠胶藥药頭头餃饺湯汤圓圆絲丝優优鳳凤糰团閘闸雜杂糧粮穀谷餡馅鬆松鍋锅餞饯凍冻熱热螄蛳牛牛滷卤糖糖際际國国葯药蟲虫雙双罐罐乳乳脫脱餐餐飯饭茶茶點点鬱郁貢贡橘橘醃腌燻熏蠶蚕蘇苏東东瑪玛';
@@ -45,6 +45,16 @@ const STOP = new Set(['food', 'foods', 'the', 'a', 'an', 'some', 'my', 'of', 'an
 
 const HAN = /\p{Script=Han}/u;
 
+// Leading articles ('du thé', 'the mooncake', 'de la sauce'). Stripped as a second try, since 'la' is also pinyin.
+const ARTICLES = /^(the|a|an|some|du|de la|de l|des|de|le|la|les|l|un|une|el|los|las|unos|unas|lo)\s+(?=\S)/;
+function stripArticles(q: string): string {
+  let s = q;
+  while (ARTICLES.test(s)) s = s.replace(ARTICLES, '');
+  return s;
+}
+
+const GENERIC = new Set(['dried', 'dry', 'fresh', 'frozen', 'raw', 'cooked', 'roasted', 'canned', 'packaged', 'sealed', 'instant', 'homemade', 'sec', 'seche', 'seches', 'sechee', 'frais', 'fraiche', 'surgele', 'cru', 'crue', 'cuit', 'seco', 'seca', 'secos', 'secas', 'fresco', 'fresca', 'frescos', 'congelado', 'crudo', 'cocido']);
+
 export function normalize(q: string): string {
   let s = [...fold(q.normalize('NFKC')).normalize('NFC').trim()].map((ch) => TRAD_MAP.get(ch) ?? ch).join('');
   for (const f of FILLER) s = s.split(f).join(' ');
@@ -52,7 +62,8 @@ export function normalize(q: string): string {
   s = s.trim()
     .replace(/^(我|请问)?(能不能|可不可以|能|可以|想|要)?带(点|些|一点|一些)?(?=\p{Script=Han}{2})/u, '')
     .replace(/(吗|嘛|呢|吧|么)+[?？]*$/u, '');
-  return s.replace(/[?？!！。，,.、'"“”‘’()（）\[\]【】:：;；/\\-]/g, ' ').replace(/\s+/g, ' ').trim();
+  s = s.replace(/[?？!！。，,.、'"“”‘’()（）\[\]【】:：;；/\\-]/g, ' ').replace(/\s+/g, ' ').trim();
+  return s;
 }
 
 export function levenshtein(a: string, b: string, max = 3): number {
@@ -95,7 +106,7 @@ function scoreLatin(q: string, row: IndexRow): number {
   let best = 0;
   for (const p of row.p) {
     if (p === compact) best = Math.max(best, 95);
-    else if (p.startsWith(compact) && compact.length >= 2) best = Math.max(best, 75);
+    else if (p.startsWith(compact) && compact.length >= 2) best = Math.max(best, 60 + Math.min(15, compact.length * 3));
     else if (compact.length >= 3 && p.includes(compact)) best = Math.max(best, 55);
     else if (compact.length >= 4 && levenshtein(compact, p, 2) <= (compact.length >= 7 ? 2 : 1)) best = Math.max(best, 40);
   }
@@ -109,15 +120,20 @@ function scoreLatin(q: string, row: IndexRow): number {
   for (const name of enNames) {
     if (name === q) best = Math.max(best, 100);
     else if (name.startsWith(q)) best = Math.max(best, 80);
+    else if (` ${name} `.includes(` ${q} `)) best = Math.max(best, 75);
     else if (q.length >= 3 && name.includes(q)) best = Math.max(best, 65);
     else {
       const words = name.split(/[^a-z']+/).filter(Boolean);
       const qWords = q.split(' ').filter((w) => w && !STOP.has(w));
+      // Words like 'dried' or 'fresh' describe many foods, so they count for little on their own.
       let matched = 0;
+      let total = 0;
       for (const qw of qWords) {
-        if (words.some((w) => w === qw || (qw.length >= 3 && w.startsWith(qw)) || (qw.length >= 4 && levenshtein(qw, w, 2) <= (qw.length >= 7 ? 2 : 1)))) matched++;
+        const weight = GENERIC.has(qw) ? 0.25 : 1;
+        total += weight;
+        if (words.some((w) => w === qw || (qw.length >= 3 && w.startsWith(qw)) || (qw.length >= 4 && levenshtein(qw, w, 2) <= (qw.length >= 7 ? 2 : 1)))) matched += weight;
       }
-      if (matched && qWords.length) best = Math.max(best, Math.round(55 * (matched / qWords.length)));
+      if (matched && total) best = Math.max(best, Math.round(55 * (matched / total)));
     }
   }
   return best;
@@ -127,6 +143,7 @@ export function search(index: IndexRow[], query: string, limit = 20): Hit[] {
   const q = normalize(query);
   if (!q) return [];
   const hasHan = HAN.test(q);
+  const bare = stripArticles(q);
   const hits: Hit[] = [];
   for (const row of index) {
     let score = 0;
@@ -140,6 +157,7 @@ export function search(index: IndexRow[], query: string, limit = 20): Hit[] {
       if (latinPart) score = Math.max(score, scoreLatin(latinPart, row) - 10);
     } else {
       score = scoreLatin(q, row);
+      if (bare !== q) score = Math.max(score, scoreLatin(bare, row));
     }
     if (score >= 25) hits.push({ row, score });
   }

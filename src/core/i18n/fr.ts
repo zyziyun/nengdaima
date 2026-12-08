@@ -37,6 +37,7 @@ export const fr: Messages = {
     scopes: { tobacco: 'Tabac', pet: 'Nourriture pour animaux', medicine: 'Médicaments et compléments' },
     popular: 'Les plus demandés', legend: 'Les quatre verdicts',
     legendNote: 'Il n’existe pas de verdict « autorisé » tout court. L’APHIS et le CBP exigent que vous déclariez tous les aliments et produits agricoles. Si vous le déclarez, au pire il vous sera confisqué. Vous n’aurez pas d’amende.',
+    diff: "Ce qui change ici : uniquement les départs de Chine continentale, un verdict par produit, la citation de la page officielle américaine avec la date de vérification, et nous le disons quand aucune règle n’a été trouvée.",
     browse: 'Parcourir par catégorie', count: '{n} produits',
   },
   item: {
@@ -158,7 +159,7 @@ export const fr: Messages = {
     sections: [
       { h: 'D’où viennent les verdicts', ps: [
         'Chaque verdict provient d’un site du gouvernement américain : les pages voyageurs de l’USDA APHIS et la base ACIR, le CBP, la FDA et le US Fish and Wildlife Service. Chaque produit cite le texte officiel mot pour mot et indique quand nous l’avons vérifié.',
-        'Aucune IA ne rédige de réponses à la volée. Tous les verdicts viennent d’une liste établie à la main, et des tests automatiques vérifient que chaque citation figure bien dans notre copie de la page officielle. Une tâche mensuelle récupère à nouveau les pages officielles et signale toute citation modifiée.',
+        'Aucune IA ne rédige de réponses à la volée. Tous les verdicts viennent d’une liste établie à la main, et des tests automatiques vérifient que chaque citation figure bien dans notre copie de la page officielle. Une tâche hebdomadaire récupère à nouveau les pages officielles et signale toute citation modifiée.',
         'Quand les pages officielles ne sont pas claires, nous indiquons « Aucune règle officielle trouvée » au lieu de nous fier aux forums.',
       ] },
     ],

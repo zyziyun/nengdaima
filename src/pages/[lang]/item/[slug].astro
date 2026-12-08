@@ -54,7 +54,7 @@ const jsonld = [
 
   <div class={`verdict ${label}`} data-testid="verdict" id="verdict">
     <span class="stamp">{L.short}</span>
-    <p class="state">{L.full}</p>
+    {L.full !== L.short ? <p class="state">{L.full}</p> : <p class="state sr-only">{L.full}</p>}
     <p class="why">{tx.why}</p>
     <p class="must">{m.always} · {m.origin}</p>
   </div>

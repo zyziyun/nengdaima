@@ -8,6 +8,8 @@ import { langPaths, splitAt } from '../../../lib/paths';
 export const getStaticPaths = langPaths;
 const { locale } = Astro.props as { locale: Locale };
 const m = t(locale);
+// The officer reads English, so the officer-facing lines always come from the English messages.
+const officer = t('en');
 const l = m.list;
 const [e1, eRest] = splitAt(l.empty, 'search');
 const [e2, e3] = splitAt(eRest, 'cats');
@@ -29,12 +31,12 @@ const client = { locale, labels: m.labels, marks: MARKS, advice: l.advice, remov
     <p class="small muted">{l.cardNote}</p>
     <div class="decl-card" id="card">
       <span class="watermark">{l.watermark}</span>
-      <p><strong>{l.cardLead}</strong>{locale !== 'en' && <><br /><span lang="en">I am declaring the following food items.</span></>}</p>
+      <p><strong>{l.cardLead}</strong>{locale !== 'en' && <><br /><span lang="en">{officer.list.cardLead}</span></>}</p>
       <table>
-        <thead><tr><th scope="col">{locale === 'en' ? '中文' : l.colLocal}</th><th scope="col" lang="en">English</th></tr></thead>
+        <thead><tr><th scope="col">{locale === 'en' ? t('zh').lang.zh : l.colLocal}</th><th scope="col" lang="en">{officer.lang.en}</th></tr></thead>
         <tbody id="card-rows"></tbody>
       </table>
-      <p class="small">{l.cardOrigin}{locale !== 'en' && <span lang="en"> · Traveling from mainland China</span>}</p>
+      <p class="small">{l.cardOrigin}{locale !== 'en' && <span lang="en"> · {officer.list.cardOrigin}</span>}</p>
     </div>
     <div class="row no-print">
       <button class="btn primary" type="button" id="print">{l.print}</button>

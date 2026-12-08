@@ -37,6 +37,7 @@ export const en: Messages = {
     scopes: { tobacco: 'Tobacco', pet: 'Pet food', medicine: 'Medicine and supplements' },
     popular: 'Most asked', legend: 'The four verdicts',
     legendNote: 'There is no plain “allowed” verdict. APHIS and CBP require you to declare all food and farm products. If you declare it, the worst case is that it gets taken away. You will not be fined.',
+    diff: "What makes it different: it covers trips from mainland China only, gives a verdict per item, quotes the official US page with the date we checked it, and says so when no rule was found.",
     browse: 'Browse by category', count: '{n} items',
   },
   item: {
@@ -158,7 +159,7 @@ export const en: Messages = {
     sections: [
       { h: 'Where the verdicts come from', ps: [
         'Every verdict comes from a US government site: the USDA APHIS traveler pages and the ACIR database, CBP, FDA, and the US Fish and Wildlife Service. Each item quotes the official text word for word and says when we checked it.',
-        'No AI writes answers on the fly. All verdicts come from a hand-built list, and automated tests check that every quote really appears in our saved copy of the official page. A monthly job fetches the official pages again and flags any quote that has changed.',
+        'No AI writes answers on the fly. All verdicts come from a hand-built list, and automated tests check that every quote really appears in our saved copy of the official page. A weekly job fetches the official pages again and flags any quote that has changed.',
         'When the official pages are not clear, we say “No official rule found” instead of guessing from forums.',
       ] },
     ],

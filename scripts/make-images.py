@@ -25,24 +25,45 @@ with open('public/favicon.svg', 'w') as fh:
              f'<text x="32" y="45" text-anchor="middle" font-size="38" font-weight="700" font-family="PingFang SC, Noto Sans SC, Microsoft YaHei, sans-serif" fill="{C["slate"]["slate1"]}">能</text></svg>\n')
 
 W, H = 1200, 630
-im = Image.new('RGB', (W, H), CANVAS)
-d = ImageDraw.Draw(im)
-d.rounded_rectangle([40, 40, W - 40, H - 40], radius=32, fill=SURFACE)
-im.paste(mark(132), (88, 92))
+# One OG image per locale. Text comes from the message files so it never drifts from the site.
+M = json.loads(subprocess.check_output(['node', '--experimental-strip-types', '--no-warnings', '-e',
+    "Promise.all(['zh','en','fr','es'].map(l=>import('./src/core/i18n/'+l+'.ts').then(m=>[l,m[l]]))).then(a=>console.log(JSON.stringify(Object.fromEntries(a.map(([l,m])=>[l,{h1:m.home.h1,always:m.always,origin:m.origin,labels:m.labels}])))))"]))
 big, mid, small = (ImageFont.truetype(FONT, s) for s in (84, 40, 30))
-d.text((250, 92), '能带吗', font=big, fill=INK)
-d.text((254, 190), 'Customs Snack Check', font=mid, fill=INK2)
-d.text((88, 270), '从中国带吃的进美国，逐项查 USDA、CBP 官方原文', font=mid, fill=INK)
-d.text((88, 322), 'Food from China to the US, checked against official rules', font=small, fill=INK2)
-chips = [('申报后通常放行', 'green'), ('看成分或包装，申报后由官员决定', 'amber'), ('禁止携带', 'red'), ('没查到官方规定', 'slate')]
-x, y = 88, 390
-for text, scale in chips:
-    w = d.textlength(text, font=small) + 40
-    if x + w > W - 88:
-        x, y = 88, y + 70
-    d.rounded_rectangle([x, y, x + w, y + 54], radius=12, fill=hexrgb(C[scale][f'{scale}3']))
-    d.text((x + 20, y + 9), text, font=small, fill=hexrgb(C[scale][f'{scale}12']))
-    x += w + 14
-d.text((88, 530), '所有食品都必须申报 · 中文 English Français Español', font=small, fill=BRAND)
-im.save('public/og.png', optimize=True)
+
+def wrap(d, text, font, width):
+    lines, cur = [], ''
+    tokens = text.split(' ') if ' ' in text else list(text)
+    sep = ' ' if ' ' in text else ''
+    for t in tokens:
+        trial = (cur + sep + t) if cur else t
+        if d.textlength(trial, font=font) <= width:
+            cur = trial
+        else:
+            lines.append(cur); cur = t
+    return lines + [cur]
+
+for loc, m in M.items():
+    im = Image.new('RGB', (W, H), CANVAS)
+    d = ImageDraw.Draw(im)
+    d.rounded_rectangle([40, 40, W - 40, H - 40], radius=32, fill=SURFACE)
+    im.paste(mark(132), (88, 92))
+    d.text((250, 92), '能带吗', font=big, fill=INK)
+    d.text((254, 190), 'Customs Snack Check', font=mid, fill=INK2)
+    y = 262
+    for line in wrap(d, m['h1'], mid, W - 176)[:2]:
+        d.text((88, y), line, font=mid, fill=INK); y += 52
+    keys = [('ok', 'green'), ('depends', 'amber'), ('banned', 'red'), ('unknown', 'slate')]
+    x, y = 88, y + 22
+    for key, scale in keys:
+        text = m['labels'][key]['full' if loc == 'zh' and key != 'unknown' else 'short']
+        w = d.textlength(text, font=small) + 40
+        if x + w > W - 88:
+            x, y = 88, y + 70
+        d.rounded_rectangle([x, y, x + w, y + 54], radius=12, fill=hexrgb(C[scale][f'{scale}3']))
+        d.text((x + 20, y + 9), text, font=small, fill=hexrgb(C[scale][f'{scale}12']))
+        x += w + 14
+    d.text((88, 530), f"{m['always'].strip()} · {m['origin'].strip()}", font=small, fill=BRAND)
+    im.save(f'public/og-{loc}.png', optimize=True)
+    if loc == 'zh':
+        im.save('public/og.png', optimize=True)
 print('ok')

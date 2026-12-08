@@ -1556,7 +1556,8 @@
      "alias": [
       "beef jerky",
       "niu rou gan",
-      "viande séchée"
+      "viande séchée",
+      "bœuf séché"
      ]
     },
     "es": {
@@ -1567,7 +1568,8 @@
       "beef jerky",
       "niu rou gan",
       "cecina",
-      "carne seca"
+      "carne seca",
+      "cecina de res"
      ]
     }
    },
@@ -1799,16 +1801,17 @@
    "alias": [
     "火腿",
     "宣威火腿",
-    "火腿片"
+    "火腿片",
+    "ham"
    ],
-   "why": "猪肉制品，不允许入境。",
-   "why_en": "A pork product, not allowed.",
+   "why": "火腿是猪肉制品。CBP 写明大多数国家的鲜肉、干肉、罐装肉和肉制品都不能带。",
+   "why_en": "Ham is a pork product. CBP says fresh, dried or canned meat and meat products from most countries are not allowed.",
    "tip": null,
    "verified": "2026-12-08",
    "t": {
     "zh": {
      "name": "金华火腿",
-     "why": "猪肉制品，不允许入境。",
+     "why": "火腿是猪肉制品。CBP 写明大多数国家的鲜肉、干肉、罐装肉和肉制品都不能带。",
      "tip": null,
      "alias": [
       "火腿",
@@ -1818,13 +1821,15 @@
     },
     "en": {
      "name": "Jinhua ham",
-     "why": "A pork product, not allowed.",
+     "why": "Ham is a pork product. CBP says fresh, dried or canned meat and meat products from most countries are not allowed.",
      "tip": null,
-     "alias": []
+     "alias": [
+      "ham"
+     ]
     },
     "fr": {
      "name": "jambon de Jinhua",
-     "why": "Un produit à base de porc. Il ne peut pas entrer.",
+     "why": "Le jambon est un produit à base de porc. La CBP indique que la viande fraîche, séchée ou en conserve et les produits carnés de la plupart des pays sont interdits.",
      "tip": null,
      "alias": [
       "jinhua ham",
@@ -1834,7 +1839,7 @@
     },
     "es": {
      "name": "jamón de Jinhua",
-     "why": "Es un producto de cerdo. No puede entrar.",
+     "why": "El jamón es un producto de cerdo. La CBP indica que la carne fresca, seca o enlatada y los productos cárnicos de la mayoría de los países no se permiten.",
      "tip": null,
      "alias": [
       "jinhua ham",
@@ -1885,14 +1890,14 @@
     "肉干",
     "肉脯"
    ],
-   "why": "猪肉制品，不允许入境。",
-   "why_en": "A pork product, not allowed.",
+   "why": "猪肉脯是猪肉制品。CBP 写明大多数国家的鲜肉、干肉、罐装肉和肉制品都不能带。",
+   "why_en": "Pork jerky is a pork product. CBP says fresh, dried or canned meat and meat products from most countries are not allowed.",
    "tip": null,
    "verified": "2026-12-08",
    "t": {
     "zh": {
      "name": "猪肉脯",
-     "why": "猪肉制品，不允许入境。",
+     "why": "猪肉脯是猪肉制品。CBP 写明大多数国家的鲜肉、干肉、罐装肉和肉制品都不能带。",
      "tip": null,
      "alias": [
       "靖江猪肉脯",
@@ -1902,13 +1907,13 @@
     },
     "en": {
      "name": "Pork jerky",
-     "why": "A pork product, not allowed.",
+     "why": "Pork jerky is a pork product. CBP says fresh, dried or canned meat and meat products from most countries are not allowed.",
      "tip": null,
      "alias": []
     },
     "fr": {
      "name": "porc séché",
-     "why": "Un produit à base de porc. Il ne peut pas entrer.",
+     "why": "Le porc séché est un produit à base de porc. La CBP indique que la viande fraîche, séchée ou en conserve et les produits carnés de la plupart des pays sont interdits.",
      "tip": null,
      "alias": [
       "pork jerky",
@@ -1918,7 +1923,7 @@
     },
     "es": {
      "name": "carne seca de cerdo",
-     "why": "Es un producto de cerdo. No puede entrar.",
+     "why": "El cerdo seco es un producto de cerdo. La CBP indica que la carne fresca, seca o enlatada y los productos cárnicos de la mayoría de los países no se permiten.",
      "tip": null,
      "alias": [
       "pork jerky",
@@ -2670,7 +2675,11 @@
     "鸡蛋",
     "鸭蛋",
     "土鸡蛋",
-    "鹌鹑蛋"
+    "鹌鹑蛋",
+    "eggs",
+    "egg",
+    "fresh eggs",
+    "duck eggs"
    ],
    "why": "新鲜蛋只允许来自无禽流感、无新城疫地区。",
    "why_en": "Fresh eggs may come only from countries without avian flu and Newcastle disease.",
@@ -2692,7 +2701,12 @@
      "name": "Raw eggs",
      "why": "Fresh eggs may come only from countries without avian flu and Newcastle disease.",
      "tip": null,
-     "alias": []
+     "alias": [
+      "eggs",
+      "egg",
+      "fresh eggs",
+      "duck eggs"
+     ]
     },
     "fr": {
      "name": "œufs crus",
@@ -4220,14 +4234,14 @@
     "山西老陈醋",
     "镇江香醋"
    ],
-   "why": "调味品，一般允许入境。",
-   "why_en": "Condiments are generally admissible.",
+   "why": "醋属于调味品。CBP 写明醋和调味品一般允许入境，申报即可。",
+   "why_en": "Vinegar is a condiment. CBP says vinegars and condiments are generally admissible. Declare it.",
    "tip": null,
    "verified": "2026-12-08",
    "t": {
     "zh": {
      "name": "醋",
-     "why": "调味品，一般允许入境。",
+     "why": "醋属于调味品。CBP 写明醋和调味品一般允许入境，申报即可。",
      "tip": null,
      "alias": [
       "陈醋",
@@ -4238,13 +4252,13 @@
     },
     "en": {
      "name": "Chinese vinegar",
-     "why": "Condiments are generally admissible.",
+     "why": "Vinegar is a condiment. CBP says vinegars and condiments are generally admissible. Declare it.",
      "tip": null,
      "alias": []
     },
     "fr": {
      "name": "vinaigre chinois",
-     "why": "Un condiment. Il peut en général entrer.",
+     "why": "Le vinaigre est un condiment. La CBP indique que les vinaigres et condiments sont en général admis. Déclarez-le.",
      "tip": null,
      "alias": [
       "vinaigre",
@@ -4254,7 +4268,7 @@
     },
     "es": {
      "name": "vinagre chino",
-     "why": "Es un condimento. Por lo general puede entrar.",
+     "why": "El vinagre es un condimento. La CBP indica que los vinagres y condimentos en general se admiten. Decláralo.",
      "tip": null,
      "alias": [
       "vinagre",
@@ -4300,14 +4314,14 @@
     "藤椒油",
     "辣椒油"
    ],
-   "why": "食用油一般允许入境。",
-   "why_en": "Cooking oils are generally admissible.",
+   "why": "香油是食用油。CBP 写明油类一般允许入境，申报即可。",
+   "why_en": "Sesame oil is a cooking oil. CBP says oils are generally admissible. Declare it.",
    "tip": null,
    "verified": "2026-12-08",
    "t": {
     "zh": {
      "name": "香油",
-     "why": "食用油一般允许入境。",
+     "why": "香油是食用油。CBP 写明油类一般允许入境，申报即可。",
      "tip": null,
      "alias": [
       "芝麻油",
@@ -4318,13 +4332,13 @@
     },
     "en": {
      "name": "Sesame oil",
-     "why": "Cooking oils are generally admissible.",
+     "why": "Sesame oil is a cooking oil. CBP says oils are generally admissible. Declare it.",
      "tip": null,
      "alias": []
     },
     "fr": {
      "name": "huile de sésame",
-     "why": "Les huiles alimentaires peuvent en général entrer.",
+     "why": "L’huile de sésame est une huile alimentaire. La CBP indique que les huiles sont en général admises. Déclarez-la.",
      "tip": null,
      "alias": [
       "huile de sésame",
@@ -4334,7 +4348,7 @@
     },
     "es": {
      "name": "aceite de ajonjolí",
-     "why": "Los aceites comestibles por lo general pueden entrar.",
+     "why": "El aceite de sésamo es un aceite comestible. La CBP indica que los aceites en general se admiten. Decláralo.",
      "tip": null,
      "alias": [
       "aceite de ajonjolí",
@@ -4378,7 +4392,12 @@
     "老干妈",
     "辣椒酱",
     "油辣椒",
-    "豆豉"
+    "豆豉",
+    "辣椒油",
+    "chili oil",
+    "chilli oil",
+    "chili crisp",
+    "chili sauce"
    ],
    "why": "不含肉的调味酱，一般允许入境。",
    "why_en": "A meat-free condiment, generally admissible.",
@@ -4393,14 +4412,20 @@
       "老干妈",
       "辣椒酱",
       "油辣椒",
-      "豆豉"
+      "豆豉",
+      "辣椒油"
      ]
     },
     "en": {
      "name": "Lao Gan Ma chili crisp",
      "why": "A meat-free condiment, generally admissible.",
      "tip": "Lao Gan Ma also has flavors with minced beef or chicken oil. See those items.",
-     "alias": []
+     "alias": [
+      "chili oil",
+      "chilli oil",
+      "chili crisp",
+      "chili sauce"
+     ]
     },
     "fr": {
      "name": "sauce pimentée Lao Gan Ma aux haricots noirs",
@@ -4440,14 +4465,16 @@
     "laoganma",
     "lajiaojiang",
     "youlajiao",
-    "douchi"
+    "douchi",
+    "lajiaoyou"
    ],
    "pyi": [
     "lgmfwdc",
     "lgm",
     "ljj",
     "ylj",
-    "dc"
+    "dc",
+    "ljy"
    ]
   },
   {
@@ -4793,14 +4820,14 @@
     "红腐乳",
     "臭豆腐乳"
    ],
-   "why": "调味品，一般允许入境。",
-   "why_en": "A condiment, generally admissible.",
+   "why": "腐乳是不含肉的调味品。CBP 写明调味品一般允许入境，申报即可。",
+   "why_en": "Fermented tofu is a meat-free condiment. CBP says condiments are generally admissible. Declare it.",
    "tip": null,
    "verified": "2026-12-08",
    "t": {
     "zh": {
      "name": "腐乳",
-     "why": "调味品，一般允许入境。",
+     "why": "腐乳是不含肉的调味品。CBP 写明调味品一般允许入境，申报即可。",
      "tip": null,
      "alias": [
       "豆腐乳",
@@ -4810,13 +4837,13 @@
     },
     "en": {
      "name": "Fermented tofu",
-     "why": "A condiment, generally admissible.",
+     "why": "Fermented tofu is a meat-free condiment. CBP says condiments are generally admissible. Declare it.",
      "tip": null,
      "alias": []
     },
     "fr": {
      "name": "tofu fermenté",
-     "why": "Un condiment. Il peut en général entrer.",
+     "why": "Le tofu fermenté est un condiment sans viande. La CBP indique que les condiments sont en général admis. Déclarez-le.",
      "tip": null,
      "alias": [
       "fu ru",
@@ -4826,7 +4853,7 @@
     },
     "es": {
      "name": "tofu fermentado",
-     "why": "Es un condimento. Por lo general puede entrar.",
+     "why": "El tofu fermentado es un condimento sin carne. La CBP indica que los condimentos en general se admiten. Decláralo.",
      "tip": null,
      "alias": [
       "fu ru",
@@ -5037,14 +5064,14 @@
    "alias": [
     "莲花味精"
    ],
-   "why": "不含肉的调味品。",
-   "why_en": "A meat-free seasoning.",
+   "why": "味精是不含肉的调味品。CBP 写明调味品一般允许入境，申报即可。",
+   "why_en": "MSG is a meat-free seasoning. CBP says condiments are generally admissible. Declare it.",
    "tip": null,
    "verified": "2026-12-08",
    "t": {
     "zh": {
      "name": "味精",
-     "why": "不含肉的调味品。",
+     "why": "味精是不含肉的调味品。CBP 写明调味品一般允许入境，申报即可。",
      "tip": null,
      "alias": [
       "莲花味精"
@@ -5052,13 +5079,13 @@
     },
     "en": {
      "name": "MSG",
-     "why": "A meat-free seasoning.",
+     "why": "MSG is a meat-free seasoning. CBP says condiments are generally admissible. Declare it.",
      "tip": null,
      "alias": []
     },
     "fr": {
      "name": "glutamate monosodique",
-     "why": "Un assaisonnement sans viande.",
+     "why": "Le glutamate est un assaisonnement sans viande. La CBP indique que les condiments sont en général admis. Déclarez-le.",
      "tip": null,
      "alias": [
       "glutamate",
@@ -5069,7 +5096,7 @@
     },
     "es": {
      "name": "glutamato monosódico",
-     "why": "Es un sazonador sin carne.",
+     "why": "El glutamato es un condimento sin carne. La CBP indica que los condimentos en general se admiten. Decláralo.",
      "tip": null,
      "alias": [
       "glutamato",
@@ -6645,7 +6672,10 @@
     "花菇",
     "冬菇",
     "蘑菇干",
-    "菌菇"
+    "菌菇",
+    "dried mushrooms",
+    "dried mushroom",
+    "mushrooms"
    ],
    "why": "ACIR 对香菇等食用菌写明不需要许可证，到港接受检查即可。",
    "why_en": "ACIR says no permit is required for edible mushrooms such as shiitake, subject to port inspection.",
@@ -6668,7 +6698,11 @@
      "name": "Dried shiitake",
      "why": "ACIR says no permit is required for edible mushrooms such as shiitake, subject to port inspection.",
      "tip": null,
-     "alias": []
+     "alias": [
+      "dried mushrooms",
+      "dried mushroom",
+      "mushrooms"
+     ]
     },
     "fr": {
      "name": "shiitakés séchés",
@@ -10645,14 +10679,14 @@
     "花苗",
     "植物"
    ],
-   "why": "带土的植物禁止入境。",
-   "why_en": "Plants in soil are prohibited.",
+   "why": "APHIS 写明带土的植物禁止入境，盆栽一般都带土。",
+   "why_en": "APHIS says plants in soil are prohibited, and potted plants almost always come with soil.",
    "tip": null,
    "verified": "2026-12-08",
    "t": {
     "zh": {
      "name": "带土盆栽",
-     "why": "带土的植物禁止入境。",
+     "why": "APHIS 写明带土的植物禁止入境，盆栽一般都带土。",
      "tip": null,
      "alias": [
       "盆栽",
@@ -10663,13 +10697,13 @@
     },
     "en": {
      "name": "Potted plants with soil",
-     "why": "Plants in soil are prohibited.",
+     "why": "APHIS says plants in soil are prohibited, and potted plants almost always come with soil.",
      "tip": null,
      "alias": []
     },
     "fr": {
      "name": "plantes en pot avec terre",
-     "why": "Les plantes avec de la terre sont interdites.",
+     "why": "L’APHIS indique que les plantes en terre sont interdites, et une plante en pot a presque toujours de la terre.",
      "tip": null,
      "alias": [
       "plante en pot",
@@ -10680,7 +10714,7 @@
     },
     "es": {
      "name": "plantas en maceta con tierra",
-     "why": "Las plantas con tierra están prohibidas.",
+     "why": "APHIS indica que las plantas con tierra están prohibidas, y una planta en maceta casi siempre lleva tierra.",
      "tip": null,
      "alias": [
       "planta en maceta",
@@ -11380,7 +11414,10 @@
     "黄桃干",
     "冻干榴莲",
     "dried fruit",
-    "freeze dried fruit"
+    "freeze dried fruit",
+    "dried mango",
+    "dried durian",
+    "dried strawberries"
    ],
    "why": "干果大多要满足特殊条件才能进，包装零食由官员按成分判断。",
    "why_en": "Most dried fruit needs special clearance. Packaged snacks are judged by the officer.",
@@ -11410,7 +11447,10 @@
      "tip": null,
      "alias": [
       "dried fruit",
-      "freeze dried fruit"
+      "freeze dried fruit",
+      "dried mango",
+      "dried durian",
+      "dried strawberries"
      ]
     },
     "fr": {

@@ -14,7 +14,12 @@ export default defineConfig({
       filter: (page) => /\/(zh|en|fr|es)\//.test(page) && !page.includes('/404'),
       i18n: { defaultLocale: 'en', locales: { zh: 'zh-CN', en: 'en', fr: 'fr', es: 'es' } },
       // Every page shows data checked on the same date.
-      serialize: (item) => ({ ...item, lastmod: new Date(VERIFIED).toISOString() }),
+      serialize: (item) => {
+        // Add x-default, pointing at the English page, next to the four locale alternates.
+        const en = item.links?.find((l) => l.lang === 'en');
+        const links = en ? [...item.links, { lang: 'x-default', url: en.url }] : item.links;
+        return { ...item, links, lastmod: new Date(VERIFIED).toISOString() };
+      },
     }),
   ],
 });

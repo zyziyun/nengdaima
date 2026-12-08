@@ -21,6 +21,7 @@ const [tip1, tip2] = splitAt(a.tip, 'link');
 <Base locale={locale} title={a.title} description={a.description} path="/about/">
   <h1>{a.h1}</h1>
   <p class="lede">{a.lede}</p>
+  <p>{m.home.diff}</p>
   {a.sections.map((s) => (<><h2>{s.h}</h2>{s.ps.map((p) => <p>{p}</p>)}</>))}
 
   <h2>{a.legendH}</h2>

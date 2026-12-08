@@ -185,7 +185,8 @@
     "beef jerky",
     "niu rou gan",
     "cecina",
-    "carne seca"
+    "carne seca",
+    "cecina de res"
    ]
   },
   "chinese-sausage": {
@@ -208,7 +209,7 @@
   },
   "jinhua-ham": {
    "name": "jamón de Jinhua",
-   "why": "Es un producto de cerdo. No puede entrar.",
+   "why": "El jamón es un producto de cerdo. La CBP indica que la carne fresca, seca o enlatada y los productos cárnicos de la mayoría de los países no se permiten.",
    "alias": [
     "jinhua ham",
     "jamón chino",
@@ -217,7 +218,7 @@
   },
   "pork-jerky": {
    "name": "carne seca de cerdo",
-   "why": "Es un producto de cerdo. No puede entrar.",
+   "why": "El cerdo seco es un producto de cerdo. La CBP indica que la carne fresca, seca o enlatada y los productos cárnicos de la mayoría de los países no se permiten.",
    "alias": [
     "pork jerky",
     "rou fu",
@@ -490,7 +491,7 @@
   },
   "vinegar": {
    "name": "vinagre chino",
-   "why": "Es un condimento. Por lo general puede entrar.",
+   "why": "El vinagre es un condimento. La CBP indica que los vinagres y condimentos en general se admiten. Decláralo.",
    "alias": [
     "vinagre",
     "cu",
@@ -499,7 +500,7 @@
   },
   "sesame-oil": {
    "name": "aceite de ajonjolí",
-   "why": "Los aceites comestibles por lo general pueden entrar.",
+   "why": "El aceite de sésamo es un aceite comestible. La CBP indica que los aceites en general se admiten. Decláralo.",
    "alias": [
     "aceite de ajonjolí",
     "aceite de sésamo",
@@ -558,7 +559,7 @@
   },
   "fermented-tofu": {
    "name": "tofu fermentado",
-   "why": "Es un condimento. Por lo general puede entrar.",
+   "why": "El tofu fermentado es un condimento sin carne. La CBP indica que los condimentos en general se admiten. Decláralo.",
    "alias": [
     "fu ru",
     "tofu fermentado",
@@ -588,7 +589,7 @@
   },
   "msg": {
    "name": "glutamato monosódico",
-   "why": "Es un sazonador sin carne.",
+   "why": "El glutamato es un condimento sin carne. La CBP indica que los condimentos en general se admiten. Decláralo.",
    "alias": [
     "glutamato",
     "msg",
@@ -1225,7 +1226,7 @@
   },
   "potted-plant": {
    "name": "plantas en maceta con tierra",
-   "why": "Las plantas con tierra están prohibidas.",
+   "why": "APHIS indica que las plantas con tierra están prohibidas, y una planta en maceta casi siempre lleva tierra.",
    "alias": [
     "planta en maceta",
     "bonsái",

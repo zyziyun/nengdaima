@@ -24,7 +24,7 @@ const m = t(locale);
 const href = (p: string) => localePath(locale, p);
 const abs = (l: Locale) => new URL(localePath(l, path), SITE.url).href;
 const canonical = abs(locale);
-const og = new URL('/og.png', SITE.url).href;
+const og = new URL(`/og-${locale}.png`, SITE.url).href;
 const nav = [
   { p: '/', label: m.nav.search, icon: 'search' },
   { p: '/c/', label: m.nav.cats, icon: 'layout-grid' },
