@@ -14,7 +14,7 @@ export const SITE = {
   // Optional no-login form (Tally, Google Forms). When set, report links show it first.
   reportFormUrl: '',
   // Sister product: visa travel checker. It has Chinese and English only.
-  visaCheckUrl: { zh: 'https://visa-travel-check.vercel.app/zh/', en: 'https://visa-travel-check.vercel.app/' },
+  visaCheckUrl: { zh: 'https://visa-travel-check.pages.dev/zh/', en: 'https://visa-travel-check.pages.dev/' },
 };
 
 // Plausible analytics. Leave domain empty to load nothing.

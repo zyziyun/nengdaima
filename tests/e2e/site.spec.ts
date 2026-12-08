@@ -139,7 +139,7 @@ test.describe('mobile layout and PWA basics', () => {
     await page.goto('/zh/item/chinese-sausage/');
     await expect(page).toHaveTitle(/腊肠能带进美国吗/);
     await expect(page.locator('meta[name="description"]')).toHaveAttribute('content', /腊肠/);
-    await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', 'https://nengdaima-us.vercel.app/zh/item/chinese-sausage/');
+    await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', 'https://nengdaima-us.pages.dev/zh/item/chinese-sausage/');
     const ld = await page.locator('script[type="application/ld+json"]').first().textContent();
     expect(JSON.parse(ld!)['@type']).toBe('FAQPage');
   });

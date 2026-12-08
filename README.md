@@ -2,7 +2,7 @@
 
 A bilingual, mobile-first PWA that answers one question for people flying from mainland China to the United States: can I bring this food, and what do the official rules say?
 
-Live: https://nengdaima-us.vercel.app
+Live: https://nengdaima-us.pages.dev
 
 ## What it does
 - Fuzzy search in Chinese, full pinyin, pinyin initials and English, with typo tolerance.
