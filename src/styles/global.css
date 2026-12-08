@@ -301,3 +301,7 @@ ol.steps li { margin: 10px 0; }
 @media (prefers-reduced-motion: reduce) {
   .vbar { transition: none; }
 }
+
+/* fr and es names are stored lowercase so they read well mid-sentence; capitalize them where they stand alone. */
+:is([lang="fr"], [lang="es"]) :is(.card .title, .vbar b, .mini-list a, .related a, .list-row .nm)::first-letter { text-transform: uppercase; }
+:is([lang="fr"], [lang="es"]) :is(.vbar b, .mini-list a, .related a) { display: inline-block; }
