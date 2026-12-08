@@ -1,0 +1,16 @@
+{
+  "name": "能带吗 · 中国食品入境美国查询",
+  "short_name": "能带吗",
+  "description": "从中国大陆带吃的进美国，逐项查 USDA、CBP 官方规定。",
+  "lang": "zh-CN",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#faf7f2",
+  "theme_color": "#b4372b",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
