@@ -1,8 +1,8 @@
 import { describe, it, expect } from 'vitest';
 import fs from 'node:fs';
-import { search, normalize, levenshtein, type IndexRow } from '../../src/lib/search';
+import { search, normalize, levenshtein, type IndexRow } from '../../src/core/search';
 
-const index: IndexRow[] = JSON.parse(fs.readFileSync('public/search-index.json', 'utf8'));
+const index: IndexRow[] = JSON.parse(fs.readFileSync('public/search/zh.json', 'utf8'));
 const top = (q: string) => search(index, q)[0]?.row.s;
 const slugs = (q: string, n = 5) => search(index, q).slice(0, n).map((h) => h.row.s);
 

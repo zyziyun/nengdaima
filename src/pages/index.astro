@@ -1,158 +1,43 @@
 ---
-import Base from '../layouts/Base.astro';
-import ItemCard from '../components/ItemCard.astro';
-import Mark from '../components/Mark.astro';
-import Disclaimer from '../components/Disclaimer.astro';
-import AdSlot from '../components/AdSlot.astro';
-import Report from '../components/Report.astro';
-import data from '../data/items.json';
+// Language landing. On Vercel, vercel.json redirects '/' by cookie and Accept-Language before this page is served.
+// This page is the fallback: it repeats the same choice in the browser and lists all four languages.
 import { SITE } from '../config/site';
-import { LABELS, MARKS, ALWAYS_DECLARE_ZH, ORIGIN_NOTE_ZH, type Label } from '../lib/labels';
-
-const popular = ['pork-floss', 'egg-yolk-mooncake', 'chinese-sausage', 'tea-leaves', 'dried-shiitake', 'instant-noodles', 'latiao', 'milk-powder', 'beef-jerky', 'red-dates', 'chenpi', 'fresh-fruit']
-  .map((s) => data.items.find((i) => i.slug === s)!)
-  .filter(Boolean);
-const hints = ['月饼', '肉松', '方便面', '茶叶', '中药', '水果'];
-const counts = Object.fromEntries(data.categories.map((c) => [c.key, data.items.filter((i) => i.cat === c.key).length]));
-const jsonld = {
-  '@context': 'https://schema.org',
-  '@type': 'WebSite',
-  name: `${SITE.nameZh} ${SITE.nameEn}`,
-  url: SITE.url + '/',
-  inLanguage: ['zh-CN', 'en'],
-  potentialAction: { '@type': 'SearchAction', target: `${SITE.url}/?q={search_term_string}`, 'query-input': 'required name=search_term_string' },
-};
-const labelsForClient = Object.fromEntries(Object.entries(LABELS).map(([k, v]) => [k, v.zh]));
+import { LOCALES, t, localePath } from '../core/i18n';
+import { color } from '../core/tokens';
+const hreflang = { zh: 'zh-CN', en: 'en', fr: 'fr', es: 'es' } as const;
 ---
-<Base title="能带吗：从中国带吃的进美国，逐项查官方规定" description={`月饼、肉松、腊肠、茶叶、中药材能不能带进美国？${data.items.length} 种常见食品逐项给出结论和 USDA、CBP、FDA 官方原文。所有食品都必须申报。`} path="/" jsonld={jsonld}>
-  <section class="hero">
-    <h1>从中国带吃的进美国，能带吗？</h1>
-    <p class="lede">{data.items.length} 种常见食品，中文、拼音、英文都能搜。每条结论都附 USDA、CBP、FDA 官网原文。</p>
-    <form class="search" role="search" action="/" method="get" id="search-form">
-      <div class="box">
-        <label for="q" class="sr-only">搜索食品</label>
-        <input id="q" name="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="比如 月饼、rousong、beef jerky" aria-describedby="search-status" aria-controls="results" />
-        <button type="button" class="clear" aria-label="清空" hidden>×</button>
-      </div>
-      <button type="submit" class="go">查</button>
-    </form>
-    <div class="chips" aria-label="常搜">
-      {hints.map((h) => <button type="button" data-hint={h}>{h}</button>)}
-    </div>
-    <p class="rule-note"><strong>{ALWAYS_DECLARE_ZH}</strong> · {ORIGIN_NOTE_ZH}</p>
-  </section>
-
-  <p id="search-status" class="muted small" aria-live="polite"></p>
-  <ul class="results" id="results" aria-label="搜索结果"></ul>
-  <div id="no-result" class="empty" hidden>
-    <p><span class="badge unknown">{LABELS.unknown.zh}</span></p>
-    <p>我们的清单里没有“<span id="miss-q"></span>”，我们不会猜。可以去官方工具查：植物类用 <a href="https://acir.aphis.usda.gov/s/" rel="noopener" target="_blank">APHIS ACIR</a>，肉蛋奶类用 <a href="https://efile.aphis.usda.gov/s/vs-permitting-assistant" rel="noopener" target="_blank">VS Permitting Assistant</a>。到了美国一律申报。</p>
-    <p class="small"><Report text="告诉我们这个东西，查到官方规定后加进来" /></p>
-  </div>
-
-  <div id="browse">
-    <h2>大家最常问</h2>
-    <ul class="results">
-      {popular.map((i) => <ItemCard item={i} />)}
-    </ul>
-
-    <h2>四种结论</h2>
-    <div class="card">
-      <ul class="legend">
-        {(Object.keys(LABELS) as Label[]).map((k) => (
-          <li><Mark label={k} /><span class={`badge ${k}`}>{LABELS[k].zh}</span></li>
-        ))}
-      </ul>
-      <p class="small muted">没有“可以带”这个结论。按 APHIS 和 CBP 的要求，所有农产品和食品入境都要申报，申报了就算被没收也不会罚款。</p>
-    </div>
-
-    <h2>按分类看</h2>
-    <ul class="cats">
-      {data.categories.map((c) => (
-        <li><a href={`/c/${c.key}/`}><span class="ic" aria-hidden="true">{c.icon}</span><span><span class="n">{c.zh}</span><span class="c">{counts[c.key]} 项</span></span></a></li>
-      ))}
-    </ul>
-  </div>
-
-  <AdSlot slot="home" />
-  <Disclaimer />
-  <script type="application/json" id="labels" set:html={JSON.stringify({ zh: labelsForClient, marks: MARKS })} />
-</Base>
-
-<script>
-  import { search, type IndexRow } from '../lib/search';
-  const { zh: LABEL_ZH, marks: MARK } = JSON.parse(document.getElementById('labels')!.textContent!) as { zh: Record<string, string>; marks: Record<string, string> };
-  const input = document.getElementById('q') as HTMLInputElement;
-  const clear = document.querySelector('.search .clear') as HTMLButtonElement;
-  const list = document.getElementById('results')!;
-  const status = document.getElementById('search-status')!;
-  const none = document.getElementById('no-result')!;
-  const browse = document.getElementById('browse')!;
-  const missQ = document.getElementById('miss-q')!;
-  let index: IndexRow[] | null = null;
-  let loading: Promise<IndexRow[]> | null = null;
-  let timer = 0;
-  let lastLogged = '';
-  const mobile = () => window.matchMedia('(max-width: 1023px)').matches;
-
-  const load = () => (loading ??= fetch('/search-index.json').then((r) => r.json()).then((d) => (index = d)));
-  const esc = (s: string) => s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!);
-  const row = (r: IndexRow) =>
-    `<li class="result"><span class="mark ${r.l}" aria-hidden="true">${MARK[r.l]}</span><div class="head"><a class="title" href="/item/${r.s}/">${esc(r.z)}</a><span class="en" lang="en">${esc(r.e)}</span></div><span class="badge ${r.l}">${LABEL_ZH[r.l]}</span>${r.w ? `<p class="why">${esc(r.w)}</p>` : ''}</li>`;
-
-  async function run(q: string, push = true) {
-    clear.hidden = !q;
-    const url = new URL(location.href);
-    if (q) url.searchParams.set('q', q); else url.searchParams.delete('q');
-    if (push) history.replaceState(null, '', url);
-    if (!q.trim()) {
-      list.innerHTML = '';
-      status.textContent = '';
-      none.hidden = true;
-      browse.hidden = false;
-      return;
-    }
-    const idx = index ?? (await load());
-    const hits = search(idx, q, 12);
-    browse.hidden = true;
-    if (!hits.length) {
-      list.innerHTML = '';
-      none.hidden = false;
-      missQ.textContent = q;
-      status.textContent = '没有找到匹配的食品';
-    } else {
-      none.hidden = true;
-      status.textContent = `找到 ${hits.length} 项`;
-      list.innerHTML = hits.map((h) => row(h.row)).join('');
-    }
-    const w = window as unknown as { plausible?: (n: string, o?: object) => void };
-    clearTimeout(timer);
-    timer = window.setTimeout(() => {
-      if (q !== lastLogged) { lastLogged = q; w.plausible?.(hits.length ? 'Search' : 'Search Miss', { props: { q: q.slice(0, 40) } }); }
-    }, 1500);
-  }
-
-  // On phones the keyboard covers half the screen, so lift the search box to the top.
-  const lift = () => {
-    if (!mobile()) return;
-    const header = document.querySelector('.top') as HTMLElement;
-    const y = input.getBoundingClientRect().top + window.scrollY - header.offsetHeight - 8;
-    window.scrollTo({ top: y, behavior: 'smooth' });
-  };
-  input.addEventListener('focus', () => { load(); setTimeout(lift, 250); });
-  input.addEventListener('input', () => run(input.value));
-  document.getElementById('search-form')!.addEventListener('submit', (e) => {
-    e.preventDefault();
-    run(input.value).then(() => {
-      const links = list.querySelectorAll<HTMLAnchorElement>('a.title');
-      if (links.length === 1) location.href = links[0].href;
-      else if (mobile()) input.blur();
-    });
-  });
-  clear.addEventListener('click', () => { input.value = ''; run(''); input.focus(); });
-  document.querySelectorAll<HTMLButtonElement>('[data-hint]').forEach((b) =>
-    b.addEventListener('click', () => { input.value = b.dataset.hint!; run(input.value); lift(); }),
-  );
-  const initial = new URL(location.href).searchParams.get('q');
-  if (initial) { input.value = initial; run(initial, false); }
-</script>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{SITE.nameZh} · {SITE.nameEn}</title>
+  <meta name="description" content={t('en').home.description.replace('{n}', '143')} />
+  <link rel="canonical" href={new URL('/en/', SITE.url).href} />
+  {LOCALES.map((l) => <link rel="alternate" hreflang={hreflang[l]} href={new URL(localePath(l), SITE.url).href} />)}
+  <link rel="alternate" hreflang="x-default" href={new URL('/en/', SITE.url).href} />
+  <meta name="theme-color" content={color.brand} />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <script is:inline>
+    (function () {
+      var L = ['zh', 'en', 'fr', 'es'];
+      var pick = (document.cookie.match(/(?:^|; )ndm-lang=([a-z]{2})/) || [])[1];
+      try { pick = pick || localStorage.getItem('ndm-lang'); } catch (e) {}
+      if (L.indexOf(pick) < 0) {
+        pick = 'en';
+        var langs = navigator.languages || [navigator.language || ''];
+        for (var i = 0; i < langs.length; i++) { var c = String(langs[i]).toLowerCase().split('-')[0]; if (L.indexOf(c) >= 0) { pick = c; break; } }
+      }
+      location.replace('/' + pick + '/' + location.search);
+    })();
+  </script>
+  <style>
+    body { font-family: -apple-system, "PingFang SC", sans-serif; font-size: 18px; padding: 48px 24px; text-align: center; }
+    a { display: inline-block; margin: 8px; padding: 12px 20px; min-height: 48px; font-size: 18px; }
+  </style>
+</head>
+<body>
+  <h1>{SITE.nameZh} · {SITE.nameEn}</h1>
+  <nav>{LOCALES.map((l) => <a href={localePath(l)} hreflang={hreflang[l]} lang={hreflang[l]}>{t('en').lang[l]}</a>)}</nav>
+</body>
+</html>

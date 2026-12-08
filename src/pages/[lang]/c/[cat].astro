@@ -1,0 +1,30 @@
+---
+import Base from '../../../layouts/Base.astro';
+import ItemCard from '../../../components/ItemCard.astro';
+import Disclaimer from '../../../components/Disclaimer.astro';
+import { LOCALES, t, fmt, localePath, type Locale } from '../../../core/i18n';
+import { CATEGORIES, itemsIn, itemText, labelOf } from '../../../core/items';
+import { GROUP_ORDER } from '../../../core/labels';
+
+export function getStaticPaths() {
+  return LOCALES.flatMap((lang) => CATEGORIES.map((c) => ({ params: { lang, cat: c.key }, props: { locale: lang, cat: c } })));
+}
+const { cat, locale } = Astro.props as { cat: (typeof CATEGORIES)[number]; locale: Locale };
+const m = t(locale);
+const name = m.cats[cat.key as keyof typeof m.cats];
+const items = itemsIn(cat.key);
+const groups = GROUP_ORDER.map((l) => ({ l, items: items.filter((i) => labelOf(i) === l) })).filter((g) => g.items.length);
+const names = items.slice(0, 6).map((i) => itemText(i, locale).name).join(m.meta.listSep);
+---
+<Base locale={locale} title={fmt(m.cat.title, { cat: name, n: items.length })} description={fmt(m.cat.description, { names, cat: name })} path={`/c/${cat.key}/`} cat={cat.key}>
+  <p class="crumbs"><a href={localePath(locale, '/')}>{m.item.home}</a> / <a href={localePath(locale, '/c/')}>{m.cat.crumb}</a></p>
+  <h1><span aria-hidden="true">{cat.icon}</span> {name}</h1>
+  <p class="lede">{m.cat.lede}</p>
+  {groups.map((g) => (
+    <section>
+      <h2>{m.labels[g.l].full}<span class="muted small">{fmt(m.cat.groupCount, { n: g.items.length })}</span></h2>
+      <ul class="results">{g.items.map((i) => <ItemCard item={i} locale={locale} />)}</ul>
+    </section>
+  ))}
+  <Disclaimer locale={locale} />
+</Base>

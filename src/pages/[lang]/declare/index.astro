@@ -1,0 +1,79 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Disclaimer from '../../../components/Disclaimer.astro';
+import { Q } from '../../../../data/quotes.mjs';
+import { SOURCES } from '../../../../data/sources.mjs';
+import { t, fmt, localePath, type Locale } from '../../../core/i18n';
+import { VERIFIED } from '../../../core/items';
+import { langPaths, splitAt } from '../../../lib/paths';
+
+export const getStaticPaths = langPaths;
+const { locale } = Astro.props as { locale: Locale };
+const m = t(locale);
+const d = m.declare;
+const cite = (k: keyof typeof Q) => ({ text: Q[k].text, ...SOURCES[Q[k].src] });
+const official = [cite('declareAll'), cite('q11'), cite('noPenaltyIfDeclared'), cite('keepPackaging'), cite('inspectorsFinal')];
+const penalties = [cite('penaltyUpTo1000'), cite('penalty300'), cite('mailSameFines')];
+const [listBefore, listAfter] = splitAt(d.listNote, 'list');
+const jsonld = {
+  '@context': 'https://schema.org',
+  '@type': 'HowTo',
+  name: d.howtoName,
+  inLanguage: m.meta.htmlLang,
+  step: d.howto.map((s) => ({ '@type': 'HowToStep', name: s.name, text: s.text })),
+};
+---
+<Base locale={locale} title={d.title} description={d.description} path="/declare/" jsonld={jsonld}>
+  <h1>{d.h1}</h1>
+  <p class="lede">{d.lede}</p>
+
+  <section>
+    <h2>{d.stepsH}</h2>
+    <div class="card">
+      <ol class="steps">
+        {d.steps.map((s) => <li><strong>{s.b}</strong>{locale === 'zh' ? '' : ' '}{s.t}</li>)}
+      </ol>
+      <p class="small">{listBefore}<a href={localePath(locale, '/list/')}>{d.listLink}</a>{listAfter}</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>{d.officialH}</h2>
+    {official.map((c) => (
+      <div class="source">
+        <div class="agency">{c.agency}</div>
+        <a href={c.url} rel="noopener" target="_blank" lang="en">{c.title}</a>
+        <blockquote lang="en">{c.text}</blockquote>
+      </div>
+    ))}
+  </section>
+
+  <section>
+    <h2>{d.penaltiesH}</h2>
+    <p>{d.penaltiesIntro}</p>
+    {penalties.map((c) => (
+      <div class="source">
+        <div class="agency">{c.agency}</div>
+        <a href={c.url} rel="noopener" target="_blank" lang="en">{c.title}</a>
+        <blockquote lang="en">{c.text}</blockquote>
+      </div>
+    ))}
+  </section>
+
+  <section>
+    <h2>{d.chinaH}</h2>
+    <p>{d.chinaText}</p>
+    <div class="source">
+      <div class="agency">{SOURCES.aphis_region.agency}</div>
+      <a href={SOURCES.aphis_region.url} rel="noopener" target="_blank" lang="en">{SOURCES.aphis_region.title}</a>
+      <p class="small muted">{fmt(d.chinaUpdated, { updated: SOURCES.aphis_region.page_updated ?? '', date: VERIFIED })}</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>{d.mailH}</h2>
+    <p>{d.mailText}</p>
+  </section>
+
+  <Disclaimer locale={locale} />
+</Base>

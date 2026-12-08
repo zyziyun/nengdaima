@@ -1,7 +1,11 @@
 ---
 import Report from './Report.astro';
+import { t, type Locale } from '../core/i18n';
+const { locale } = Astro.props as { locale: Locale };
+const m = t(locale);
+const [before, after] = m.disclaimer.text.split('{report}');
 ---
 <aside class="disclaimer" role="note">
-  <strong>信息参考，不构成法律意见，以美国海关现场为准。</strong>
-  能不能入境由 CBP 官员现场决定。规定会随疫情变化，出发前点开官方原文再确认一次。发现过时的地方，请<Report text="告诉我们" />。
+  <strong>{m.disclaimer.strong}</strong>
+  {before}<Report locale={locale} text={m.disclaimer.report} />{after}
 </aside>

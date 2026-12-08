@@ -1,11 +1,12 @@
 ---
 import { ADS } from '../config/site';
-const { slot } = Astro.props as { slot: keyof typeof ADS.slots };
+import { t, type Locale } from '../core/i18n';
+const { slot, locale } = Astro.props as { slot: keyof typeof ADS.slots; locale: Locale };
 const on = ADS.enabled && !ADS.client.includes('X');
 ---
 {on && (
   <div class="ad no-print">
-    <div class="ad-label">广告</div>
+    <div class="ad-label">{t(locale).ads.label}</div>
     <ins class="adsbygoogle" style="display:block" data-ad-client={ADS.client} data-ad-slot={ADS.slots[slot]} data-ad-format="auto" data-full-width-responsive="true"></ins>
     <script is:inline async src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADS.client}`} crossorigin="anonymous"></script>
     <script is:inline>(window.adsbygoogle = window.adsbygoogle || []).push({});</script>

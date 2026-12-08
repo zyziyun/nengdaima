@@ -7,5 +7,11 @@ export default defineConfig({
   site: SITE_URL,
   trailingSlash: 'always',
   build: { format: 'directory', inlineStylesheets: 'always' },
-  integrations: [sitemap({ filter: (page) => !page.includes('/404') })],
+  integrations: [
+    sitemap({
+      // Locale pages only; '/' is a language redirect and 404 is not a page.
+      filter: (page) => /\/(zh|en|fr|es)\//.test(page) && !page.includes('/404'),
+      i18n: { defaultLocale: 'en', locales: { zh: 'zh-CN', en: 'en', fr: 'fr', es: 'es' } },
+    }),
+  ],
 });

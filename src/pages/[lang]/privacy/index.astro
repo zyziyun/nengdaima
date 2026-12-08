@@ -1,0 +1,21 @@
+---
+import Base from '../../../layouts/Base.astro';
+import { ANALYTICS, ADS, AFFILIATE } from '../../../config/site';
+import { t, type Locale } from '../../../core/i18n';
+import { langPaths } from '../../../lib/paths';
+export const getStaticPaths = langPaths;
+const { locale } = Astro.props as { locale: Locale };
+const p = t(locale).privacy;
+---
+<Base locale={locale} title={p.title} description={p.description} path="/privacy/">
+  <h1>{p.h1}</h1>
+  <div class="card">
+    <p>{p.noAccount}</p>
+    <p>{p.list}</p>
+    <p>{p.lang}</p>
+    <p>{ANALYTICS.plausibleDomain ? p.analyticsOn : p.analyticsOff}</p>
+    <p>{ADS.enabled ? p.adsOn : p.adsOff}</p>
+    {AFFILIATE.travelInsurance.enabled && <p>{p.aff}</p>}
+    <p>{p.host}</p>
+  </div>
+</Base>

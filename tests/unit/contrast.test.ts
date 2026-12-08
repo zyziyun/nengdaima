@@ -51,7 +51,7 @@ describe('contrast', () => {
   it.each(ui)('%s is at least 3:1', (_n, fg, bg) => expect(ratio(fg, bg)).toBeGreaterThanOrEqual(3));
   it('components use tokens, never raw colors', () => {
     const files = [...fs.readdirSync('src/components').map((f) => `src/components/${f}`), 'src/layouts/Base.astro',
-      ...['index', 'item/[slug]', 'c/index', 'c/[cat]', 'list/index', 'declare/index', 'about/index', 'privacy/index', 'en/index', '404'].map((p) => `src/pages/${p}.astro`)];
+      ...['[lang]/index', '[lang]/item/[slug]', '[lang]/c/index', '[lang]/c/[cat]', '[lang]/list/index', '[lang]/declare/index', '[lang]/about/index', '[lang]/privacy/index', '404'].map((p) => `src/pages/${p}.astro`)];
     for (const f of files) expect(fs.readFileSync(f, 'utf8'), f).not.toMatch(/#[0-9a-fA-F]{3,8}\b|rgba?\(/);
     const css = fs.readFileSync('src/styles/global.css', 'utf8');
     expect(css).not.toMatch(/#[0-9a-fA-F]{3,8}\b|rgba?\(/);

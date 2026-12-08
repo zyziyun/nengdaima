@@ -1,0 +1,115 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Sources from '../../../components/Sources.astro';
+import Mark from '../../../components/Mark.astro';
+import Report from '../../../components/Report.astro';
+import Disclaimer from '../../../components/Disclaimer.astro';
+import AdSlot from '../../../components/AdSlot.astro';
+import Affiliate from '../../../components/Affiliate.astro';
+import { SITE } from '../../../config/site';
+import { LOCALES, t, fmt, localePath, type Locale } from '../../../core/i18n';
+import { ITEMS, CATEGORIES, itemText, labelOf, agenciesOf, type ItemRow } from '../../../core/items';
+
+export function getStaticPaths() {
+  return LOCALES.flatMap((lang) => ITEMS.map((item) => ({ params: { lang, slug: item.slug }, props: { locale: lang, item } })));
+}
+const { item, locale } = Astro.props as { item: ItemRow; locale: Locale };
+const m = t(locale);
+const label = labelOf(item);
+const L = m.labels[label];
+const tx = itemText(item, locale);
+const cat = CATEGORIES.find((c) => c.key === item.cat)!;
+const catName = m.cats[cat.key as keyof typeof m.cats];
+const related = ITEMS.filter((i) => i.cat === item.cat && i.slug !== item.slug).slice(0, 8);
+const path = `/item/${item.slug}/`;
+const agencies = agenciesOf(item).join(m.meta.listSep);
+// The second-language card: English on Chinese pages (to show the officer), Chinese on the others (to show family).
+const altLocale: Locale = locale === 'zh' ? 'en' : 'zh';
+const alt = itemText(item, altLocale);
+const altLabel = t(altLocale).labels[label].full;
+const jsonld = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    inLanguage: m.meta.htmlLang,
+    mainEntity: [
+      { '@type': 'Question', name: fmt(m.item.h1, { name: tx.name }), acceptedAnswer: { '@type': 'Answer', text: `${L.full}. ${tx.why} ${m.always}. ${m.origin}.` } },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: m.meta.siteName, item: SITE.url + localePath(locale, '/') },
+      { '@type': 'ListItem', position: 2, name: catName, item: SITE.url + localePath(locale, `/c/${cat.key}/`) },
+      { '@type': 'ListItem', position: 3, name: tx.name, item: SITE.url + localePath(locale, path) },
+    ],
+  },
+];
+---
+<Base locale={locale} title={fmt(m.item.title, { name: tx.name, short: L.short })} description={fmt(m.item.description, { name: tx.name, label: L.full, why: tx.why, agencies, date: item.verified })} path={path} jsonld={jsonld} ogType="article" cat={cat.key}>
+  <p class="crumbs"><a href={localePath(locale, '/')}>{m.item.home}</a> / <a href={localePath(locale, `/c/${cat.key}/`)}>{catName}</a></p>
+  <h1>{fmt(m.item.h1, { name: tx.name })}</h1>
+  <p class="lede" lang={locale === 'zh' ? 'en' : 'zh-CN'}>{locale === 'zh' ? item.en : item.zh}</p>
+
+  <div class={`verdict ${label}`} data-testid="verdict" id="verdict">
+    <span class="stamp">{L.short}</span>
+    <p class="state">{L.full}</p>
+    <p class="why">{tx.why}</p>
+    <p class="must">{m.always} · {m.origin}</p>
+  </div>
+  <p class="trust">{fmt(m.item.trust, { agencies, date: item.verified })}</p>
+  <div class={`vbar ${label}`} id="vbar" aria-hidden="true"><Mark label={label} /><b>{tx.name}</b><span>{L.full}</span></div>
+
+  {tx.tip && <p class="tip"><span class="lab">{m.item.tip}</span>{tx.tip}</p>}
+
+  <div class="row no-print">
+    <button class="btn primary" type="button" data-add={item.slug} aria-pressed="false">{m.item.add}</button>
+    <a class="btn" href={localePath(locale, '/declare/')}>{m.item.howDeclare}</a>
+    <button class="btn" type="button" id="share" data-copied={m.item.copied}>{m.item.share}</button>
+  </div>
+  {tx.alias.length > 0 && <p class="small muted">{fmt(m.item.alias, { list: tx.alias.join(m.meta.listSep) })}</p>}
+
+  <Sources sources={item.sources} verified={item.verified} locale={locale} />
+
+  <section lang={altLocale === 'zh' ? 'zh-CN' : 'en'} aria-labelledby="alt-h">
+    <h2 id="alt-h">{m.item.altHeading}</h2>
+    <div class="card">
+      <p><strong>{alt.name}{altLocale === 'zh' ? '：' : ': '}{altLabel}</strong></p>
+      <p>{alt.why}</p>
+      <p class="small muted">{fmt(m.item.altNote, { date: item.verified })}</p>
+    </div>
+  </section>
+
+  <Affiliate locale={locale} />
+  <AdSlot slot="item" locale={locale} />
+  <Disclaimer locale={locale} />
+  <p class="small muted">{fmt(m.item.lastChecked, { date: item.verified })} <Report locale={locale} title={fmt(m.item.reportTitle, { name: item.zh })} body={fmt(m.item.reportBody, { url: SITE.url + localePath(locale, path) })} text={m.item.report} /></p>
+
+  {related.length > 0 && (
+    <div class="panel" slot="rail">
+      <p class="panel-label">{m.item.related}</p>
+      <ul class="mini-list">
+        {related.map((r) => <li><a href={localePath(locale, `/item/${r.slug}/`)}>{itemText(r, locale).name}</a><span class={`badge ${r.label}`}>{m.labels[labelOf(r)].full}</span></li>)}
+      </ul>
+      <a href={localePath(locale, `/c/${cat.key}/`)}>{fmt(m.item.seeAll, { cat: catName })}</a>
+    </div>
+  )}
+</Base>
+
+<script>
+  const btn = document.getElementById('share');
+  btn?.addEventListener('click', async () => {
+    const data = { title: document.title, url: location.href };
+    try {
+      if (navigator.share) await navigator.share(data);
+      else { await navigator.clipboard.writeText(location.href); btn.textContent = btn.dataset.copied!; }
+    } catch { /* user cancelled */ }
+  });
+  // Slim verdict bar once the verdict box scrolls under the header (phones and tablets; hidden by CSS on desktop).
+  const verdict = document.getElementById('verdict');
+  const bar = document.getElementById('vbar');
+  if (verdict && bar && 'IntersectionObserver' in window) {
+    new IntersectionObserver(([e]) => bar.classList.toggle('show', !e.isIntersecting && e.boundingClientRect.top < 0), { rootMargin: '-64px 0px 0px 0px' }).observe(verdict);
+  }
+</script>

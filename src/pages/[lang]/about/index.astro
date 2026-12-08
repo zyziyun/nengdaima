@@ -1,0 +1,46 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Badge from '../../../components/Badge.astro';
+import Report from '../../../components/Report.astro';
+import { SOURCES } from '../../../../data/sources.mjs';
+import { SITE, PAYPAL } from '../../../config/site';
+import { t, fmt, type Locale } from '../../../core/i18n';
+import { ITEMS, VERIFIED, labelOf } from '../../../core/items';
+import { LABEL_KEYS } from '../../../core/labels';
+import { langPaths, splitAt } from '../../../lib/paths';
+
+export const getStaticPaths = langPaths;
+const { locale } = Astro.props as { locale: Locale };
+const m = t(locale);
+const a = m.about;
+const counts = Object.fromEntries(LABEL_KEYS.map((k) => [k, ITEMS.filter((i) => labelOf(i) === k).length]));
+const [r1, rRest] = splitAt(a.report, 'report');
+const [r2, r3] = splitAt(rRest, 'repo');
+const [tip1, tip2] = splitAt(a.tip, 'link');
+---
+<Base locale={locale} title={a.title} description={a.description} path="/about/">
+  <h1>{a.h1}</h1>
+  <p class="lede">{a.lede}</p>
+  {a.sections.map((s) => (<><h2>{s.h}</h2>{s.ps.map((p) => <p>{p}</p>)}</>))}
+
+  <h2>{a.legendH}</h2>
+  <div class="card">
+    <ul class="legend">
+      {LABEL_KEYS.map((k) => <li><Badge label={k} locale={locale} /> <span>{fmt(a.legendCount, { n: counts[k] })}</span></li>)}
+    </ul>
+    <p>{a.legendNote}</p>
+  </div>
+
+  <h2>{a.scopeH}</h2>
+  <p>{fmt(a.scope, { n: ITEMS.length, date: VERIFIED })}</p>
+  <h2>{a.relationH}</h2>
+  <p>{a.relation}</p>
+  <h2>{a.reportH}</h2>
+  <p>{r1}<Report locale={locale} text={a.reportLink} />{r2}<a href={SITE.repo} rel="noopener">GitHub</a>{r3}</p>
+  {PAYPAL.enabled && PAYPAL.url && <p>{tip1}<a href={PAYPAL.url} rel="noopener" target="_blank">{a.tipLink}</a>{tip2}</p>}
+
+  <h2>{a.pagesH}</h2>
+  <ul>
+    {Object.values(SOURCES).map((s) => <li><span class="small muted">{s.agency}</span> <a href={s.url} rel="noopener" target="_blank" lang="en">{s.title}</a>{s.page_updated && <span class="small muted"> · {fmt(m.sources.pageUpdated, { date: s.page_updated })}</span>}</li>)}
+  </ul>
+</Base>

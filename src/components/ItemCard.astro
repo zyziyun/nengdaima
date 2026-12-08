@@ -1,17 +1,20 @@
 ---
 import Badge from './Badge.astro';
 import Mark from './Mark.astro';
-import type { Label } from '../lib/labels';
-interface Props { item: { slug: string; zh: string; en: string; label: string; why: string; why_en?: string }; en?: boolean }
-const { item, en = false } = Astro.props;
-const label = item.label as Label;
+import { localePath, type Locale } from '../core/i18n';
+import { itemText, labelOf, type ItemRow } from '../core/items';
+const { item, locale } = Astro.props as { item: ItemRow; locale: Locale };
+const tx = itemText(item, locale);
+const label = labelOf(item);
+// Second line: the Chinese name on non-Chinese pages, the English name on Chinese pages.
+const alt = locale === 'zh' ? item.en : item.zh;
 ---
 <li class="result">
   <Mark label={label} />
   <div class="head">
-    <a class="title" href={`/item/${item.slug}/`} lang={en ? 'en' : undefined}>{en ? item.en : item.zh}</a>
-    <span class="en" lang={en ? 'zh-CN' : 'en'}>{en ? item.zh : item.en}</span>
+    <a class="title" href={localePath(locale, `/item/${item.slug}/`)}>{tx.name}</a>
+    <span class="en" lang={locale === 'zh' ? 'en' : 'zh-CN'}>{alt}</span>
   </div>
-  <Badge label={label} en={en} />
-  <p class="why" lang={en ? 'en' : undefined}>{en ? item.why_en : item.why}</p>
+  <Badge label={label} locale={locale} />
+  <p class="why">{tx.why}</p>
 </li>

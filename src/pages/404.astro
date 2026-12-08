@@ -1,7 +1,25 @@
 ---
 import Base from '../layouts/Base.astro';
+import { t, localePath } from '../core/i18n';
+// One static 404 for every path. It renders in English and switches to the visitor's locale from the URL prefix.
+const all = Object.fromEntries((['zh', 'en', 'fr', 'es'] as const).map((l) => [l, { ...t(l).notFound, homeHref: localePath(l, '/'), catsHref: localePath(l, '/c/') }]));
+const m = t('en').notFound;
 ---
-<Base title="页面不存在｜能带吗" description="这个页面不存在。" path="/404/" noindex>
-  <h1>页面不存在</h1>
-  <p>可能链接写错了，或者这一项已经改名。<a href="/">回到首页搜一下</a>，或者<a href="/c/">按分类找</a>。</p>
+<Base locale="en" title={m.title} description={m.text} path="/404/" noindex>
+  <h1 id="nf-h">{m.h1}</h1>
+  <p id="nf-p">{m.text} <a id="nf-home" href={localePath('en', '/')}>{m.home}</a> · <a id="nf-cats" href={localePath('en', '/c/')}>{m.cats}</a></p>
+  <script type="application/json" id="nf" set:html={JSON.stringify(all)} />
 </Base>
+<script>
+  const all = JSON.parse(document.getElementById('nf')!.textContent!);
+  const loc = location.pathname.split('/')[1];
+  const m = all[loc];
+  if (m && loc !== 'en') {
+    document.title = m.title;
+    document.getElementById('nf-h')!.textContent = m.h1;
+    const p = document.getElementById('nf-p')!;
+    p.firstChild!.textContent = m.text + ' ';
+    const home = document.getElementById('nf-home') as HTMLAnchorElement; home.textContent = m.home; home.href = m.homeHref;
+    const cats = document.getElementById('nf-cats') as HTMLAnchorElement; cats.textContent = m.cats; cats.href = m.catsHref;
+  }
+</script>

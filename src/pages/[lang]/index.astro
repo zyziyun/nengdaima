@@ -1,0 +1,165 @@
+---
+import Base from '../../layouts/Base.astro';
+import ItemCard from '../../components/ItemCard.astro';
+import Mark from '../../components/Mark.astro';
+import Disclaimer from '../../components/Disclaimer.astro';
+import AdSlot from '../../components/AdSlot.astro';
+import Report from '../../components/Report.astro';
+import { SITE } from '../../config/site';
+import { t, fmt, localePath, type Locale } from '../../core/i18n';
+import { ITEMS, CATEGORIES, bySlug, countIn } from '../../core/items';
+import { LABEL_KEYS, MARKS } from '../../core/labels';
+import { langPaths, splitAt } from '../../lib/paths';
+
+export const getStaticPaths = langPaths;
+const { locale } = Astro.props as { locale: Locale };
+const m = t(locale);
+const h = m.home;
+const popular = ['pork-floss', 'egg-yolk-mooncake', 'chinese-sausage', 'tea-leaves', 'dried-shiitake', 'instant-noodles', 'latiao', 'milk-powder', 'beef-jerky', 'red-dates', 'chenpi', 'fresh-fruit']
+  .map((s) => bySlug(s)!)
+  .filter(Boolean);
+const jsonld = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: `${SITE.nameZh} ${SITE.nameEn}`,
+  url: SITE.url + localePath(locale, '/'),
+  inLanguage: m.meta.htmlLang,
+  potentialAction: { '@type': 'SearchAction', target: `${SITE.url}${localePath(locale, '/')}?q={search_term_string}`, 'query-input': 'required name=search_term_string' },
+};
+const [toolsA, toolsRest] = splitAt(h.missTools, 'acir');
+const [toolsB, toolsC] = splitAt(toolsRest, 'vs');
+const client = { locale, labels: Object.fromEntries(LABEL_KEYS.map((k) => [k, m.labels[k].full])), marks: MARKS, found: h.found, none: h.none, missLead: h.missLead };
+---
+<Base locale={locale} title={h.title} description={fmt(h.description, { n: ITEMS.length })} path="/" jsonld={jsonld}>
+  <section class="hero">
+    <h1>{h.h1}</h1>
+    <p class="lede">{fmt(h.lede, { n: ITEMS.length })}</p>
+    <form class="search" role="search" action={localePath(locale, '/')} method="get" id="search-form">
+      <div class="box">
+        <label for="q" class="sr-only">{m.nav.searchLabel}</label>
+        <input id="q" name="q" type="search" autocomplete="off" enterkeyhint="search" placeholder={h.placeholder} aria-describedby="search-status" aria-controls="results" />
+        <button type="button" class="clear" aria-label={h.clear} hidden>×</button>
+      </div>
+      <button type="submit" class="go">{h.go}</button>
+    </form>
+    <div class="chips" aria-label={h.hintsLabel}>
+      {h.hints.map((x) => <button type="button" data-hint={x}>{x}</button>)}
+    </div>
+    <p class="rule-note"><strong>{m.always}</strong> · {m.origin}</p>
+  </section>
+
+  <p id="search-status" class="muted small" aria-live="polite"></p>
+  <ul class="results" id="results" aria-label={h.resultsLabel}></ul>
+  <div id="no-result" class="empty" hidden>
+    <p><span class="badge unknown">{m.labels.unknown.full}</span></p>
+    <p id="miss-lead"></p>
+    <p>{toolsA}<a href="https://acir.aphis.usda.gov/s/" rel="noopener" target="_blank">APHIS ACIR</a>{toolsB}<a href="https://efile.aphis.usda.gov/s/vs-permitting-assistant" rel="noopener" target="_blank">VS Permitting Assistant</a>{toolsC}</p>
+    <p class="small"><Report locale={locale} text={h.missReport} /></p>
+  </div>
+
+  <div id="browse">
+    <h2>{h.popular}</h2>
+    <ul class="results">
+      {popular.map((i) => <ItemCard item={i} locale={locale} />)}
+    </ul>
+
+    <h2>{h.legend}</h2>
+    <div class="card">
+      <ul class="legend">
+        {LABEL_KEYS.map((k) => <li><Mark label={k} /><span class={`badge ${k}`}>{m.labels[k].full}</span></li>)}
+      </ul>
+      <p class="small muted">{h.legendNote}</p>
+    </div>
+
+    <h2>{h.browse}</h2>
+    <ul class="cats">
+      {CATEGORIES.map((c) => (
+        <li><a href={localePath(locale, `/c/${c.key}/`)}><span class="ic" aria-hidden="true">{c.icon}</span><span><span class="n">{m.cats[c.key as keyof typeof m.cats]}</span><span class="c">{fmt(h.count, { n: countIn(c.key) })}</span></span></a></li>
+      ))}
+    </ul>
+  </div>
+
+  <AdSlot slot="home" locale={locale} />
+  <Disclaimer locale={locale} />
+  <script type="application/json" id="home-i18n" set:html={JSON.stringify(client)} />
+</Base>
+
+<script>
+  import { search, type IndexRow } from '../../core/search';
+  import { fmt } from '../../core/i18n';
+  const C = JSON.parse(document.getElementById('home-i18n')!.textContent!) as { locale: string; labels: Record<string, string>; marks: Record<string, string>; found: string; none: string; missLead: string };
+  const input = document.getElementById('q') as HTMLInputElement;
+  const clear = document.querySelector('.search .clear') as HTMLButtonElement;
+  const list = document.getElementById('results')!;
+  const status = document.getElementById('search-status')!;
+  const none = document.getElementById('no-result')!;
+  const browse = document.getElementById('browse')!;
+  const missLead = document.getElementById('miss-lead')!;
+  let index: IndexRow[] | null = null;
+  let loading: Promise<IndexRow[]> | null = null;
+  let timer = 0;
+  let lastLogged = '';
+  const mobile = () => window.matchMedia('(max-width: 1023px)').matches;
+  const altLang = C.locale === 'zh' ? 'en' : 'zh-CN';
+
+  const load = () => (loading ??= fetch(`/search/${C.locale}.json`).then((r) => r.json()).then((d) => (index = d)));
+  const esc = (s: string) => s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!);
+  const row = (r: IndexRow) =>
+    `<li class="result"><span class="mark ${r.l}" aria-hidden="true">${C.marks[r.l]}</span><div class="head"><a class="title" href="/${C.locale}/item/${r.s}/">${esc(r.d ?? r.z)}</a><span class="en" lang="${altLang}">${esc(C.locale === 'zh' ? r.e : r.z)}</span></div><span class="badge ${r.l}">${esc(C.labels[r.l])}</span>${r.w ? `<p class="why">${esc(r.w)}</p>` : ''}</li>`;
+
+  async function run(q: string, push = true) {
+    clear.hidden = !q;
+    const url = new URL(location.href);
+    if (q) url.searchParams.set('q', q); else url.searchParams.delete('q');
+    if (push) history.replaceState(null, '', url);
+    if (!q.trim()) {
+      list.innerHTML = '';
+      status.textContent = '';
+      none.hidden = true;
+      browse.hidden = false;
+      return;
+    }
+    const idx = index ?? (await load());
+    const hits = search(idx, q, 12);
+    browse.hidden = true;
+    if (!hits.length) {
+      list.innerHTML = '';
+      none.hidden = false;
+      missLead.textContent = fmt(C.missLead, { q });
+      status.textContent = C.none;
+    } else {
+      none.hidden = true;
+      status.textContent = fmt(C.found, { n: hits.length });
+      list.innerHTML = hits.map((h) => row(h.row)).join('');
+    }
+    const w = window as unknown as { plausible?: (n: string, o?: object) => void };
+    clearTimeout(timer);
+    timer = window.setTimeout(() => {
+      if (q !== lastLogged) { lastLogged = q; w.plausible?.(hits.length ? 'Search' : 'Search Miss', { props: { q: q.slice(0, 40), lang: C.locale } }); }
+    }, 1500);
+  }
+
+  // On phones the keyboard covers half the screen, so lift the search box to the top.
+  const lift = () => {
+    if (!mobile()) return;
+    const header = document.querySelector('.top') as HTMLElement;
+    const y = input.getBoundingClientRect().top + window.scrollY - header.offsetHeight - 8;
+    window.scrollTo({ top: y, behavior: 'smooth' });
+  };
+  input.addEventListener('focus', () => { load(); setTimeout(lift, 250); });
+  input.addEventListener('input', () => run(input.value));
+  document.getElementById('search-form')!.addEventListener('submit', (e) => {
+    e.preventDefault();
+    run(input.value).then(() => {
+      const links = list.querySelectorAll<HTMLAnchorElement>('a.title');
+      if (links.length === 1) location.href = links[0].href;
+      else if (mobile()) input.blur();
+    });
+  });
+  clear.addEventListener('click', () => { input.value = ''; run(''); input.focus(); });
+  document.querySelectorAll<HTMLButtonElement>('[data-hint]').forEach((b) =>
+    b.addEventListener('click', () => { input.value = b.dataset.hint!; run(input.value); lift(); }),
+  );
+  const initial = new URL(location.href).searchParams.get('q');
+  if (initial) { input.value = initial; run(initial, false); }
+</script>

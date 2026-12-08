@@ -5,6 +5,7 @@ export interface IndexRow {
   s: string; // slug
   z: string; // Chinese name
   e: string; // English name
+  d?: string; // display name in the page's locale
   c: string; // category
   l: string; // label
   w?: string; // one-line reason
@@ -23,7 +24,12 @@ const FILLER = [
   '能不能带进美国', '能不能带去美国', '能带进美国吗', '能带去美国吗', '可以带进美国吗', '可以带去美国吗',
   '能不能带', '可以带吗', '能带吗', '让带吗', '带进美国', '带去美国', '入境美国', '美国入境', '美国海关', '海关', '入境', '美国', '过海关',
   'can i bring', 'can you bring', 'into the us', 'into us', 'to the us', 'to us', 'through customs', 'customs', 'allowed',
+  'puis-je apporter', 'peut-on apporter', 'puis je apporter', 'aux etats-unis', 'aux etats unis', 'aux usa', 'a la douane', 'douane', 'autorise',
+  'puedo llevar', 'se puede llevar', 'a estados unidos', 'a los estados unidos', 'a ee.uu.', 'a eeuu', 'a usa', 'aduana', 'permitido',
 ];
+
+/** Lowercase and drop accents so 'thé' matches 'the' and 'té' matches 'te'. */
+export const fold = (s: string) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 
 // Words that describe how the food was made or who made it. The rule depends on the food, so drop them.
 const MODIFIERS = ['妈妈做的', '家里做的', '自己做的', '自家做的', '老家的', '自家', '自制', '手工', '家做', '一点', '一些', 'homemade', 'home made'];
@@ -36,7 +42,7 @@ for (let k = 0; k < TRAD.length; k += 2) TRAD_MAP.set(TRAD[k], TRAD[k + 1]);
 const HAN = /\p{Script=Han}/u;
 
 export function normalize(q: string): string {
-  let s = [...q.toLowerCase().normalize('NFKC').trim()].map((ch) => TRAD_MAP.get(ch) ?? ch).join('');
+  let s = [...fold(q.normalize('NFKC')).normalize('NFC').trim()].map((ch) => TRAD_MAP.get(ch) ?? ch).join('');
   for (const f of FILLER) s = s.split(f).join(' ');
   for (const m of MODIFIERS) s = s.split(m).join(' ');
   s = s.trim()
@@ -95,7 +101,7 @@ function scoreLatin(q: string, row: IndexRow): number {
       else if (i.startsWith(compact) && compact.length >= 2) best = Math.max(best, 45);
     }
   }
-  const enNames = [row.e, ...row.a.filter((a) => !HAN.test(a))].map((s) => s.toLowerCase());
+  const enNames = [row.e, ...row.a.filter((a) => !HAN.test(a))].map(fold);
   for (const name of enNames) {
     if (name === q) best = Math.max(best, 100);
     else if (name.startsWith(q)) best = Math.max(best, 80);

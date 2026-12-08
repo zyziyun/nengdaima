@@ -1,6 +1,7 @@
 ---
-// The full four-state label. Never shortened, so 申报后 is always shown.
-import { LABELS, type Label } from '../lib/labels';
-const { label, en = false } = Astro.props as { label: Label; en?: boolean };
+// The full four-state label in the page's language. Never shortened, so 申报后 is always shown in zh.
+import { t, type Locale } from '../core/i18n';
+import type { Label } from '../core/labels';
+const { label, locale } = Astro.props as { label: Label; locale: Locale };
 ---
-<span class={`badge ${label}`}>{en ? LABELS[label].en : LABELS[label].zh}</span>
+<span class={`badge ${label}`}>{t(locale).labels[label].full}</span>

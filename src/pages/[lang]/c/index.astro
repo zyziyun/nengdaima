@@ -1,0 +1,18 @@
+---
+import Base from '../../../layouts/Base.astro';
+import { t, fmt, localePath, type Locale } from '../../../core/i18n';
+import { ITEMS, CATEGORIES, countIn } from '../../../core/items';
+import { langPaths } from '../../../lib/paths';
+export const getStaticPaths = langPaths;
+const { locale } = Astro.props as { locale: Locale };
+const m = t(locale);
+---
+<Base locale={locale} title={m.cat.indexTitle} description={fmt(m.cat.indexDescription, { c: CATEGORIES.length, n: ITEMS.length })} path="/c/">
+  <h1>{m.cat.indexH1}</h1>
+  <p class="lede">{fmt(m.cat.indexLede, { n: ITEMS.length })}</p>
+  <ul class="cats">
+    {CATEGORIES.map((c) => (
+      <li><a href={localePath(locale, `/c/${c.key}/`)}><span class="ic" aria-hidden="true">{c.icon}</span><span><span class="n">{m.cats[c.key as keyof typeof m.cats]}</span><span class="c">{fmt(m.home.count, { n: countIn(c.key) })}</span></span></a></li>
+    ))}
+  </ul>
+</Base>

@@ -13,8 +13,8 @@ export const SITE = {
   reportUrl: 'https://github.com/zyziyun/nengdaima/issues/new',
   // Optional no-login form (Tally, Google Forms). When set, report links show it first.
   reportFormUrl: '',
-  // Sister product: visa travel checker.
-  visaCheckUrl: 'https://visa-travel-check.vercel.app/zh/',
+  // Sister product: visa travel checker. It has Chinese and English only.
+  visaCheckUrl: { zh: 'https://visa-travel-check.vercel.app/zh/', en: 'https://visa-travel-check.vercel.app/' },
 };
 
 // Plausible analytics. Leave domain empty to load nothing.
@@ -35,9 +35,7 @@ export const AFFILIATE = {
   travelInsurance: {
     enabled: false,
     url: '',
-    nameZh: '旅行保险',
-    blurbZh: '行李延误、航班取消这类事，提前买份旅行保险更安心。',
-    disclosureZh: '这是推广链接，你通过它购买我们可能获得佣金，价格不变。',
+    // Name, blurb and disclosure text are in the i18n messages under aff.
   },
 };
 

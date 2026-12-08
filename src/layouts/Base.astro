@@ -1,47 +1,52 @@
 ---
 import '../styles/global.css';
 import { SITE, ANALYTICS } from '../config/site';
-import { THEME_COLOR } from '../config/theme';
-import data from '../data/items.json';
-import { ORIGIN_NOTE_ZH } from '../lib/labels';
+import { color } from '../core/tokens';
+import { LOCALES, t, fmt, localePath, type Locale } from '../core/i18n';
+import { CATEGORIES, VERIFIED, countIn } from '../core/items';
 import Report from '../components/Report.astro';
 
 interface Props {
+  locale: Locale;
   title: string;
   description: string;
+  /** Locale-free path such as '/item/tea-leaves/'. */
   path: string;
   jsonld?: object | object[];
   ogType?: string;
-  lang?: string;
   noindex?: boolean;
   /** Category key to highlight in the left sidebar. */
   cat?: string;
 }
-const { title, description, path, jsonld, ogType = 'website', lang = 'zh-CN', noindex = false, cat } = Astro.props;
-const canonical = new URL(path, SITE.url).href;
+const { locale, title, description, path, jsonld, ogType = 'website', noindex = false, cat } = Astro.props;
+const m = t(locale);
+const href = (p: string) => localePath(locale, p);
+const abs = (l: Locale) => new URL(localePath(l, path), SITE.url).href;
+const canonical = abs(locale);
 const og = new URL('/og.png', SITE.url).href;
 const nav = [
-  { href: '/', label: '查询' },
-  { href: '/c/', label: '分类' },
-  { href: '/declare/', label: '申报' },
-  { href: '/list/', label: '清单' },
-  { href: '/about/', label: '关于', wide: true },
+  { p: '/', label: m.nav.search, icon: '⌕' },
+  { p: '/c/', label: m.nav.cats, icon: '▦' },
+  { p: '/declare/', label: m.nav.declare, icon: '✎' },
+  { p: '/list/', label: m.nav.list, icon: '☰', count: true },
 ];
-const current = (href: string) => (href === '/' ? path === '/' : path.startsWith(href));
+const current = (p: string) => (p === '/' ? path === '/' : path.startsWith(p));
 const ld = jsonld ? (Array.isArray(jsonld) ? jsonld : [jsonld]) : [];
-const counts = Object.fromEntries(data.categories.map((c) => [c.key, data.items.filter((i) => i.cat === c.key).length]));
 const isHome = path === '/';
+const hreflang: Record<Locale, string> = { zh: 'zh-CN', en: 'en', fr: 'fr', es: 'es' };
 ---
 <!doctype html>
-<html lang={lang}>
+<html lang={m.meta.htmlLang}>
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>{title}</title>
   <meta name="description" content={description} />
   <link rel="canonical" href={canonical} />
+  {LOCALES.map((l) => <link rel="alternate" hreflang={hreflang[l]} href={abs(l)} />)}
+  <link rel="alternate" hreflang="x-default" href={abs('en')} />
   {noindex && <meta name="robots" content="noindex" />}
-  <meta name="theme-color" content={THEME_COLOR} />
+  <meta name="theme-color" content={color.brand} />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="/icon-192.png" />
   <link rel="manifest" href="/manifest.webmanifest" />
@@ -53,7 +58,8 @@ const isHome = path === '/';
   <meta property="og:image" content={og} />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:locale" content={lang === 'en' ? 'en_US' : 'zh_CN'} />
+  <meta property="og:locale" content={m.meta.ogLocale} />
+  {LOCALES.filter((l) => l !== locale).map((l) => <meta property="og:locale:alternate" content={t(l).meta.ogLocale} />)}
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content={title} />
   <meta name="twitter:description" content={description} />
@@ -61,81 +67,93 @@ const isHome = path === '/';
   {ld.map((o) => <script type="application/ld+json" set:html={JSON.stringify(o)} />)}
   {ANALYTICS.plausibleDomain && <script defer data-domain={ANALYTICS.plausibleDomain} src={ANALYTICS.scriptSrc}></script>}
 </head>
-<body>
-  <a class="skip" href="#main">跳到正文</a>
+<body data-locale={locale}>
+  <a class="skip" href="#main">{m.nav.skip}</a>
   <header class="top">
     <div class="shell">
-      <a class="logo" href="/" aria-label={`${SITE.nameZh} 首页`}>
+      <a class="logo" href={href('/')} aria-label={m.nav.home}>
         <span class="mk" aria-hidden="true">能</span>
         <span>{SITE.nameZh}</span><small lang="en">{SITE.nameEn}</small>
       </a>
       {!isHome && (
-        <form class="hsearch" role="search" action="/" method="get">
-          <label for="hq" class="sr-only">搜索食品</label>
-          <input id="hq" name="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="搜食品：月饼、rousong、beef jerky" />
+        <form class="hsearch" role="search" action={href('/')} method="get">
+          <label for="hq" class="sr-only">{m.nav.searchLabel}</label>
+          <input id="hq" name="q" type="search" autocomplete="off" enterkeyhint="search" placeholder={m.nav.searchPlaceholder} />
         </form>
       )}
-      <nav class="nav" aria-label="主导航">
+      <nav class="nav" aria-label={m.nav.main}>
         {nav.map((n) => (
-          <a href={n.href} class={n.wide ? 'wide' : undefined} aria-current={current(n.href) ? 'page' : undefined}>
-            {n.label}{n.href === '/list/' && <span class="list-count" data-list-count></span>}
+          <a href={href(n.p)} aria-current={current(n.p) ? 'page' : undefined}>
+            <span class="ni" aria-hidden="true">{n.icon}</span><span class="nl">{n.label}</span>{n.count && <span class="list-count" data-list-count></span>}
           </a>
         ))}
+        <a href={href('/about/')} class="wide" aria-current={current('/about/') ? 'page' : undefined}><span class="nl">{m.nav.about}</span></a>
       </nav>
+      <details class="langs">
+        <summary aria-label={m.lang.label}><span aria-hidden="true">文A</span> <span>{m.lang[locale]}</span></summary>
+        <ul>
+          {LOCALES.map((l) => (
+            <li><a href={localePath(l, path)} hreflang={hreflang[l]} lang={hreflang[l]} data-lang={l} aria-current={l === locale ? 'true' : undefined}>{m.lang[l]}</a></li>
+          ))}
+        </ul>
+      </details>
     </div>
   </header>
   <div class="shell layout">
-    <aside class="side" aria-label="分类">
-      <p class="panel-label">分类</p>
+    <aside class="side" aria-label={m.nav.cats}>
+      <p class="panel-label">{m.nav.cats}</p>
       <ul>
-        {data.categories.map((c) => (
-          <li><a href={`/c/${c.key}/`} aria-current={cat === c.key ? 'page' : undefined}><span aria-hidden="true">{c.icon}</span>{c.zh}<small>{counts[c.key]}</small></a></li>
+        {CATEGORIES.map((c) => (
+          <li><a href={href(`/c/${c.key}/`)} aria-current={cat === c.key ? 'page' : undefined}><span aria-hidden="true">{c.icon}</span>{m.cats[c.key as keyof typeof m.cats]}<small>{countIn(c.key)}</small></a></li>
         ))}
       </ul>
     </aside>
     <main id="main">
       <slot />
     </main>
-    <aside class="rail" aria-label="清单和申报">
+    <aside class="rail" aria-label={m.rail.label}>
       <slot name="rail" />
       {path !== '/list/' && (
         <div class="panel no-print" data-rail-list>
-          <p class="panel-label">我的清单</p>
+          <p class="panel-label">{m.rail.listH}</p>
           <ul class="mini-list" data-mini-list></ul>
-          <p class="small muted" data-mini-empty>还没加东西。在食品页点“加入清单”，出发前生成一张中英对照的个人清单。</p>
-          <a class="btn small" href="/list/">打开清单</a>
+          <p class="small muted" data-mini-empty>{m.rail.listEmpty}</p>
+          <a class="btn small" href={href('/list/')}>{m.rail.openList}</a>
         </div>
       )}
       {path !== '/declare/' && (
         <div class="panel no-print">
-          <p class="panel-label">怎么申报</p>
-          <p>申报单农产品那题选 Yes，见官员时说 <span lang="en">“I have food to declare.”</span> 原包装别拆。</p>
-          <a href="/declare/">完整步骤和罚款原文</a>
+          <p class="panel-label">{m.rail.declareH}</p>
+          <p>{m.rail.declareText}</p>
+          <a href={href('/declare/')}>{m.rail.declareLink}</a>
         </div>
       )}
     </aside>
   </div>
   <footer>
     <div class="shell">
-      <p><strong>信息参考，不构成法律意见，以美国海关现场为准。</strong> {ORIGIN_NOTE_ZH}，数据最近核对于 {data.verified}。</p>
-      <p lang="en">This site is general information, not legal advice. The CBP officer at your port of entry makes the final call.</p>
-      <nav aria-label="页脚">
-        <a href="/declare/">怎么申报和罚款</a>
-        <a href="/about/">数据来源和方法</a>
-        <Report />
-        <a href="/en/">English</a>
-        <a href="/privacy/">隐私</a>
-        <a href={SITE.visaCheckUrl} rel="noopener">签证旅行查询</a>
+      <p><strong>{m.disclaimer.strong}</strong> {fmt(m.footer.origin, { date: VERIFIED })}</p>
+      <nav aria-label={m.nav.footer}>
+        <a href={href('/declare/')}>{m.footer.declare}</a>
+        <a href={href('/about/')}>{m.footer.method}</a>
+        <Report locale={locale} text={m.footer.report} />
+        <a href={href('/privacy/')}>{m.footer.privacy}</a>
+        <a href={locale === 'zh' ? SITE.visaCheckUrl.zh : SITE.visaCheckUrl.en} rel="noopener">{m.footer.visa}</a>
       </nav>
-      <p class="small">非官方网站，与美国政府机构无关。所有规定原文链接到 USDA APHIS、CBP、FDA 官网。</p>
+      <nav aria-label={m.lang.label} class="foot-langs">
+        {LOCALES.map((l) => <a href={localePath(l, path)} hreflang={hreflang[l]} lang={hreflang[l]} data-lang={l} aria-current={l === locale ? 'true' : undefined}>{m.lang[l]}</a>)}
+      </nav>
+      <p class="small">{m.footer.unofficial}</p>
     </div>
   </footer>
+  <script type="application/json" id="i18n" set:html={JSON.stringify({ locale, labels: m.labels, add: m.item.add, added: m.item.added })} />
   <script>
-    import { wireAddButtons, wireMiniList } from '../lib/list';
+    import { wireAddButtons, wireMiniList, wireLanguageChoice } from '../lib/list-dom';
     wireAddButtons();
     wireMiniList();
+    wireLanguageChoice();
     if ('serviceWorker' in navigator && location.hostname !== 'localhost' && location.hostname !== '127.0.0.1') {
-      window.addEventListener('load', () => navigator.serviceWorker.register('/sw.js').catch(() => {}));
+      window.addEventListener('load', () => navigator.serviceWorker.register(`/sw.js?lang=${document.body.dataset.locale}`).catch(() => {}));
     }
   </script>
 </body>

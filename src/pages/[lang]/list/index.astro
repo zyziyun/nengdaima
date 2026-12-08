@@ -1,0 +1,91 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Disclaimer from '../../../components/Disclaimer.astro';
+import { t, localePath, type Locale } from '../../../core/i18n';
+import { MARKS } from '../../../core/labels';
+import { langPaths, splitAt } from '../../../lib/paths';
+
+export const getStaticPaths = langPaths;
+const { locale } = Astro.props as { locale: Locale };
+const m = t(locale);
+const l = m.list;
+const [e1, eRest] = splitAt(l.empty, 'search');
+const [e2, e3] = splitAt(eRest, 'cats');
+const client = { locale, labels: m.labels, marks: MARKS, advice: l.advice, remove: l.remove, removeLabel: l.removeLabel, copied: l.copied, copyFail: l.copyFail, confirmClear: l.confirmClear, copyHeader: 'I am declaring the following food items (traveling from mainland China):' };
+---
+<Base locale={locale} title={l.title} description={l.description} path="/list/">
+  <h1>{l.h1}</h1>
+  <p class="lede">{l.lede}</p>
+
+  <div id="empty" class="empty" hidden>
+    <p><strong>{l.emptyH}</strong></p>
+    <p class="small">{e1}<a href={localePath(locale, '/')}>{l.emptySearch}</a>{e2}<a href={localePath(locale, '/c/')}>{l.emptyCats}</a>{e3}</p>
+  </div>
+
+  <div id="filled" hidden>
+    <div id="groups"></div>
+
+    <h2>{l.cardH}</h2>
+    <p class="small muted">{l.cardNote}</p>
+    <div class="decl-card" id="card">
+      <span class="watermark">{l.watermark}</span>
+      <p><strong>{l.cardLead}</strong>{locale !== 'en' && <><br /><span lang="en">I am declaring the following food items.</span></>}</p>
+      <table>
+        <thead><tr><th scope="col">{locale === 'en' ? '中文' : l.colLocal}</th><th scope="col" lang="en">English</th></tr></thead>
+        <tbody id="card-rows"></tbody>
+      </table>
+      <p class="small">{l.cardOrigin}{locale !== 'en' && <span lang="en"> · Traveling from mainland China</span>}</p>
+    </div>
+    <div class="row no-print">
+      <button class="btn primary" type="button" id="print">{l.print}</button>
+      <button class="btn" type="button" id="copy">{l.copy}</button>
+      <button class="btn" type="button" id="clear">{l.clear}</button>
+    </div>
+    <p class="small muted" id="copy-status" aria-live="polite"></p>
+  </div>
+
+  <Disclaimer locale={locale} />
+  <script type="application/json" id="list-i18n" set:html={JSON.stringify(client)} />
+</Base>
+
+<script>
+  import { readList, writeList, loadNames } from '../../../lib/list-dom';
+  import { fmt } from '../../../core/i18n';
+  import { GROUP_ORDER } from '../../../core/labels';
+  const C = JSON.parse(document.getElementById('list-i18n')!.textContent!);
+  const esc = (s: string) => s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!);
+
+  async function render() {
+    const names = await loadNames(C.locale);
+    const list = readList().filter((s) => names.has(s));
+    document.getElementById('empty')!.hidden = list.length > 0;
+    document.getElementById('filled')!.hidden = list.length === 0;
+    document.getElementById('groups')!.innerHTML = GROUP_ORDER.map((l) => {
+      const rows = list.filter((s) => names.get(s)!.l === l);
+      if (!rows.length) return '';
+      return `<section><h2 class="group-h"><span class="mark ${l}" aria-hidden="true">${C.marks[l]}</span>${esc(C.labels[l].full)}</h2><p class="small">${esc(C.advice[l])}</p><ul class="packed">${rows
+        .map((s) => { const n = names.get(s)!.d; return `<li><a href="/${C.locale}/item/${s}/">${esc(n)}</a><button class="btn small" type="button" data-remove="${s}" aria-label="${esc(fmt(C.removeLabel, { name: n }))}">${esc(C.remove)}</button></li>`; })
+        .join('')}</ul></section>`;
+    }).join('');
+    // Left column: the reader's language, or Chinese on the English page; right column: English for the officer.
+    document.getElementById('card-rows')!.innerHTML = list.map((s) => {
+      const r = names.get(s)!;
+      return `<tr><td>${esc(C.locale === 'en' ? r.z : r.d)}</td><td lang="en">${esc(r.e)}</td></tr>`;
+    }).join('');
+  }
+
+  document.addEventListener('click', (e) => {
+    const b = (e.target as HTMLElement).closest<HTMLButtonElement>('[data-remove]');
+    if (b) writeList(readList().filter((s) => s !== b.dataset.remove));
+  });
+  document.addEventListener('ndm:list', render);
+  document.getElementById('print')!.addEventListener('click', () => window.print());
+  document.getElementById('clear')!.addEventListener('click', () => { if (confirm(C.confirmClear)) writeList([]); });
+  document.getElementById('copy')!.addEventListener('click', async () => {
+    const names = await loadNames(C.locale);
+    const text = [C.copyHeader, ...readList().filter((s) => names.has(s)).map((s) => `- ${names.get(s)!.e} (${names.get(s)!.z})`)].join('\n');
+    const status = document.getElementById('copy-status')!;
+    try { await navigator.clipboard.writeText(text); status.textContent = C.copied; } catch { status.textContent = C.copyFail; }
+  });
+  render();
+</script>
