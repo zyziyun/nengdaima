@@ -1,773 +1,1393 @@
 {
-  "categories": {
-    "mooncake": "Pasteles de luna",
-    "bakery": "Panes, pasteles y galletas",
-    "meat": "Carne y productos cárnicos",
-    "egg_dairy": "Huevos y lácteos",
-    "snack": "Snacks y dulces",
-    "sauce": "Salsas y condimentos",
-    "instant": "Comida instantánea y congelada",
-    "tea_drink": "Té y bebidas",
-    "dried": "Productos secos y nueces",
-    "tcm": "Medicina china y tónicos",
-    "fresh": "Frutas y verduras frescas",
-    "seafood": "Pescados y mariscos",
-    "seed_plant": "Semillas y plantas"
+ "categories": {
+  "mooncake": "Pasteles de luna",
+  "bakery": "Panes, pasteles y galletas",
+  "meat": "Carne y productos cárnicos",
+  "egg_dairy": "Huevos y lácteos",
+  "snack": "Snacks y dulces",
+  "sauce": "Salsas y condimentos",
+  "instant": "Comida instantánea y congelada",
+  "tea_drink": "Té y bebidas",
+  "dried": "Productos secos y nueces",
+  "tcm": "Medicina china y tónicos",
+  "fresh": "Frutas y verduras frescas",
+  "seafood": "Pescados y mariscos",
+  "seed_plant": "Semillas y plantas"
+ },
+ "items": {
+  "lotus-paste-mooncake": {
+   "name": "Pastel de luna de pasta de loto",
+   "why": "Es un pastel de luna sin carne ni huevo. El APHIS indica claramente que puede entrar.",
+   "tip": "Revisa la lista de ingredientes. Algunos pasteles de pasta de loto también llevan yema de huevo o manteca de cerdo. En ese caso se aplica la regla de ese ingrediente.",
+   "alias": [
+    "mooncake",
+    "yue bing",
+    "lian rong",
+    "pastel de luna"
+   ]
   },
-  "items": {
-    "lotus-paste-mooncake": {
-      "name": "Pastel de luna de pasta de loto",
-      "why": "Es un pastel de luna sin carne ni huevo. El APHIS indica claramente que puede entrar.",
-      "tip": "Revisa la lista de ingredientes. Algunos pasteles de pasta de loto también llevan yema de huevo o manteca de cerdo. En ese caso se aplica la regla de ese ingrediente.",
-      "alias": ["mooncake", "yue bing", "lian rong", "pastel de luna"]
-    },
-    "egg-yolk-mooncake": {
-      "name": "Pastel de luna con yema de huevo salada",
-      "why": "Un pastel de luna con yema solo se permite si la yema se ve completamente cocida. Si no está bien cocida, no pasa. El agente decide en el momento.",
-      "tip": "Los pasteles bien horneados en empaque comercial pasan con más frecuencia. Los caseros con la yema blanda son los que más se detienen.",
-      "alias": ["mooncake", "yue bing", "dan huang yue bing"]
-    },
-    "custard-lava-mooncake": {
-      "name": "Pastel de luna con crema líquida",
-      "why": "El relleno lleva huevo, y el centro líquido por naturaleza no está completamente cocido. El agente puede considerar que no está bien cocido y negarle la entrada.",
-      "alias": ["mooncake", "lava mooncake", "liu xin nai huang"]
-    },
-    "meat-mooncake": {
-      "name": "Pastel de luna de cerdo",
-      "why": "Es un pastel de luna con carne. El APHIS indica claramente que no puede entrar.",
-      "alias": ["mooncake", "xian rou yue bing", "pork mooncake"]
-    },
-    "ham-mooncake": {
-      "name": "Pastel de luna de jamón",
-      "why": "Lleva jamón, así que es un pastel de luna con carne. No puede entrar.",
-      "alias": ["mooncake", "huo tui yue bing", "ham mooncake"]
-    },
-    "five-nut-mooncake": {
-      "name": "Pastel de luna de cinco nueces",
-      "why": "Muchos pasteles tradicionales de cinco nueces llevan jamón o char siu. Si tiene carne, no pasa. Los que solo tienen nueces y fruta confitada siguen la regla del pastel de luna común.",
-      "tip": "Si la lista de ingredientes dice jamón, char siu o chicharrón de cerdo, mejor no lo lleves.",
-      "alias": ["mooncake", "wu ren", "five nut mooncake"]
-    },
-    "snow-skin-mooncake": {
-      "name": "Pastel de luna de piel de nieve",
-      "why": "Este pastel se guarda refrigerado y muchas veces lleva leche o huevo. Se decide según los ingredientes. Solo los que no tienen carne ni huevo siguen la regla del pastel de luna común.",
-      "alias": ["mooncake", "snow skin mooncake", "bing pi yue bing"]
-    },
-    "egg-roll-cookie": {
-      "name": "Galletas enrolladas de huevo",
-      "why": "Es un producto terminado en empaque comercial, cocido y de conservación a temperatura ambiente. Se permite aunque lleve huevo.",
-      "tip": "Mantenlo en su empaque original y sin abrir.",
-      "alias": ["egg roll", "ji dan juan", "galleta de huevo"]
-    },
-    "egg-yolk-pastry": {
-      "name": "Pastelito de hojaldre con yema salada",
-      "why": "Lleva una yema de huevo salada entera. Los productos terminados y cocidos en empaque comercial pasan. Los sueltos o caseros dependen de si la yema está bien horneada.",
-      "alias": ["dan huang su", "egg yolk pastry", "hojaldre chino"]
-    },
-    "cookies-crackers": {
-      "name": "Galletas",
-      "why": "La CBP indica claramente que los productos de panadería pueden entrar.",
-      "tip": "Excepto las galletas rellenas de carne deshebrada seca o trocitos de carne.",
-      "alias": ["galletas", "galletas saladas", "crackers", "bing gan"]
-    },
-    "pork-floss-cake": {
-      "name": "Pastelito con carne de cerdo deshebrada",
-      "why": "Es un alimento preparado con carne. La CBP indica claramente que no se puede importar. China continental es zona afectada por la peste porcina africana.",
-      "alias": ["pork floss cake", "rou song xiao bei", "rousong"]
-    },
-    "pineapple-cake": {
-      "name": "Pastel de piña",
-      "why": "Es un producto horneado, terminado y en empaque comercial. Por lo general pasa después de declararlo.",
-      "alias": ["pineapple cake", "feng li su", "pastelito de piña"]
-    },
-    "mung-bean-cake": {
-      "name": "Pastel de frijol mungo",
-      "why": "Es un pastelito horneado o al vapor. Cuenta como producto terminado.",
-      "alias": ["mung bean cake", "lü dou gao", "frijol mungo"]
-    },
-    "sachima": {
-      "name": "Sachima",
-      "why": "Es un pastelito frito que lleva huevo. Los productos terminados en empaque comercial y de conservación a temperatura ambiente pueden entrar.",
-      "alias": ["sachima", "sa qi ma", "shaqima"]
-    },
-    "flower-cake": {
-      "name": "Pastel de pétalos de rosa",
-      "why": "Es un pastelito horneado relleno de pétalos confitados en azúcar. En empaque comercial, por lo general pasa después de declararlo.",
-      "alias": ["flower cake", "xian hua bing", "pastel de rosa"]
-    },
-    "bread-cake": {
-      "name": "Pan y pasteles",
-      "why": "La CBP indica claramente que los productos de panadería pueden entrar, excepto los rellenos de carne.",
-      "alias": ["pan", "pastel", "bizcocho", "mian bao"]
-    },
-    "pork-floss": {
-      "name": "Carne de cerdo deshebrada seca",
-      "why": "China continental está en las listas de zonas afectadas por la peste porcina africana y la fiebre aftosa. Casi todos los productos de cerdo, res o cordero están prohibidos.",
-      "tip": "La carne de pollo deshebrada también sigue la regla de las aves. Se rechaza si no está cocida de forma comercial y en empaque sellado.",
-      "alias": ["rousong", "pork floss", "rou song", "carne deshebrada"]
-    },
-    "beef-jerky": {
-      "name": "Carne seca de res",
-      "why": "Es un producto de res. China continental es zona afectada por la fiebre aftosa, así que no puede entrar.",
-      "alias": ["beef jerky", "niu rou gan", "cecina", "carne seca"]
-    },
-    "chinese-sausage": {
-      "name": "Salchicha china",
-      "why": "Es un producto de cerdo que viene de una zona afectada por la peste porcina africana. No puede entrar.",
-      "alias": ["lap cheong", "la chang", "chorizo chino"]
-    },
-    "cured-pork": {
-      "name": "Panceta de cerdo curada",
-      "why": "Carne de cerdo curada o secada al aire. No puede entrar.",
-      "alias": ["la rou", "tocino chino", "cerdo curado"]
-    },
-    "jinhua-ham": {
-      "name": "Jamón de Jinhua",
-      "why": "Es un producto de cerdo. No puede entrar.",
-      "alias": ["jinhua ham", "jamón chino", "huo tui"]
-    },
-    "pork-jerky": {
-      "name": "Carne seca de cerdo",
-      "why": "Es un producto de cerdo. No puede entrar.",
-      "alias": ["pork jerky", "rou fu", "bakkwa"]
-    },
-    "braised-duck-neck": {
-      "name": "Cuello de pato estofado",
-      "why": "China continental es zona afectada por la influenza aviar, así que la carne de ave en general no pasa. Pero las normas permiten los productos de ave en empaque comercial, cocidos, de conservación a temperatura ambiente y sin abrir.",
-      "tip": "Los empacados al vacío que necesitan refrigeración no cuentan como de conservación a temperatura ambiente. Los que se venden sueltos por peso casi nunca pasan.",
-      "alias": ["ya bo", "duck neck", "cuello de pato"]
-    },
-    "chicken-feet": {
-      "name": "Patas de pollo en chile encurtido",
-      "why": "Es un producto de ave. Solo se permiten los que están en empaque comercial, cocidos, de conservación a temperatura ambiente y sin abrir.",
-      "alias": ["chicken feet", "feng zhua", "patitas de pollo"]
-    },
-    "salted-duck": {
-      "name": "Pato salado",
-      "why": "Es un producto de ave. Solo tienen oportunidad los productos comerciales al vacío de conservación a temperatura ambiente. Los que no se ven bien cocidos o necesitan refrigeración se rechazan.",
-      "alias": ["yan shui ya", "salted duck", "pato de Nanjing"]
-    },
-    "luncheon-meat": {
-      "name": "Carne enlatada tipo spam",
-      "why": "El APHIS tiene una regla aparte para la carne sin hueso en lata sellada, esterilizada de forma comercial y de conservación a temperatura ambiente. Pero la CBP dice que la carne enlatada de la mayoría de los países no se puede importar. En la práctica es muy difícil que pase.",
-      "tip": "Te recomendamos no llevarla.",
-      "alias": ["spam", "luncheon meat", "wu can rou", "carne en lata"]
-    },
-    "frozen-dumplings": {
-      "name": "Dumplings chinos congelados",
-      "why": "El relleno de carne los convierte en un alimento preparado con carne. No se pueden importar.",
-      "tip": "Los de relleno totalmente vegetal se evalúan como cualquier comida instantánea, según sus ingredientes.",
-      "alias": ["jiaozi", "dumplings", "empanaditas chinas", "gyoza"]
-    },
-    "meat-zongzi": {
-      "name": "Zongzi de cerdo",
-      "why": "Está relleno de cerdo, así que cuenta como alimento preparado con carne.",
-      "alias": ["zongzi", "rou zong", "tamal chino"]
-    },
-    "salted-duck-egg": {
-      "name": "Huevo de pato salado",
-      "why": "Los huevos salados crudos no se permiten. Los huevos salados cocidos en empaque comercial y de conservación a temperatura ambiente cuentan como producto terminado y sí pueden entrar.",
-      "alias": ["xian ya dan", "salted egg", "huevo salado"]
-    },
-    "century-egg": {
-      "name": "Huevo centenario",
-      "why": "Los huevos en conserva solo se permiten si vienen de zonas sin influenza aviar. China continental no es una de ellas. Además, el huevo centenario no pasa por cocción con calor.",
-      "alias": ["pidan", "century egg", "huevo negro", "huevo de mil años"]
-    },
-    "fresh-egg": {
-      "name": "Huevos crudos",
-      "why": "Los huevos frescos solo se permiten si vienen de zonas sin influenza aviar ni enfermedad de Newcastle.",
-      "alias": ["huevos", "huevos frescos", "ji dan"]
-    },
-    "marinated-egg": {
-      "name": "Huevo marinado",
-      "why": "La CBP inspecciona los huevos cocidos. Solo pasan si se ven completamente cocidos. Los de empaque comercial y conservación a temperatura ambiente pasan con más facilidad.",
-      "alias": ["lu dan", "huevo en soya", "huevo cocido marinado"]
-    },
-    "milk-powder": {
-      "name": "Leche en polvo",
-      "why": "Los productos con leche en polvo se permiten si están bien etiquetados y en poca cantidad.",
-      "tip": "Lleva solo la cantidad para uso personal, en su empaque original sin abrir.",
-      "alias": ["leche en polvo", "fórmula infantil", "nai fen"]
-    },
-    "liquid-milk": {
-      "name": "Leche",
-      "why": "China continental es zona afectada por la fiebre aftosa, así que la mayoría de los lácteos no pasan. La excepción es la leche líquida en poca cantidad para bebés y niños pequeños.",
-      "alias": ["leche", "leche líquida", "niu nai"]
-    },
-    "yogurt": {
-      "name": "Yogur",
-      "why": "La mayoría de los lácteos no pasan. Solo los productos terminados en empaque comercial, cocidos, de conservación a temperatura ambiente y sin abrir están dentro de la excepción.",
-      "alias": ["yogur", "yogurt", "suan nai"]
-    },
-    "milk-tablet": {
-      "name": "Pastillas de leche",
-      "why": "Los lácteos terminados en empaque comercial y de conservación a temperatura ambiente están dentro de la excepción. Pueden entrar.",
-      "alias": ["nai pian", "milk tablet", "dulce de leche en pastilla"]
-    },
-    "cheese": {
-      "name": "Queso",
-      "why": "Los quesos sólidos, duros o blandos, se permiten de cualquier país. Los quesos líquidos y los que llevan carne son la excepción.",
-      "alias": ["queso", "nai lao", "cheese"]
-    },
-    "butter": {
-      "name": "Mantequilla",
-      "why": "La mantequilla está en la lista de exenciones. Se permite de cualquier país.",
-      "tip": "La base para hot pot con sebo de res es otra cosa. Consulta Base para hot pot.",
-      "alias": ["mantequilla", "huang you", "butter"]
-    },
-    "latiao": {
-      "name": "Tiras picantes de gluten",
-      "why": "Es un snack empacado de gluten de trigo, sin carne. Es un alimento procesado que puede entrar.",
-      "tip": "Algunos sabores llevan ingredientes de res o pollo. Revisa la lista de ingredientes.",
-      "alias": ["latiao", "la tiao", "spicy gluten", "snack picante"]
-    },
-    "white-rabbit-candy": {
-      "name": "Dulces de leche White Rabbit",
-      "why": "Es un producto terminado con leche, en empaque comercial y de conservación a temperatura ambiente. Puede entrar.",
-      "alias": ["white rabbit", "da bai tu", "dulce de leche"]
-    },
-    "nougat": {
-      "name": "Turrón suave",
-      "why": "Es un dulce comercial con leche en polvo. Cuenta como producto terminado de conservación a temperatura ambiente.",
-      "alias": ["turrón", "nougat", "niu ga tang"]
-    },
-    "jelly-cup": {
-      "name": "Mini gelatinas en vasito",
-      "why": "La FDA tiene una alerta de importación sobre las gelatinas pequeñas que se tragan de un bocado, por el riesgo de asfixia. Las de konjac son las que más se retienen.",
-      "tip": "Te recomendamos no llevar los vasitos pequeños que se comen de un bocado.",
-      "alias": ["gelatina", "jelly", "guo dong", "konjac"]
-    },
-    "potato-chips": {
-      "name": "Papas fritas de bolsa",
-      "why": "Es un snack procesado y empacado. Es un alimento procesado que puede entrar.",
-      "tip": "Sabores como carne asada por lo general vienen de saborizantes. Revisa los ingredientes por si de verdad lleva carne en polvo.",
-      "alias": ["papitas", "papas fritas", "chips", "shu pian"]
-    },
-    "peanut-candy": {
-      "name": "Palanqueta de cacahuate",
-      "why": "Es un dulce hecho con cacahuate cocido. Las nueces que pasaron por calor pueden entrar.",
-      "alias": ["palanqueta", "maní", "cacahuate", "hua sheng tang"]
-    },
-    "spicy-tofu-snack": {
-      "name": "Tofu seco sazonado",
-      "why": "Es un producto vegetariano procesado y empacado. Puede entrar.",
-      "tip": "Los productos que tienen carne en el nombre pero no la llevan, como la “res vegetariana”, no tienen problema. Los que de verdad llevan carne no pasan.",
-      "alias": ["dou gan", "tofu seco", "dried tofu"]
-    },
-    "preserved-fruit": {
-      "name": "Fruta confitada",
-      "why": "La mayoría de la fruta seca debe cumplir condiciones especiales para entrar. La fruta confitada en azúcar es un alimento procesado, y el agente decide en el momento.",
-      "alias": ["fruta confitada", "fruta cristalizada", "guo fu", "mi jian"]
-    },
-    "chocolate": {
-      "name": "Chocolate",
-      "why": "Es un snack terminado en empaque comercial. Puede entrar.",
-      "alias": ["chocolate", "qiao ke li", "chocolates"]
-    },
-    "seaweed-snack": {
-      "name": "Snack de alga sazonada",
-      "why": "Es un snack procesado y empacado. Por lo general pasa después de declararlo.",
-      "tip": "Los rollitos de alga rellenos de carne deshebrada no cuentan aquí. Consulta Carne de cerdo deshebrada seca.",
-      "alias": ["alga", "nori", "hai tai", "seaweed snack"]
-    },
-    "soy-sauce": {
-      "name": "Salsa de soya",
-      "why": "La CBP indica claramente que los condimentos, vinagres y aceites por lo general pueden entrar.",
-      "tip": "Los líquidos deben cumplir las reglas de la aerolínea para equipaje documentado.",
-      "alias": ["salsa de soya", "salsa de soja", "jiang you", "soy sauce"]
-    },
-    "vinegar": {
-      "name": "Vinagre chino",
-      "why": "Es un condimento. Por lo general puede entrar.",
-      "alias": ["vinagre", "cu", "vinagre negro"]
-    },
-    "sesame-oil": {
-      "name": "Aceite de ajonjolí",
-      "why": "Los aceites comestibles por lo general pueden entrar.",
-      "alias": ["aceite de ajonjolí", "aceite de sésamo", "xiang you"]
-    },
-    "laoganma": {
-      "name": "Salsa picante Lao Gan Ma con frijol negro",
-      "why": "Es una salsa sin carne. Por lo general puede entrar.",
-      "tip": "Lao Gan Ma también tiene sabores con carne de res molida o aceite de pollo. Consulta esas fichas.",
-      "alias": ["lao gan ma", "laoganma", "chili crisp", "aceite de chile"]
-    },
-    "beef-chili-sauce": {
-      "name": "Salsa picante de res",
-      "why": "Lleva carne de res, así que es un alimento preparado con carne. No se puede importar.",
-      "alias": ["niu rou jiang", "beef chili sauce", "salsa de res"]
-    },
-    "xo-sauce": {
-      "name": "Salsa XO",
-      "why": "La salsa XO por lo general lleva jamón de Jinhua, así que cuenta como alimento con carne.",
-      "tip": "Las versiones solo de mariscos, sin jamón, se evalúan según la lista de ingredientes.",
-      "alias": ["salsa xo", "xo sauce", "xo jiang"]
-    },
-    "hotpot-base": {
-      "name": "Base para hot pot",
-      "why": "Las bases con sebo de res llevan ingredientes de res. La CBP dice que los productos con ingredientes de carne por lo general están prohibidos. Las bases solo con aceite vegetal cuentan como condimento.",
-      "tip": "Si la lista de ingredientes dice sebo de res o caldo de hueso de res, te recomendamos no llevarla.",
-      "alias": ["hot pot", "huo guo", "fondue china", "hotpot"]
-    },
-    "doubanjiang": {
-      "name": "Pasta picante de habas",
-      "why": "Es una salsa sin carne. Por lo general puede entrar.",
-      "alias": ["doubanjiang", "dou ban jiang", "pasta de chile"]
-    },
-    "fermented-tofu": {
-      "name": "Tofu fermentado",
-      "why": "Es un condimento. Por lo general puede entrar.",
-      "alias": ["fu ru", "tofu fermentado", "queso de soya"]
-    },
-    "oyster-sauce": {
-      "name": "Salsa de ostión",
-      "why": "Es un condimento. Además, el APHIS no regula la mayoría de los productos del mar.",
-      "alias": ["salsa de ostión", "salsa de ostras", "hao you", "oyster sauce"]
-    },
-    "chicken-bouillon": {
-      "name": "Consomé de pollo en polvo",
-      "why": "La CBP menciona por nombre los cubos de caldo y las mezclas para sopa con carne como no admisibles.",
-      "tip": "El glutamato solo no lleva carne. Puedes llevarlo después de declararlo.",
-      "alias": ["ji jing", "consomé de pollo", "caldo de pollo", "cubito"]
-    },
-    "msg": {
-      "name": "Glutamato monosódico",
-      "why": "Es un sazonador sin carne.",
-      "alias": ["glutamato", "msg", "wei jing", "ajinomoto"]
-    },
-    "dried-chili": {
-      "name": "Chiles secos",
-      "why": "La mayoría de las especias secas pueden entrar, excepto las hojas de cítricos y las semillas.",
-      "alias": ["chile seco", "gan la jiao", "ají seco"]
-    },
-    "sichuan-pepper": {
-      "name": "Pimienta de Sichuan",
-      "why": "El APHIS menciona por nombre la pimienta de Sichuan en su lista de productos secos permitidos.",
-      "alias": ["pimienta de sichuan", "hua jiao", "sichuan pepper"]
-    },
-    "star-anise": {
-      "name": "Anís estrella",
-      "why": "Es una especia seca. La mayoría pueden entrar.",
-      "tip": "Las hojas de laurel no se permiten si en realidad son hojas de cítricos.",
-      "alias": ["anís estrella", "anís estrellado", "ba jiao"]
-    },
-    "instant-noodles": {
-      "name": "Sopa instantánea",
-      "why": "Los fideos en sí no tienen problema. Lo que importa son los sobres. Si el sobre de sazonador o de guarnición lleva carne, se rechaza todo el paquete.",
-      "tip": "Revisa los ingredientes de los sobres. Si tiene trozos de res o un sobre de salsa con carne, te recomendamos no llevarlo. Los sabores vegetarianos por lo general pasan después de declararlos.",
-      "alias": ["sopa instantánea", "ramen", "maruchan", "fang bian mian"]
-    },
-    "self-heating-hotpot": {
-      "name": "Hot pot autocalentable",
-      "why": "La mayoría trae carne o base de sebo de res, y se trata como alimento con carne. Las versiones totalmente vegetarianas se evalúan como comida instantánea.",
-      "tip": "El paquete calefactor también tiene restricciones de la aerolínea. Te recomendamos no llevarlo.",
-      "alias": ["self heating hot pot", "zi re huo guo", "hot pot instantáneo"]
-    },
-    "luosifen": {
-      "name": "Fideos de arroz con caracol",
-      "why": "El caldo se prepara con caracoles de río, y algunas versiones también traen carne. El agente decide según los ingredientes.",
-      "alias": ["luosifen", "luo si fen", "snail noodles"]
-    },
-    "veg-zongzi": {
-      "name": "Zongzi de pasta de frijol rojo",
-      "why": "Es un alimento cocido sin carne. Por lo general pasa después de declararlo.",
-      "tip": "Los zongzi con yema salada siguen la regla de los huevos cocidos. Para los que llevan carne, consulta Zongzi de cerdo.",
-      "alias": ["zongzi", "dou sha zong", "tamal chino dulce"]
-    },
-    "tangyuan": {
-      "name": "Bolitas de arroz glutinoso congeladas",
-      "why": "Muchos tangyuan de ajonjolí se hacen con manteca de cerdo. Si llevan manteca, cuentan como producto con cerdo. Además deben mantenerse congelados todo el tiempo.",
-      "alias": ["tangyuan", "tang yuan", "bolitas de arroz"]
-    },
-    "rice-noodles": {
-      "name": "Fideos de arroz y vermicelli",
-      "why": "Los fideos secos son alimentos procesados. Por lo general pasan después de declararlos.",
-      "alias": ["fideos de arroz", "vermicelli", "mi fen", "fen si"]
-    },
-    "zhacai": {
-      "name": "Tallo de mostaza encurtido",
-      "why": "Es un producto vegetal en empaque comercial sellado. Se trata como verdura enlatada. Basta con declararlo.",
-      "tip": "Los encurtidos caseros no se permiten.",
-      "alias": ["zhacai", "zha cai", "mostaza encurtida"]
-    },
-    "canned-fruit": {
-      "name": "Fruta enlatada",
-      "why": "Las frutas y verduras enlatadas de forma comercial pueden entrar. Las conservas caseras no.",
-      "alias": ["fruta en lata", "fruta enlatada", "guan tou"]
-    },
-    "tea-leaves": {
-      "name": "Hojas de té",
-      "why": "El té puro en hoja se permite sin límite de cantidad. Solo hay que declararlo.",
-      "alias": ["té", "cha", "té verde", "té en hoja"]
-    },
-    "chenpi-tea": {
-      "name": "Té dentro de mandarina",
-      "why": "Un té con cáscara de cítrico debe venir en empaque comercial y listo para preparar, o indicar que pasó por el tratamiento térmico exigido. Si no, está prohibido.",
-      "alias": ["gan pu cha", "pu erh mandarina", "té de mandarina"]
-    },
-    "chrysanthemum-tea": {
-      "name": "Té de crisantemo",
-      "why": "El ACIR indica claramente que los productos secos del género Chrysanthemum no necesitan permiso. Se inspeccionan en el puerto de entrada.",
-      "alias": ["crisantemo", "ju hua cha", "té de crisantemo"]
-    },
-    "roasted-coffee": {
-      "name": "Café tostado",
-      "why": "El café tostado se permite sin límite de cantidad. Solo hay que declararlo.",
-      "alias": ["café", "café en grano", "coffee"]
-    },
-    "milk-tea-powder": {
-      "name": "Polvo para té con leche",
-      "why": "Es una bebida en polvo con leche en polvo. Se permite si está bien etiquetada y en poca cantidad.",
-      "alias": ["té con leche", "bubble tea", "nai cha fen"]
-    },
-    "baijiu": {
-      "name": "Baijiu",
-      "why": "El alcohol no lo regula la inspección agrícola. Pero la cantidad está limitada por las leyes del estado al que llegas, y si pasas de la franquicia libre de impuestos tienes que pagar impuestos.",
-      "tip": "El alcohol tiene su propia línea en el formulario de aduana.",
-      "alias": ["baijiu", "bai jiu", "licor chino", "moutai"]
-    },
-    "honey": {
-      "name": "Miel",
-      "why": "La miel, la jalea real y el propóleo para consumo personal por lo general pueden entrar.",
-      "alias": ["miel", "feng mi", "jalea real", "propóleo"]
-    },
-    "dried-shiitake": {
-      "name": "Hongos shiitake secos",
-      "why": "El ACIR indica claramente que los hongos comestibles como el shiitake no necesitan permiso. Solo se inspeccionan en el puerto de entrada.",
-      "alias": ["shiitake", "hongos secos", "xiang gu", "setas"]
-    },
-    "wood-ear": {
-      "name": "Hongo oreja de Judas seco",
-      "why": "El documento del ACIR sobre hongos comestibles incluye la oreja de Judas. No necesita permiso y se inspecciona en el puerto de entrada.",
-      "alias": ["oreja de judas", "mu er", "wood ear", "hongo negro"]
-    },
-    "dried-beans": {
-      "name": "Frijol rojo y frijol mungo secos",
-      "why": "La lista de productos secos permitidos del APHIS incluye los frijoles.",
-      "alias": ["frijol rojo", "azuki", "frijol mungo", "hong dou"]
-    },
-    "roasted-chestnut": {
-      "name": "Castañas tostadas peladas",
-      "why": "Las nueces que pasaron por calor, ya sea hervidas, cocidas, tostadas o al vapor, pueden entrar.",
-      "tip": "Las castañas crudas no están en la lista de permitidos. Consulta Castañas crudas.",
-      "alias": ["castañas", "castañas tostadas", "gan li ren", "chestnut"]
-    },
-    "raw-chestnut": {
-      "name": "Castañas crudas",
-      "why": "El ACIR exige pedir con anticipación un permiso de importación para las castañas crudas, y además fumigarlas al llegar. China está en la lista. Un viajero sin permiso no puede traerlas.",
-      "alias": ["castañas", "castañas crudas", "li zi", "chestnut"]
-    },
-    "roasted-nuts": {
-      "name": "Nueces tostadas",
-      "why": "Las nueces tostadas o asadas pueden entrar.",
-      "alias": ["nueces", "frutos secos", "almendras", "nuez de la india"]
-    },
-    "roasted-peanuts": {
-      "name": "Cacahuates tostados",
-      "why": "Los cacahuates tostados cuentan como nueces que pasaron por calor. Pueden entrar.",
-      "tip": "Los cacahuates crudos no se permiten. Consulta Cacahuates crudos.",
-      "alias": ["cacahuates", "maní", "hua sheng"]
-    },
-    "sunflower-seeds": {
-      "name": "Semillas de girasol tostadas",
-      "why": "El ACIR indica claramente que las semillas de girasol tostadas no necesitan permiso. Se inspeccionan en el puerto de entrada.",
-      "tip": "Las semillas de sandía y de calabaza no están en este documento. No encontramos una regla para ellas.",
-      "alias": ["semillas de girasol", "pepitas", "gua zi"]
-    },
-    "walnuts": {
-      "name": "Nueces con cáscara",
-      "why": "El ACIR indica claramente que las nueces con cáscara no necesitan permiso y se inspeccionan en el puerto de entrada, siempre que ya no tengan la cubierta verde exterior.",
-      "alias": ["nueces", "nuez", "he tao", "walnut"]
-    },
-    "rice": {
-      "name": "Arroz",
-      "why": "El ACIR indica que el arroz pulido no necesita permiso, pero se revisa por si trae impurezas. La CBP también dice que el arroz suele traer insectos y que es mejor no llevarlo.",
-      "tip": "Te recomendamos no llevarlo.",
-      "alias": ["arroz", "da mi", "rice"]
-    },
-    "goji": {
-      "name": "Bayas de goji secas",
-      "why": "El ACIR tiene un documento sobre productos procesados de goji, pero solo cubre el goji cocido, molido o encurtido. Las bayas simplemente secas no están incluidas. Por eso lo contamos como sin regla encontrada.",
-      "alias": ["goji", "bayas de goji", "gou qi"]
-    },
-    "red-dates": {
-      "name": "Dátiles rojos secos",
-      "why": "El ACIR indica claramente que los productos secos del género Ziziphus no necesitan permiso. Se inspeccionan en el puerto de entrada.",
-      "alias": ["dátiles rojos", "azufaifa", "jujube", "hong zao"]
-    },
-    "dried-longan": {
-      "name": "Longan seco",
-      "why": "El ACIR indica claramente que el longan y el lichi secos no necesitan permiso. Se inspeccionan en el puerto de entrada.",
-      "alias": ["longan", "ojo de dragón", "gui yuan"]
-    },
-    "lotus-seeds": {
-      "name": "Semillas de loto secas",
-      "why": "El ACIR indica claramente que los productos secos de loto no necesitan permiso. Se inspeccionan en el puerto de entrada.",
-      "alias": ["semillas de loto", "lian zi", "loto"]
-    },
-    "tremella": {
-      "name": "Hongo blanco seco",
-      "why": "El documento del ACIR sobre hongos comestibles indica claramente que la tremella no necesita permiso. Se inspecciona en el puerto de entrada.",
-      "alias": ["tremella", "yin er", "hongo blanco"]
-    },
-    "dried-bamboo-shoot": {
-      "name": "Brotes de bambú secos",
-      "why": "El ACIR indica claramente que los brotes de bambú procesados no necesitan permiso. Se inspeccionan en el puerto de entrada.",
-      "alias": ["brotes de bambú", "bambú", "sun gan"]
-    },
-    "dried-tofu-skin": {
-      "name": "Piel de tofu seca",
-      "why": "Es un producto de soya, así que cuenta como alimento procesado. Por lo general pasa después de declararlo.",
-      "alias": ["fu zhu", "yuba", "piel de tofu"]
-    },
-    "dried-persimmon": {
-      "name": "Caqui seco",
-      "why": "El ACIR indica claramente que el caqui seco no necesita permiso. Se inspecciona en el puerto de entrada.",
-      "alias": ["caqui seco", "persimón", "shi bing"]
-    },
-    "sesame": {
-      "name": "Semillas de ajonjolí",
-      "why": "El ACIR indica claramente que el ajonjolí no necesita permiso. Se inspecciona en el puerto de entrada.",
-      "alias": ["ajonjolí", "sésamo", "zhi ma"]
-    },
-    "dried-kelp": {
-      "name": "Alga kombu seca",
-      "why": "El ACIR indica claramente que las algas secas o procesadas no necesitan permiso. El APHIS no restringe su importación.",
-      "alias": ["kombu", "alga", "hai dai", "kelp"]
-    },
-    "chenpi": {
-      "name": "Cáscara de mandarina seca",
-      "why": "Los productos de cáscara de cítrico deben venir en empaque comercial y listos para preparar, o indicar que pasaron por tratamiento térmico. La cáscara suelta se rechaza.",
-      "alias": ["chenpi", "chen pi", "cáscara de mandarina"]
-    },
-    "ginseng": {
-      "name": "Ginseng seco",
-      "why": "El ACIR indica claramente que el ginseng asiático, en raíz entera, rebanado o molido, no necesita permiso. Se inspecciona en el puerto de entrada.",
-      "tip": "El ginseng americano está protegido por la CITES y tiene otras reglas. No entra en esta ficha.",
-      "alias": ["ginseng", "ren shen", "raíz de ginseng"]
-    },
-    "angelica": {
-      "name": "Raíz de angélica china",
-      "why": "El ACIR indica claramente que los productos secos del género Angelica no necesitan permiso. Se inspeccionan en el puerto de entrada.",
-      "alias": ["dong quai", "dang gui", "angélica"]
-    },
-    "astragalus": {
-      "name": "Raíz de astrágalo",
-      "why": "El ACIR indica claramente que los productos secos del género Astragalus no necesitan permiso. Se inspeccionan en el puerto de entrada.",
-      "alias": ["astrágalo", "huang qi", "astragalus"]
-    },
-    "cordyceps": {
-      "name": "Cordyceps silvestre",
-      "why": "El cordyceps es a la vez un hongo y un insecto. No encontramos una regla clara para viajeros.",
-      "tip": "La flor de cordyceps es otro hongo, de cultivo. Consulta Cordyceps militaris.",
-      "alias": ["cordyceps", "dong chong xia cao", "hongo oruga"]
-    },
-    "bird-nest": {
-      "name": "Nido de golondrina",
-      "why": "El nido de golondrina es un producto de origen aviar, y China continental es zona afectada por la influenza aviar. Ninguna página para viajeros lo menciona en específico.",
-      "tip": "Puedes consultarlo con el VS Permitting Assistant del APHIS, o simplemente no llevarlo.",
-      "alias": ["nido de golondrina", "yan wo", "bird's nest", "nido de salangana"]
-    },
-    "ejiao": {
-      "name": "Gelatina de piel de burro",
-      "why": "Es un producto de origen animal. Ninguna página para viajeros lo menciona en específico.",
-      "alias": ["ejiao", "e jiao", "gelatina de burro"]
-    },
-    "deer-antler": {
-      "name": "Terciopelo de asta de venado",
-      "why": "Es un producto de origen animal. Ninguna página para viajeros lo menciona en específico, y es posible que necesite permiso.",
-      "alias": ["asta de venado", "cuerno de venado", "lu rong"]
-    },
-    "endangered-tcm": {
-      "name": "Medicina con especies en peligro",
-      "why": "La fauna silvestre en peligro de extinción y sus productos por lo general no se pueden importar ni exportar.",
-      "alias": ["especies en peligro", "cites", "cuerno", "pangolín"]
-    },
-    "patent-medicine": {
-      "name": "Medicina china patentada",
-      "why": "Los medicamentos los regula la FDA. Quienes no son ciudadanos de Estados Unidos por lo general pueden traer hasta 90 días de tratamiento para uso personal. Para los ciudadanos estadounidenses, traer medicamentos del extranjero es ilegal en la mayoría de los casos.",
-      "tip": "Lleva una receta o constancia médica en inglés y conserva el empaque original. Los medicamentos con sustancias controladas como la efedra tienen restricciones adicionales.",
-      "alias": ["medicina china", "zhong cheng yao", "remedios chinos"]
-    },
-    "dodder-tea": {
-      "name": "Semilla de cuscuta",
-      "why": "La cuscuta solo se permite en bolsitas de té individuales, procesada hasta que las semillas se vuelven grises.",
-      "alias": ["cuscuta", "tu si zi", "dodder"]
-    },
-    "peach-blossom-tea": {
-      "name": "Té de flor de durazno",
-      "why": "Los productos con flores del género Prunus están prohibidos. El durazno, el chabacano, el cerezo y el ciruelo pertenecen todos a ese género.",
-      "alias": ["flor de durazno", "flor de melocotón", "tao hua cha"]
-    },
-    "fresh-fruit": {
-      "name": "Fruta fresca",
-      "why": "Casi todas las frutas y verduras frescas están prohibidas, incluso las que reparten en el avión.",
-      "alias": ["fruta", "fruta fresca", "shui guo"]
-    },
-    "lychee": {
-      "name": "Lichi fresco",
-      "why": "El lichi fresco necesita permiso de importación y tratamiento en frío, y solo entra por canales comerciales. Los viajeros no pueden traerlo.",
-      "alias": ["lichi", "lychee", "li zhi"]
-    },
-    "pomelo": {
-      "name": "Pomelo",
-      "why": "Casi todas las frutas frescas están prohibidas, y los cítricos tienen un riesgo más alto.",
-      "alias": ["pomelo", "you zi", "toronja china"]
-    },
-    "pear": {
-      "name": "Peras frescas",
-      "why": "Las peras Ya de China solo pueden entrar como envíos comerciales con permiso. Los viajeros no pueden traerlas.",
-      "alias": ["pera", "pera asiática", "ya li"]
-    },
-    "fresh-garlic": {
-      "name": "Ajo fresco",
-      "why": "El ajo de China con cáscara no tiene acceso al mercado y está prohibido. Los dientes completamente pelados, sin cáscara, son la excepción y se inspeccionan.",
-      "alias": ["ajo", "da suan", "dientes de ajo"]
-    },
-    "fresh-mushroom": {
-      "name": "Hongos silvestres frescos",
-      "why": "El documento del ACIR sobre hongos comestibles también cubre los hongos frescos. No necesitan permiso y se inspeccionan en el puerto de entrada. Los hongos silvestres que no están en su lista de especies son otro caso.",
-      "tip": "Es mejor no llevar productos frescos que necesitan refrigeración. Si se echan a perder, también los desechan.",
-      "alias": ["hongos frescos", "hongos silvestres", "setas", "jun zi"]
-    },
-    "frozen-vegetables": {
-      "name": "Verduras congeladas",
-      "why": "Igual que las frescas, casi todas las frutas y verduras congeladas están prohibidas.",
-      "alias": ["verduras congeladas", "congelados", "frozen vegetables"]
-    },
-    "hairy-crab": {
-      "name": "Cangrejo peludo vivo",
-      "why": "El cangrejo chino de mitones vivo está clasificado como fauna silvestre dañina. Importarlo sin permiso es ilegal.",
-      "alias": ["cangrejo peludo", "da zha xie", "cangrejo chino", "hairy crab"]
-    },
-    "dried-shrimp": {
-      "name": "Camarón seco",
-      "why": "El APHIS no regula la mayoría de los productos del mar. Los mariscos secos por lo general pasan después de declararlos.",
-      "tip": "Los productos del mar también los regulan la FDA y el Servicio de Pesca y Vida Silvestre. Las especies raras son la excepción.",
-      "alias": ["camarón seco", "camarones secos", "xia mi"]
-    },
-    "dried-scallop": {
-      "name": "Callo de hacha seco",
-      "why": "El APHIS no regula la mayoría de los productos del mar.",
-      "tip": "Algunas especies de pepino de mar están protegidas por la CITES.",
-      "alias": ["vieiras secas", "callo de hacha", "gan bei", "conpoy"]
-    },
-    "shredded-squid": {
-      "name": "Calamar seco deshebrado",
-      "why": "El APHIS no regula la mayoría de los productos del mar. Como snack empacado, por lo general pasa después de declararlo.",
-      "alias": ["calamar seco", "you yu si", "calamar"]
-    },
-    "fish-balls": {
-      "name": "Bolitas de pescado",
-      "why": "El APHIS no regula el pescado solo. Pero muchas bolitas de pescado llevan cerdo o huevo, y entonces se aplica la regla de ese ingrediente.",
-      "alias": ["bolitas de pescado", "albóndigas de pescado", "yu wan"]
-    },
-    "breaded-seafood": {
-      "name": "Mariscos empanizados",
-      "why": "Los productos del mar con empanizado que lleva leche o huevo los regula el APHIS. Hay que confirmarlo caso por caso.",
-      "alias": ["mariscos empanizados", "camarones empanizados", "empanizado"]
-    },
-    "vegetable-seeds": {
-      "name": "Semillas de verduras para sembrar",
-      "why": "Las semillas de plantas herbáceas necesitan un certificado fitosanitario oficial del país de salida y pasar la inspección en el puerto de entrada.",
-      "tip": "Sin certificado fitosanitario casi nunca pasan.",
-      "alias": ["semillas", "semillas de hortalizas", "semillas para sembrar"]
-    },
-    "tree-seeds": {
-      "name": "Semillas de árboles frutales",
-      "why": "Las semillas de árboles y arbustos no pueden ir en el equipaje de los viajeros.",
-      "alias": ["semillas de árbol", "huesos de fruta", "pepitas", "semillas"]
-    },
-    "potted-plant": {
-      "name": "Plantas en maceta con tierra",
-      "why": "Las plantas con tierra están prohibidas.",
-      "alias": ["planta en maceta", "bonsái", "tierra", "planta"]
-    },
-    "cut-flowers": {
-      "name": "Flores cortadas",
-      "why": "Las flores cortadas deben inspeccionarse en el primer puerto de entrada. Si tienen insectos o no cumplen los requisitos, se rechazan.",
-      "alias": ["flores", "ramo de flores", "flores cortadas"]
-    },
-    "lard": {
-      "name": "Manteca de cerdo",
-      "why": "Es un producto de cerdo que viene de una zona afectada por la peste porcina africana. Los productos con ingredientes de cerdo por lo general están prohibidos.",
-      "alias": ["manteca", "manteca de cerdo", "zhu you"]
-    },
-    "braised-beef": {
-      "name": "Res estofada",
-      "why": "Es un producto de res, y China continental es zona afectada por la fiebre aftosa.",
-      "alias": ["res estofada", "jiang niu rou", "carne de res china"]
-    },
-    "cordyceps-flower": {
-      "name": "Flor de cordyceps",
-      "why": "El documento del ACIR sobre hongos comestibles incluye Cordyceps militaris e indica claramente que no necesita permiso. Se inspecciona en el puerto de entrada.",
-      "alias": ["flor de cordyceps", "chong cao hua", "cordyceps militaris"]
-    },
-    "rice-cake": {
-      "name": "Pastel de arroz",
-      "why": "Es un alimento procesado sin carne. Por lo general pasa después de declararlo.",
-      "alias": ["nian gao", "pastel de arroz", "tteok"]
-    },
-    "oatmeal": {
-      "name": "Cereal y avena",
-      "why": "Son mezclas empacadas para preparar con agua o leche. Las que llevan leche en polvo también se permiten en poca cantidad.",
-      "alias": ["avena", "cereal", "mai pian", "oatmeal"]
-    },
-    "soy-milk-powder": {
-      "name": "Leche de soya en polvo",
-      "why": "Es una bebida en polvo empacada. Por lo general pasa después de declararla.",
-      "alias": ["leche de soya", "leche de soja", "dou nai fen"]
-    },
-    "salted-fish": {
-      "name": "Pescado salado",
-      "why": "El APHIS no regula la mayoría de los productos del mar.",
-      "alias": ["pescado salado", "bacalao seco", "xian yu", "pescado seco"]
-    },
-    "freeze-dried-fruit": {
-      "name": "Fruta liofilizada",
-      "why": "La mayoría de la fruta seca debe cumplir condiciones especiales para entrar. En los snacks empacados, el agente decide según los ingredientes.",
-      "alias": ["fruta liofilizada", "dong gan", "freeze dried"]
-    },
-    "egg-snack": {
-      "name": "Snack de tofu de huevo",
-      "why": "Es un producto terminado con huevo, en empaque comercial, cocido y de conservación a temperatura ambiente. Puede entrar.",
-      "alias": ["ji dan gan", "egg tofu", "tofu de huevo"]
-    },
-    "hawthorn": {
-      "name": "Tejocote seco",
-      "why": "El ACIR indica claramente que los productos secos del género Crataegus no necesitan permiso. Se inspeccionan en el puerto de entrada.",
-      "alias": ["tejocote", "espino", "shan zha", "hawthorn"]
-    },
-    "lily-bulb": {
-      "name": "Bulbo de lirio seco",
-      "why": "El ACIR indica claramente que los productos secos del género Lilium no necesitan permiso. Se inspeccionan en el puerto de entrada.",
-      "alias": ["bulbo de lirio", "azucena", "bai he"]
-    },
-    "chinese-yam": {
-      "name": "Ñame chino seco",
-      "why": "El ACIR indica claramente que el ñame seco o procesado no necesita permiso. Se inspecciona en el puerto de entrada.",
-      "alias": ["ñame", "shan yao", "chinese yam"]
-    },
-    "jiuniang": {
-      "name": "Arroz glutinoso fermentado dulce",
-      "why": "Es un alimento procesado y empacado. Por lo general pasa después de declararlo.",
-      "alias": ["jiuniang", "jiu niang", "arroz fermentado"]
-    },
-    "raw-peanuts": {
-      "name": "Cacahuates crudos",
-      "why": "El ACIR pone a China en la lista de países cuyos cacahuates crudos no se pueden importar. Están prohibidos.",
-      "alias": ["cacahuates crudos", "maní crudo", "sheng hua sheng"]
-    },
-    "fresh-ginger": {
-      "name": "Jengibre fresco",
-      "why": "La página del APHIS para viajeros dice que casi todas las verduras frescas están prohibidas. Pero el ACIR tiene un documento específico para el jengibre de China, que dice que no necesita permiso y se inspecciona en el puerto de entrada. Si lo llevas, decláralo. El agente decide.",
-      "alias": ["jengibre", "jiang", "ginger"]
-    },
-    "fresh-vegetables": {
-      "name": "Verduras frescas",
-      "why": "Casi todas las verduras frescas están prohibidas.",
-      "alias": ["verduras", "verduras frescas", "shu cai"]
-    }
+  "egg-yolk-mooncake": {
+   "name": "Pastel de luna con yema de huevo salada",
+   "why": "Un pastel de luna con yema solo se permite si la yema se ve completamente cocida. Si no está bien cocida, no pasa. El agente decide en el momento.",
+   "tip": "Los pasteles bien horneados en empaque comercial pasan con más frecuencia. Los caseros con la yema blanda son los que más se detienen.",
+   "alias": [
+    "mooncake",
+    "yue bing",
+    "dan huang yue bing"
+   ]
+  },
+  "custard-lava-mooncake": {
+   "name": "Pastel de luna con crema líquida",
+   "why": "El relleno lleva huevo, y el centro líquido por naturaleza no está completamente cocido. El agente puede considerar que no está bien cocido y negarle la entrada.",
+   "alias": [
+    "mooncake",
+    "lava mooncake",
+    "liu xin nai huang"
+   ]
+  },
+  "meat-mooncake": {
+   "name": "Pastel de luna de cerdo",
+   "why": "Es un pastel de luna con carne. El APHIS indica claramente que no puede entrar.",
+   "alias": [
+    "mooncake",
+    "xian rou yue bing",
+    "pork mooncake"
+   ]
+  },
+  "ham-mooncake": {
+   "name": "Pastel de luna de jamón",
+   "why": "Lleva jamón, así que es un pastel de luna con carne. No puede entrar.",
+   "alias": [
+    "mooncake",
+    "huo tui yue bing",
+    "ham mooncake"
+   ]
+  },
+  "five-nut-mooncake": {
+   "name": "Pastel de luna de cinco nueces",
+   "why": "Muchos pasteles tradicionales de cinco nueces llevan jamón o char siu. Si tiene carne, no pasa. Los que solo tienen nueces y fruta confitada siguen la regla del pastel de luna común.",
+   "tip": "Si la lista de ingredientes dice jamón, char siu o chicharrón de cerdo, mejor no lo lleves.",
+   "alias": [
+    "mooncake",
+    "wu ren",
+    "five nut mooncake"
+   ]
+  },
+  "snow-skin-mooncake": {
+   "name": "Pastel de luna de piel de nieve",
+   "why": "El pastel de luna de piel de nieve no se hornea. La regla de APHIS solo mira la carne y el huevo: el huevo o la yema deben verse bien cocidos, y los rellenos de crema o yema muchas veces no lo están, así que el oficial decide. Si no lleva carne ni huevo, sigue la regla del pastel de luna común.",
+   "alias": [
+    "mooncake",
+    "snow skin mooncake",
+    "bing pi yue bing"
+   ]
+  },
+  "egg-roll-cookie": {
+   "name": "Galletas enrolladas de huevo",
+   "why": "Es un producto terminado en empaque comercial, cocido y de conservación a temperatura ambiente. Se permite aunque lleve huevo.",
+   "tip": "Mantenlo en su empaque original y sin abrir.",
+   "alias": [
+    "egg roll",
+    "ji dan juan",
+    "galleta de huevo"
+   ]
+  },
+  "egg-yolk-pastry": {
+   "name": "Pastelito de hojaldre con yema salada",
+   "why": "Lleva una yema de huevo salada entera. Los productos terminados y cocidos en empaque comercial pasan. Los sueltos o caseros dependen de si la yema está bien horneada.",
+   "alias": [
+    "dan huang su",
+    "egg yolk pastry",
+    "hojaldre chino"
+   ]
+  },
+  "cookies-crackers": {
+   "name": "Galletas",
+   "why": "La CBP indica claramente que los productos de panadería pueden entrar.",
+   "tip": "Excepto las galletas rellenas de carne deshebrada seca o trocitos de carne.",
+   "alias": [
+    "galletas",
+    "galletas saladas",
+    "crackers",
+    "bing gan"
+   ]
+  },
+  "pork-floss-cake": {
+   "name": "Pastelito con carne de cerdo deshebrada",
+   "why": "Es un alimento preparado con carne. La CBP indica claramente que no se puede importar. China continental es zona afectada por la peste porcina africana.",
+   "alias": [
+    "pork floss cake",
+    "rou song xiao bei",
+    "rousong"
+   ]
+  },
+  "pineapple-cake": {
+   "name": "Pastel de piña",
+   "why": "Es un producto horneado, terminado y en empaque comercial. Por lo general pasa después de declararlo.",
+   "alias": [
+    "pineapple cake",
+    "feng li su",
+    "pastelito de piña"
+   ]
+  },
+  "mung-bean-cake": {
+   "name": "Pastel de frijol mungo",
+   "why": "Es un pastelito horneado o al vapor. Cuenta como producto terminado.",
+   "alias": [
+    "mung bean cake",
+    "lü dou gao",
+    "frijol mungo"
+   ]
+  },
+  "sachima": {
+   "name": "Sachima",
+   "why": "Es un pastelito frito que lleva huevo. Los productos terminados en empaque comercial y de conservación a temperatura ambiente pueden entrar.",
+   "alias": [
+    "sachima",
+    "sa qi ma",
+    "shaqima"
+   ]
+  },
+  "flower-cake": {
+   "name": "Pastel de pétalos de rosa",
+   "why": "Es un pastelito horneado relleno de pétalos confitados en azúcar. En empaque comercial, por lo general pasa después de declararlo.",
+   "alias": [
+    "flower cake",
+    "xian hua bing",
+    "pastel de rosa"
+   ]
+  },
+  "bread-cake": {
+   "name": "Pan y pasteles",
+   "why": "La CBP indica claramente que los productos de panadería pueden entrar, excepto los rellenos de carne.",
+   "alias": [
+    "pan",
+    "pastel",
+    "bizcocho",
+    "mian bao"
+   ]
+  },
+  "pork-floss": {
+   "name": "Carne de cerdo deshebrada seca",
+   "why": "China continental está en la lista de APHIS de peste porcina africana y no está entre las regiones libres de fiebre aftosa. Casi todos los productos de cerdo, res y cordero se rechazan.",
+   "tip": "La carne de pollo deshebrada también sigue la regla de las aves. Se rechaza si no está cocida de forma comercial y en empaque sellado.",
+   "alias": [
+    "rousong",
+    "pork floss",
+    "rou song",
+    "carne deshebrada"
+   ]
+  },
+  "beef-jerky": {
+   "name": "Carne seca de res",
+   "why": "China continental no está en la lista de APHIS de regiones libres de fiebre aftosa, así que los productos de res no se permiten.",
+   "alias": [
+    "beef jerky",
+    "niu rou gan",
+    "cecina",
+    "carne seca"
+   ]
+  },
+  "chinese-sausage": {
+   "name": "Salchicha china",
+   "why": "Es un producto de cerdo que viene de una zona afectada por la peste porcina africana. No puede entrar.",
+   "alias": [
+    "lap cheong",
+    "la chang",
+    "chorizo chino"
+   ]
+  },
+  "cured-pork": {
+   "name": "Panceta de cerdo curada",
+   "why": "Carne de cerdo curada o secada al aire. No puede entrar.",
+   "alias": [
+    "la rou",
+    "tocino chino",
+    "cerdo curado"
+   ]
+  },
+  "jinhua-ham": {
+   "name": "Jamón de Jinhua",
+   "why": "Es un producto de cerdo. No puede entrar.",
+   "alias": [
+    "jinhua ham",
+    "jamón chino",
+    "huo tui"
+   ]
+  },
+  "pork-jerky": {
+   "name": "Carne seca de cerdo",
+   "why": "Es un producto de cerdo. No puede entrar.",
+   "alias": [
+    "pork jerky",
+    "rou fu",
+    "bakkwa"
+   ]
+  },
+  "braised-duck-neck": {
+   "name": "Cuello de pato estofado",
+   "why": "China continental es zona afectada por la influenza aviar, así que la carne de ave en general no pasa. Pero las normas permiten los productos de ave en empaque comercial, cocidos, de conservación a temperatura ambiente y sin abrir.",
+   "tip": "Los empacados al vacío que necesitan refrigeración no cuentan como de conservación a temperatura ambiente. Los que se venden sueltos por peso casi nunca pasan.",
+   "alias": [
+    "ya bo",
+    "duck neck",
+    "cuello de pato"
+   ]
+  },
+  "chicken-feet": {
+   "name": "Patas de pollo en chile encurtido",
+   "why": "Es un producto de ave. Solo se permiten los que están en empaque comercial, cocidos, de conservación a temperatura ambiente y sin abrir.",
+   "alias": [
+    "chicken feet",
+    "feng zhua",
+    "patitas de pollo"
+   ]
+  },
+  "salted-duck": {
+   "name": "Pato salado",
+   "why": "Es un producto de ave. Solo tienen oportunidad los productos comerciales al vacío de conservación a temperatura ambiente. Los que no se ven bien cocidos o necesitan refrigeración se rechazan.",
+   "alias": [
+    "yan shui ya",
+    "salted duck",
+    "pato de Nanjing"
+   ]
+  },
+  "luncheon-meat": {
+   "name": "Carne enlatada tipo spam",
+   "why": "El APHIS tiene una regla aparte para la carne sin hueso en lata sellada, esterilizada de forma comercial y de conservación a temperatura ambiente. Pero la CBP dice que la carne enlatada de la mayoría de los países no se puede importar. En la práctica es muy difícil que pase.",
+   "tip": "Te recomendamos no llevarla.",
+   "alias": [
+    "spam",
+    "luncheon meat",
+    "wu can rou",
+    "carne en lata"
+   ]
+  },
+  "frozen-dumplings": {
+   "name": "Dumplings chinos congelados",
+   "why": "El relleno de carne los convierte en un alimento preparado con carne. No se pueden importar.",
+   "tip": "Si el relleno es solo de verduras, revisa los ingredientes como cualquier comida instantánea. Muchas veces lleva huevo crudo, y el huevo que no está bien cocido no se permite.",
+   "alias": [
+    "jiaozi",
+    "dumplings",
+    "empanaditas chinas",
+    "gyoza"
+   ]
+  },
+  "meat-zongzi": {
+   "name": "Zongzi de cerdo",
+   "why": "Está relleno de cerdo, así que cuenta como alimento preparado con carne.",
+   "alias": [
+    "zongzi",
+    "rou zong",
+    "tamal chino"
+   ]
+  },
+  "salted-duck-egg": {
+   "name": "Huevo de pato salado",
+   "why": "Los huevos salados crudos no se permiten. Los huevos salados cocidos en empaque comercial y de conservación a temperatura ambiente cuentan como producto terminado y sí pueden entrar.",
+   "alias": [
+    "xian ya dan",
+    "salted egg",
+    "huevo salado"
+   ]
+  },
+  "century-egg": {
+   "name": "Huevo centenario",
+   "why": "Los huevos en conserva solo se permiten si vienen de zonas sin influenza aviar. China continental no es una de ellas. Además, el huevo centenario no pasa por cocción con calor.",
+   "alias": [
+    "pidan",
+    "century egg",
+    "huevo negro",
+    "huevo de mil años"
+   ]
+  },
+  "fresh-egg": {
+   "name": "Huevos crudos",
+   "why": "Los huevos frescos solo se permiten si vienen de zonas sin influenza aviar ni enfermedad de Newcastle.",
+   "alias": [
+    "huevos",
+    "huevos frescos",
+    "ji dan"
+   ]
+  },
+  "marinated-egg": {
+   "name": "Huevo marinado",
+   "why": "La CBP inspecciona los huevos cocidos. Solo pasan si se ven completamente cocidos. Los de empaque comercial y conservación a temperatura ambiente pasan con más facilidad.",
+   "alias": [
+    "lu dan",
+    "huevo en soya",
+    "huevo cocido marinado"
+   ]
+  },
+  "milk-powder": {
+   "name": "Leche en polvo",
+   "why": "Los productos con leche en polvo se permiten si están bien etiquetados y en poca cantidad.",
+   "tip": "Lleva solo la cantidad para uso personal, en su empaque original sin abrir.",
+   "alias": [
+    "leche en polvo",
+    "fórmula infantil",
+    "nai fen"
+   ]
+  },
+  "liquid-milk": {
+   "name": "Leche",
+   "why": "China continental no está entre las regiones libres de fiebre aftosa, así que la mayoría de los lácteos no se permiten. Una cantidad pequeña de leche líquida para bebés es la excepción.",
+   "alias": [
+    "leche",
+    "leche líquida",
+    "niu nai"
+   ]
+  },
+  "yogurt": {
+   "name": "Yogur",
+   "why": "La mayoría de los lácteos no pasan. Solo los productos terminados en empaque comercial, cocidos, de conservación a temperatura ambiente y sin abrir están dentro de la excepción.",
+   "alias": [
+    "yogur",
+    "yogurt",
+    "suan nai"
+   ]
+  },
+  "milk-tablet": {
+   "name": "Pastillas de leche",
+   "why": "Los lácteos terminados en empaque comercial y de conservación a temperatura ambiente están dentro de la excepción. Pueden entrar.",
+   "alias": [
+    "nai pian",
+    "milk tablet",
+    "dulce de leche en pastilla"
+   ]
+  },
+  "cheese": {
+   "name": "Queso",
+   "why": "Los quesos sólidos, duros o blandos, se permiten de cualquier país. Los quesos líquidos y los que llevan carne son la excepción.",
+   "alias": [
+    "queso",
+    "nai lao",
+    "cheese"
+   ]
+  },
+  "butter": {
+   "name": "Mantequilla",
+   "why": "La mantequilla está en la lista de exenciones. Se permite de cualquier país.",
+   "tip": "La base para hot pot con sebo de res es otra cosa. Consulta Base para hot pot.",
+   "alias": [
+    "mantequilla",
+    "huang you",
+    "butter"
+   ]
+  },
+  "latiao": {
+   "name": "Tiras picantes de gluten",
+   "why": "Es un snack empacado de gluten de trigo, sin carne. Es un alimento procesado que puede entrar.",
+   "tip": "Algunos sabores llevan ingredientes de res o pollo. Revisa la lista de ingredientes.",
+   "alias": [
+    "latiao",
+    "la tiao",
+    "spicy gluten",
+    "snack picante"
+   ]
+  },
+  "white-rabbit-candy": {
+   "name": "Dulces de leche White Rabbit",
+   "why": "Es un producto terminado con leche, en empaque comercial y de conservación a temperatura ambiente. Puede entrar.",
+   "alias": [
+    "white rabbit",
+    "da bai tu",
+    "dulce de leche"
+   ]
+  },
+  "nougat": {
+   "name": "Turrón suave",
+   "why": "Es un dulce comercial con leche en polvo. Cuenta como producto terminado de conservación a temperatura ambiente.",
+   "alias": [
+    "turrón",
+    "nougat",
+    "niu ga tang"
+   ]
+  },
+  "jelly-cup": {
+   "name": "Mini gelatinas en vasito",
+   "why": "La FDA tiene una alerta de importación sobre las gelatinas pequeñas que se tragan de un bocado, por el riesgo de asfixia. Las de konjac son las que más se retienen.",
+   "tip": "Te recomendamos no llevar los vasitos pequeños que se comen de un bocado.",
+   "alias": [
+    "gelatina",
+    "jelly",
+    "guo dong",
+    "konjac"
+   ]
+  },
+  "potato-chips": {
+   "name": "Papas fritas de bolsa",
+   "why": "Es un snack procesado y empacado. Es un alimento procesado que puede entrar.",
+   "tip": "Sabores como carne asada por lo general vienen de saborizantes. Revisa los ingredientes por si de verdad lleva carne en polvo.",
+   "alias": [
+    "papitas",
+    "papas fritas",
+    "chips",
+    "shu pian"
+   ]
+  },
+  "peanut-candy": {
+   "name": "Palanqueta de cacahuate",
+   "why": "Es un dulce hecho con cacahuate cocido. Las nueces que pasaron por calor pueden entrar.",
+   "alias": [
+    "palanqueta",
+    "maní",
+    "cacahuate",
+    "hua sheng tang"
+   ]
+  },
+  "spicy-tofu-snack": {
+   "name": "Tofu seco sazonado",
+   "why": "Es un producto vegetariano procesado y empacado. Puede entrar.",
+   "tip": "Los productos que tienen carne en el nombre pero no la llevan, como la “res vegetariana”, no tienen problema. Los que de verdad llevan carne no pasan.",
+   "alias": [
+    "dou gan",
+    "tofu seco",
+    "dried tofu"
+   ]
+  },
+  "preserved-fruit": {
+   "name": "Fruta confitada",
+   "why": "La mayoría de la fruta seca debe cumplir condiciones especiales para entrar. La fruta confitada en azúcar es un alimento procesado, y el agente decide en el momento.",
+   "alias": [
+    "fruta confitada",
+    "fruta cristalizada",
+    "guo fu",
+    "mi jian"
+   ]
+  },
+  "chocolate": {
+   "name": "Chocolate",
+   "why": "Es un snack terminado en empaque comercial. Puede entrar.",
+   "alias": [
+    "chocolate",
+    "qiao ke li",
+    "chocolates"
+   ]
+  },
+  "seaweed-snack": {
+   "name": "Snack de alga sazonada",
+   "why": "Es un snack procesado y empacado. Por lo general pasa después de declararlo.",
+   "tip": "Los rollitos de alga rellenos de carne deshebrada no cuentan aquí. Consulta Carne de cerdo deshebrada seca.",
+   "alias": [
+    "alga",
+    "nori",
+    "hai tai",
+    "seaweed snack"
+   ]
+  },
+  "soy-sauce": {
+   "name": "Salsa de soya",
+   "why": "La CBP indica claramente que los condimentos, vinagres y aceites por lo general pueden entrar.",
+   "tip": "Los líquidos deben cumplir las reglas de la aerolínea para equipaje documentado.",
+   "alias": [
+    "salsa de soya",
+    "salsa de soja",
+    "jiang you",
+    "soy sauce"
+   ]
+  },
+  "vinegar": {
+   "name": "Vinagre chino",
+   "why": "Es un condimento. Por lo general puede entrar.",
+   "alias": [
+    "vinagre",
+    "cu",
+    "vinagre negro"
+   ]
+  },
+  "sesame-oil": {
+   "name": "Aceite de ajonjolí",
+   "why": "Los aceites comestibles por lo general pueden entrar.",
+   "alias": [
+    "aceite de ajonjolí",
+    "aceite de sésamo",
+    "xiang you"
+   ]
+  },
+  "laoganma": {
+   "name": "Salsa picante Lao Gan Ma con frijol negro",
+   "why": "Es una salsa sin carne. Por lo general puede entrar.",
+   "tip": "Lao Gan Ma también tiene sabores con carne de res molida o aceite de pollo. Consulta esas fichas.",
+   "alias": [
+    "lao gan ma",
+    "laoganma",
+    "chili crisp",
+    "aceite de chile"
+   ]
+  },
+  "beef-chili-sauce": {
+   "name": "Salsa picante de res",
+   "why": "Lleva carne de res, así que es un alimento preparado con carne. No se puede importar.",
+   "alias": [
+    "niu rou jiang",
+    "beef chili sauce",
+    "salsa de res"
+   ]
+  },
+  "xo-sauce": {
+   "name": "Salsa XO",
+   "why": "La salsa XO por lo general lleva jamón de Jinhua, así que cuenta como alimento con carne.",
+   "tip": "Las versiones solo de mariscos, sin jamón, se evalúan según la lista de ingredientes.",
+   "alias": [
+    "salsa xo",
+    "xo sauce",
+    "xo jiang"
+   ]
+  },
+  "hotpot-base": {
+   "name": "Base para hot pot",
+   "why": "Las bases con sebo de res llevan ingredientes de res. La CBP dice que los productos con ingredientes de carne por lo general están prohibidos. Las bases solo con aceite vegetal cuentan como condimento.",
+   "tip": "Si la lista de ingredientes dice sebo de res o caldo de hueso de res, te recomendamos no llevarla.",
+   "alias": [
+    "hot pot",
+    "huo guo",
+    "fondue china",
+    "hotpot"
+   ]
+  },
+  "doubanjiang": {
+   "name": "Pasta picante de habas",
+   "why": "Es una salsa sin carne. Por lo general puede entrar.",
+   "alias": [
+    "doubanjiang",
+    "dou ban jiang",
+    "pasta de chile"
+   ]
+  },
+  "fermented-tofu": {
+   "name": "Tofu fermentado",
+   "why": "Es un condimento. Por lo general puede entrar.",
+   "alias": [
+    "fu ru",
+    "tofu fermentado",
+    "queso de soya"
+   ]
+  },
+  "oyster-sauce": {
+   "name": "Salsa de ostión",
+   "why": "Es un condimento. Además, el APHIS no regula la mayoría de los productos del mar.",
+   "alias": [
+    "salsa de ostión",
+    "salsa de ostras",
+    "hao you",
+    "oyster sauce"
+   ]
+  },
+  "chicken-bouillon": {
+   "name": "Consomé de pollo en polvo",
+   "why": "CBP prohíbe los cubos de caldo y sopas instantáneas con carne, pero APHIS permite productos de ave cocidos, empacados comercialmente, estables sin refrigeración y sin abrir. Aplican las dos reglas, el oficial decide y los rechazos son comunes.",
+   "tip": "El glutamato puro no tiene carne y por lo general pasa si lo declaras. Los caldos con res cuentan como producto de res y no se pueden traer.",
+   "alias": [
+    "ji jing",
+    "consomé de pollo",
+    "caldo de pollo",
+    "cubito"
+   ]
+  },
+  "msg": {
+   "name": "Glutamato monosódico",
+   "why": "Es un sazonador sin carne.",
+   "alias": [
+    "glutamato",
+    "msg",
+    "wei jing",
+    "ajinomoto"
+   ]
+  },
+  "dried-chili": {
+   "name": "Chiles secos",
+   "why": "La mayoría de las especias secas pueden entrar, excepto las hojas de cítricos y las semillas.",
+   "alias": [
+    "chile seco",
+    "gan la jiao",
+    "ají seco"
+   ]
+  },
+  "sichuan-pepper": {
+   "name": "Pimienta de Sichuan",
+   "why": "La página para viajeros de APHIS incluye la pimienta de Sichuan entre los productos secos permitidos, pero ACIR la clasifica en un documento de cítricos: los granos enteros con cáscara necesitan prueba de calentamiento a 60 °C por al menos 10 minutos, y la molida sí se admite. El oficial decide después de que la declares.",
+   "alias": [
+    "pimienta de sichuan",
+    "hua jiao",
+    "sichuan pepper"
+   ],
+   "tip": "La pimienta de Sichuan molida pasa más fácil que los granos enteros."
+  },
+  "star-anise": {
+   "name": "Anís estrella",
+   "why": "Es una especia seca. La mayoría pueden entrar.",
+   "tip": "Las hojas de laurel no se permiten si en realidad son hojas de cítricos.",
+   "alias": [
+    "anís estrella",
+    "anís estrellado",
+    "ba jiao"
+   ]
+  },
+  "instant-noodles": {
+   "name": "Sopa instantánea",
+   "why": "Los fideos en sí no tienen problema. Lo que importa son los sobres. Si el sobre de sazonador o de guarnición lleva carne, se rechaza todo el paquete.",
+   "tip": "Revisa los ingredientes de los sobres. Si tiene trozos de res o un sobre de salsa con carne, te recomendamos no llevarlo. Los sabores vegetarianos por lo general pasan después de declararlos.",
+   "alias": [
+    "sopa instantánea",
+    "ramen",
+    "maruchan",
+    "fang bian mian"
+   ]
+  },
+  "self-heating-hotpot": {
+   "name": "Hot pot autocalentable",
+   "why": "La mayoría trae carne o base de sebo de res, y se trata como alimento con carne. Las versiones totalmente vegetarianas se evalúan como comida instantánea.",
+   "tip": "El paquete calefactor también tiene restricciones de la aerolínea. Te recomendamos no llevarlo.",
+   "alias": [
+    "self heating hot pot",
+    "zi re huo guo",
+    "hot pot instantáneo"
+   ]
+  },
+  "luosifen": {
+   "name": "Fideos de arroz con caracol",
+   "why": "El caldo se prepara con caracoles de río, y algunas versiones también traen carne. El agente decide según los ingredientes.",
+   "alias": [
+    "luosifen",
+    "luo si fen",
+    "snail noodles"
+   ]
+  },
+  "veg-zongzi": {
+   "name": "Zongzi de pasta de frijol rojo",
+   "why": "Es un alimento cocido sin carne. Por lo general pasa después de declararlo.",
+   "tip": "Los zongzi con yema salada siguen la regla de los huevos cocidos. Para los que llevan carne, consulta Zongzi de cerdo.",
+   "alias": [
+    "zongzi",
+    "dou sha zong",
+    "tamal chino dulce"
+   ]
+  },
+  "tangyuan": {
+   "name": "Bolitas de arroz glutinoso congeladas",
+   "why": "Muchos tangyuan de ajonjolí llevan manteca de cerdo en el relleno, y eso los vuelve un producto con carne.",
+   "alias": [
+    "tangyuan",
+    "tang yuan",
+    "bolitas de arroz"
+   ]
+  },
+  "rice-noodles": {
+   "name": "Fideos de arroz y vermicelli",
+   "why": "Los fideos secos son alimentos procesados. Por lo general pasan después de declararlos.",
+   "alias": [
+    "fideos de arroz",
+    "vermicelli",
+    "mi fen",
+    "fen si"
+   ]
+  },
+  "zhacai": {
+   "name": "Tallo de mostaza encurtido",
+   "why": "El zha cai sellado es una verdura encurtida. APHIS permite las verduras enlatadas pero no dice nada de las bolsas; lo tratamos como enlatado por deducción y el oficial decide.",
+   "tip": "Los encurtidos caseros no se permiten.",
+   "alias": [
+    "zhacai",
+    "zha cai",
+    "mostaza encurtida"
+   ]
+  },
+  "canned-fruit": {
+   "name": "Fruta enlatada",
+   "why": "Las frutas y verduras enlatadas de forma comercial pueden entrar. Las conservas caseras no.",
+   "alias": [
+    "fruta en lata",
+    "fruta enlatada",
+    "guan tou"
+   ]
+  },
+  "tea-leaves": {
+   "name": "Hojas de té",
+   "why": "El té puro en hoja se permite sin límite de cantidad. Solo hay que declararlo.",
+   "alias": [
+    "té",
+    "cha",
+    "té verde",
+    "té en hoja"
+   ]
+  },
+  "chenpi-tea": {
+   "name": "Té dentro de mandarina",
+   "why": "Un té con cáscara de cítrico debe venir en empaque comercial y listo para preparar, o indicar que pasó por el tratamiento térmico exigido. Si no, está prohibido.",
+   "alias": [
+    "gan pu cha",
+    "pu erh mandarina",
+    "té de mandarina"
+   ]
+  },
+  "chrysanthemum-tea": {
+   "name": "Té de crisantemo",
+   "why": "El ACIR indica claramente que los productos secos del género Chrysanthemum no necesitan permiso. Se inspeccionan en el puerto de entrada.",
+   "alias": [
+    "crisantemo",
+    "ju hua cha",
+    "té de crisantemo"
+   ]
+  },
+  "roasted-coffee": {
+   "name": "Café tostado",
+   "why": "El café tostado se permite sin límite de cantidad. Solo hay que declararlo.",
+   "alias": [
+    "café",
+    "café en grano",
+    "coffee"
+   ]
+  },
+  "milk-tea-powder": {
+   "name": "Polvo para té con leche",
+   "why": "Es una bebida en polvo con leche en polvo. Se permite si está bien etiquetada y en poca cantidad.",
+   "alias": [
+    "té con leche",
+    "bubble tea",
+    "nai cha fen"
+   ]
+  },
+  "baijiu": {
+   "name": "Baijiu",
+   "why": "El alcohol no lo regula la inspección agrícola. Pero la cantidad está limitada por las leyes del estado al que llegas, y si pasas de la franquicia libre de impuestos tienes que pagar impuestos.",
+   "tip": "El alcohol tiene su propia línea en el formulario de aduana.",
+   "alias": [
+    "baijiu",
+    "bai jiu",
+    "licor chino",
+    "moutai"
+   ]
+  },
+  "honey": {
+   "name": "Miel",
+   "why": "La miel, la jalea real y el propóleo para consumo personal por lo general pueden entrar.",
+   "alias": [
+    "miel",
+    "feng mi",
+    "jalea real",
+    "propóleo"
+   ]
+  },
+  "dried-shiitake": {
+   "name": "Hongos shiitake secos",
+   "why": "El ACIR indica claramente que los hongos comestibles como el shiitake no necesitan permiso. Solo se inspeccionan en el puerto de entrada.",
+   "alias": [
+    "shiitake",
+    "hongos secos",
+    "xiang gu",
+    "setas"
+   ]
+  },
+  "wood-ear": {
+   "name": "Hongo oreja de Judas seco",
+   "why": "El documento del ACIR sobre hongos comestibles incluye la oreja de Judas. No necesita permiso y se inspecciona en el puerto de entrada.",
+   "alias": [
+    "oreja de judas",
+    "mu er",
+    "wood ear",
+    "hongo negro"
+   ]
+  },
+  "dried-beans": {
+   "name": "Frijol rojo y frijol mungo secos",
+   "why": "La lista de productos secos permitidos del APHIS incluye los frijoles.",
+   "alias": [
+    "frijol rojo",
+    "azuki",
+    "frijol mungo",
+    "hong dou"
+   ],
+   "tip": "La soya no está en este documento ACIR."
+  },
+  "roasted-chestnut": {
+   "name": "Castañas tostadas peladas",
+   "why": "Las nueces que pasaron por calor, ya sea hervidas, cocidas, tostadas o al vapor, pueden entrar.",
+   "tip": "Las castañas crudas no están en la lista de permitidos. Consulta Castañas crudas.",
+   "alias": [
+    "castañas",
+    "castañas tostadas",
+    "gan li ren",
+    "chestnut"
+   ]
+  },
+  "raw-chestnut": {
+   "name": "Castañas crudas",
+   "why": "El ACIR exige pedir con anticipación un permiso de importación para las castañas crudas, y además fumigarlas al llegar. China está en la lista. Un viajero sin permiso no puede traerlas.",
+   "alias": [
+    "castañas",
+    "castañas crudas",
+    "li zi",
+    "chestnut"
+   ]
+  },
+  "roasted-nuts": {
+   "name": "Nueces tostadas",
+   "why": "Las nueces tostadas o asadas pueden entrar.",
+   "alias": [
+    "nueces",
+    "frutos secos",
+    "almendras",
+    "nuez de la india"
+   ]
+  },
+  "roasted-peanuts": {
+   "name": "Cacahuates tostados",
+   "why": "Los cacahuates tostados cuentan como nueces que pasaron por calor. Pueden entrar.",
+   "tip": "Los cacahuates crudos no se permiten. Consulta Cacahuates crudos.",
+   "alias": [
+    "cacahuates",
+    "maní",
+    "hua sheng"
+   ]
+  },
+  "sunflower-seeds": {
+   "name": "Semillas de girasol tostadas",
+   "why": "El ACIR indica claramente que las semillas de girasol tostadas no necesitan permiso. Se inspeccionan en el puerto de entrada.",
+   "tip": "Las semillas de sandía y de calabaza no están en este documento. No encontramos una regla para ellas.",
+   "alias": [
+    "semillas de girasol",
+    "pepitas",
+    "gua zi"
+   ]
+  },
+  "walnuts": {
+   "name": "Nueces con cáscara",
+   "why": "El ACIR indica claramente que las nueces con cáscara no necesitan permiso y se inspeccionan en el puerto de entrada, siempre que ya no tengan la cubierta verde exterior.",
+   "alias": [
+    "nueces",
+    "nuez",
+    "he tao",
+    "walnut"
+   ],
+   "tip": "La nuez pelada no está en este documento; mira la ficha de frutos secos tostados. La nuez pecanera es de otro género y tampoco está cubierta."
+  },
+  "rice": {
+   "name": "Arroz",
+   "why": "El ACIR indica que el arroz pulido no necesita permiso, pero se revisa por si trae impurezas. La CBP también dice que el arroz suele traer insectos y que es mejor no llevarlo.",
+   "tip": "Te recomendamos no llevarlo.",
+   "alias": [
+    "arroz",
+    "da mi",
+    "rice"
+   ]
+  },
+  "goji": {
+   "name": "Bayas de goji secas",
+   "why": "El ACIR tiene un documento sobre productos procesados de goji, pero solo cubre el goji cocido, molido o encurtido. Las bayas simplemente secas no están incluidas. Por eso lo contamos como sin regla encontrada.",
+   "alias": [
+    "goji",
+    "bayas de goji",
+    "gou qi"
+   ]
+  },
+  "red-dates": {
+   "name": "Dátiles rojos secos",
+   "why": "El ACIR indica claramente que los productos secos del género Ziziphus no necesitan permiso. Se inspeccionan en el puerto de entrada.",
+   "alias": [
+    "dátiles rojos",
+    "azufaifa",
+    "jujube",
+    "hong zao"
+   ]
+  },
+  "dried-longan": {
+   "name": "Longan seco",
+   "why": "El ACIR indica claramente que el longan y el lichi secos no necesitan permiso. Se inspeccionan en el puerto de entrada.",
+   "alias": [
+    "longan",
+    "ojo de dragón",
+    "gui yuan"
+   ]
+  },
+  "lotus-seeds": {
+   "name": "Semillas de loto secas",
+   "why": "El ACIR indica claramente que los productos secos de loto no necesitan permiso. Se inspeccionan en el puerto de entrada.",
+   "alias": [
+    "semillas de loto",
+    "lian zi",
+    "loto"
+   ]
+  },
+  "tremella": {
+   "name": "Hongo blanco seco",
+   "why": "El documento del ACIR sobre hongos comestibles indica claramente que la tremella no necesita permiso. Se inspecciona en el puerto de entrada.",
+   "alias": [
+    "tremella",
+    "yin er",
+    "hongo blanco"
+   ]
+  },
+  "dried-bamboo-shoot": {
+   "name": "Brotes de bambú secos",
+   "why": "El ACIR indica claramente que los brotes de bambú procesados no necesitan permiso. Se inspeccionan en el puerto de entrada.",
+   "alias": [
+    "brotes de bambú",
+    "bambú",
+    "sun gan"
+   ]
+  },
+  "dried-tofu-skin": {
+   "name": "Piel de tofu seca",
+   "why": "Es un producto de soya, así que cuenta como alimento procesado. Por lo general pasa después de declararlo.",
+   "alias": [
+    "fu zhu",
+    "yuba",
+    "piel de tofu"
+   ]
+  },
+  "dried-persimmon": {
+   "name": "Caqui seco",
+   "why": "El ACIR indica claramente que el caqui seco no necesita permiso. Se inspecciona en el puerto de entrada.",
+   "alias": [
+    "caqui seco",
+    "persimón",
+    "shi bing"
+   ]
+  },
+  "sesame": {
+   "name": "Semillas de ajonjolí",
+   "why": "El ACIR indica claramente que el ajonjolí no necesita permiso. Se inspecciona en el puerto de entrada.",
+   "alias": [
+    "ajonjolí",
+    "sésamo",
+    "zhi ma"
+   ]
+  },
+  "dried-kelp": {
+   "name": "Alga kombu seca",
+   "why": "El ACIR indica claramente que las algas secas o procesadas no necesitan permiso. El APHIS no restringe su importación.",
+   "alias": [
+    "kombu",
+    "alga",
+    "hai dai",
+    "kelp"
+   ]
+  },
+  "chenpi": {
+   "name": "Cáscara de mandarina seca",
+   "why": "Los productos de cáscara de cítrico deben venir en empaque comercial y listos para preparar, o indicar que pasaron por tratamiento térmico. La cáscara suelta se rechaza.",
+   "alias": [
+    "chenpi",
+    "chen pi",
+    "cáscara de mandarina"
+   ]
+  },
+  "ginseng": {
+   "name": "Ginseng seco",
+   "why": "El ACIR indica claramente que el ginseng asiático, en raíz entera, rebanado o molido, no necesita permiso. Se inspecciona en el puerto de entrada.",
+   "tip": "El ginseng americano está protegido por la CITES y tiene otras reglas. No entra en esta ficha.",
+   "alias": [
+    "ginseng",
+    "ren shen",
+    "raíz de ginseng"
+   ]
+  },
+  "angelica": {
+   "name": "Raíz de angélica china",
+   "why": "El ACIR indica claramente que los productos secos del género Angelica no necesitan permiso. Se inspeccionan en el puerto de entrada.",
+   "alias": [
+    "dong quai",
+    "dang gui",
+    "angélica"
+   ]
+  },
+  "astragalus": {
+   "name": "Raíz de astrágalo",
+   "why": "El ACIR indica claramente que los productos secos del género Astragalus no necesitan permiso. Se inspeccionan en el puerto de entrada.",
+   "alias": [
+    "astrágalo",
+    "huang qi",
+    "astragalus"
+   ]
+  },
+  "cordyceps": {
+   "name": "Cordyceps silvestre",
+   "why": "El cordyceps es a la vez un hongo y un insecto. No encontramos una regla clara para viajeros.",
+   "tip": "La flor de cordyceps es otro hongo, de cultivo. Consulta Cordyceps militaris.",
+   "alias": [
+    "cordyceps",
+    "dong chong xia cao",
+    "hongo oruga"
+   ]
+  },
+  "bird-nest": {
+   "name": "Nido de golondrina",
+   "why": "El nido de golondrina viene de aves, China continental está en la lista de APHIS de influenza aviar altamente patógena y ninguna página para viajeros lo menciona.",
+   "tip": "Puedes consultarlo con el VS Permitting Assistant del APHIS, o simplemente no llevarlo.",
+   "alias": [
+    "nido de golondrina",
+    "yan wo",
+    "bird's nest",
+    "nido de salangana"
+   ]
+  },
+  "ejiao": {
+   "name": "Gelatina de piel de burro",
+   "why": "Es un producto de origen animal. Ninguna página para viajeros lo menciona en específico.",
+   "alias": [
+    "ejiao",
+    "e jiao",
+    "gelatina de burro"
+   ]
+  },
+  "deer-antler": {
+   "name": "Terciopelo de asta de venado",
+   "why": "Es un producto de origen animal. Ninguna página para viajeros lo menciona en específico, y es posible que necesite permiso.",
+   "alias": [
+    "asta de venado",
+    "cuerno de venado",
+    "lu rong"
+   ]
+  },
+  "endangered-tcm": {
+   "name": "Medicina con especies en peligro",
+   "why": "La fauna silvestre en peligro de extinción y sus productos por lo general no se pueden importar ni exportar.",
+   "alias": [
+    "especies en peligro",
+    "cites",
+    "cuerno",
+    "pangolín"
+   ]
+  },
+  "patent-medicine": {
+   "name": "Medicina china patentada",
+   "why": "Los medicamentos los regula la FDA. Los viajeros que no son ciudadanos estadounidenses ni residentes permanentes pueden traer hasta 90 días de uso personal. Para ciudadanos y titulares de green card, en la mayoría de los casos es ilegal.",
+   "tip": "Lleva una receta o constancia médica en inglés y conserva el empaque original. Los medicamentos con sustancias controladas como la efedra tienen restricciones adicionales.",
+   "alias": [
+    "medicina china",
+    "zhong cheng yao",
+    "remedios chinos"
+   ]
+  },
+  "dodder-tea": {
+   "name": "Semilla de cuscuta",
+   "why": "La cuscuta solo se permite en bolsitas de té individuales, procesada hasta que las semillas se vuelven grises.",
+   "alias": [
+    "cuscuta",
+    "tu si zi",
+    "dodder"
+   ]
+  },
+  "peach-blossom-tea": {
+   "name": "Té de flor de durazno",
+   "why": "Los productos con flores del género Prunus están prohibidos. El durazno, el chabacano, el cerezo y el ciruelo pertenecen todos a ese género.",
+   "alias": [
+    "flor de durazno",
+    "flor de melocotón",
+    "tao hua cha"
+   ]
+  },
+  "fresh-fruit": {
+   "name": "Fruta fresca",
+   "why": "Casi todas las frutas y verduras frescas están prohibidas, incluso las que reparten en el avión.",
+   "alias": [
+    "fruta",
+    "fruta fresca",
+    "shui guo"
+   ]
+  },
+  "lychee": {
+   "name": "Lichi fresco",
+   "why": "El lichi fresco necesita permiso de importación y tratamiento en frío, y solo entra por canales comerciales. Los viajeros no pueden traerlo.",
+   "alias": [
+    "lichi",
+    "lychee",
+    "li zhi"
+   ]
+  },
+  "pomelo": {
+   "name": "Pomelo",
+   "why": "Casi todas las frutas frescas están prohibidas, y los cítricos tienen un riesgo más alto.",
+   "alias": [
+    "pomelo",
+    "you zi",
+    "toronja china"
+   ]
+  },
+  "pear": {
+   "name": "Peras frescas",
+   "why": "Las peras Ya de China solo pueden entrar como envíos comerciales con permiso. Los viajeros no pueden traerlas.",
+   "alias": [
+    "pera",
+    "pera asiática",
+    "ya li"
+   ]
+  },
+  "fresh-garlic": {
+   "name": "Ajo fresco",
+   "why": "El ajo de China con cáscara no tiene acceso al mercado y está prohibido. Los dientes completamente pelados, sin cáscara, son la excepción y se inspeccionan.",
+   "alias": [
+    "ajo",
+    "da suan",
+    "dientes de ajo"
+   ]
+  },
+  "fresh-mushroom": {
+   "name": "Hongos silvestres frescos",
+   "why": "El documento del ACIR sobre hongos comestibles también cubre los hongos frescos. No necesitan permiso y se inspeccionan en el puerto de entrada. Los hongos silvestres que no están en su lista de especies son otro caso.",
+   "tip": "Es mejor no llevar productos frescos que necesitan refrigeración. Si se echan a perder, también los desechan.",
+   "alias": [
+    "hongos frescos",
+    "hongos silvestres",
+    "setas",
+    "jun zi"
+   ]
+  },
+  "frozen-vegetables": {
+   "name": "Verduras congeladas",
+   "why": "Igual que las frescas, casi todas las frutas y verduras congeladas están prohibidas.",
+   "alias": [
+    "verduras congeladas",
+    "congelados",
+    "frozen vegetables"
+   ]
+  },
+  "hairy-crab": {
+   "name": "Cangrejo peludo vivo",
+   "why": "El cangrejo chino de mitones vivo está clasificado como fauna silvestre dañina. Importarlo sin permiso es ilegal.",
+   "alias": [
+    "cangrejo peludo",
+    "da zha xie",
+    "cangrejo chino",
+    "hairy crab"
+   ],
+   "tip": "Esta regla solo cubre al cangrejo chino vivo. No encontramos regla oficial para el cocido o congelado."
+  },
+  "dried-shrimp": {
+   "name": "Camarón seco",
+   "why": "El APHIS no regula la mayoría de los productos del mar. Los mariscos secos por lo general pasan después de declararlos.",
+   "tip": "Los productos del mar también los regulan la FDA y el Servicio de Pesca y Vida Silvestre. Las especies raras son la excepción.",
+   "alias": [
+    "camarón seco",
+    "camarones secos",
+    "xia mi"
+   ]
+  },
+  "dried-scallop": {
+   "name": "Callo de hacha seco",
+   "why": "El APHIS no regula la mayoría de los productos del mar.",
+   "tip": "Algunas especies de pepino de mar están protegidas por la CITES.",
+   "alias": [
+    "vieiras secas",
+    "callo de hacha",
+    "gan bei",
+    "conpoy"
+   ]
+  },
+  "shredded-squid": {
+   "name": "Calamar seco deshebrado",
+   "why": "El APHIS no regula la mayoría de los productos del mar. Como snack empacado, por lo general pasa después de declararlo.",
+   "alias": [
+    "calamar seco",
+    "you yu si",
+    "calamar"
+   ]
+  },
+  "fish-balls": {
+   "name": "Bolitas de pescado",
+   "why": "El APHIS no regula el pescado solo. Pero muchas bolitas de pescado llevan cerdo o huevo, y entonces se aplica la regla de ese ingrediente.",
+   "alias": [
+    "bolitas de pescado",
+    "albóndigas de pescado",
+    "yu wan"
+   ]
+  },
+  "breaded-seafood": {
+   "name": "Mariscos empanizados",
+   "why": "Los productos del mar con empanizado que lleva leche o huevo los regula el APHIS. Hay que confirmarlo caso por caso.",
+   "alias": [
+    "mariscos empanizados",
+    "camarones empanizados",
+    "empanizado"
+   ]
+  },
+  "vegetable-seeds": {
+   "name": "Semillas de verduras para sembrar",
+   "why": "Las semillas de plantas herbáceas necesitan un certificado fitosanitario oficial del país de salida y pasar la inspección en el puerto de entrada.",
+   "tip": "Sin certificado fitosanitario casi nunca pasan.",
+   "alias": [
+    "semillas",
+    "semillas de hortalizas",
+    "semillas para sembrar"
+   ]
+  },
+  "tree-seeds": {
+   "name": "Semillas de árboles frutales",
+   "why": "Las semillas de árboles y arbustos no pueden ir en el equipaje de los viajeros.",
+   "alias": [
+    "semillas de árbol",
+    "huesos de fruta",
+    "pepitas",
+    "semillas"
+   ]
+  },
+  "potted-plant": {
+   "name": "Plantas en maceta con tierra",
+   "why": "Las plantas con tierra están prohibidas.",
+   "alias": [
+    "planta en maceta",
+    "bonsái",
+    "tierra",
+    "planta"
+   ]
+  },
+  "cut-flowers": {
+   "name": "Flores cortadas",
+   "why": "Las flores cortadas deben inspeccionarse en el primer puerto de entrada. Si tienen insectos o no cumplen los requisitos, se rechazan.",
+   "alias": [
+    "flores",
+    "ramo de flores",
+    "flores cortadas"
+   ]
+  },
+  "lard": {
+   "name": "Manteca de cerdo",
+   "why": "Es un producto de cerdo que viene de una zona afectada por la peste porcina africana. Los productos con ingredientes de cerdo por lo general están prohibidos.",
+   "alias": [
+    "manteca",
+    "manteca de cerdo",
+    "zhu you"
+   ]
+  },
+  "braised-beef": {
+   "name": "Res estofada",
+   "why": "China continental no está en la lista de APHIS de regiones libres de fiebre aftosa. La carne sin hueso enlatada y esterilizada comercialmente tiene una excepción limitada, mira la carne enlatada. La res suelta, refrigerada o secada al aire no se permite.",
+   "alias": [
+    "res estofada",
+    "jiang niu rou",
+    "carne de res china"
+   ]
+  },
+  "cordyceps-flower": {
+   "name": "Flor de cordyceps",
+   "why": "El documento del ACIR sobre hongos comestibles incluye Cordyceps militaris e indica claramente que no necesita permiso. Se inspecciona en el puerto de entrada.",
+   "alias": [
+    "flor de cordyceps",
+    "chong cao hua",
+    "cordyceps militaris"
+   ]
+  },
+  "rice-cake": {
+   "name": "Pastel de arroz",
+   "why": "Es un alimento procesado sin carne. Por lo general pasa después de declararlo.",
+   "alias": [
+    "nian gao",
+    "pastel de arroz",
+    "tteok"
+   ]
+  },
+  "oatmeal": {
+   "name": "Cereal y avena",
+   "why": "Son mezclas empacadas para preparar con agua o leche. Las que llevan leche en polvo también se permiten en poca cantidad.",
+   "alias": [
+    "avena",
+    "cereal",
+    "mai pian",
+    "oatmeal"
+   ]
+  },
+  "soy-milk-powder": {
+   "name": "Leche de soya en polvo",
+   "why": "Es una bebida en polvo empacada. Por lo general pasa después de declararla.",
+   "alias": [
+    "leche de soya",
+    "leche de soja",
+    "dou nai fen"
+   ]
+  },
+  "salted-fish": {
+   "name": "Pescado salado",
+   "why": "El APHIS no regula la mayoría de los productos del mar.",
+   "alias": [
+    "pescado salado",
+    "bacalao seco",
+    "xian yu",
+    "pescado seco"
+   ]
+  },
+  "freeze-dried-fruit": {
+   "name": "Fruta liofilizada",
+   "why": "La mayoría de la fruta seca debe cumplir condiciones especiales para entrar. En los snacks empacados, el agente decide según los ingredientes.",
+   "alias": [
+    "fruta liofilizada",
+    "dong gan",
+    "freeze dried"
+   ]
+  },
+  "egg-snack": {
+   "name": "Snack de tofu de huevo",
+   "why": "Es un producto terminado con huevo, en empaque comercial, cocido y de conservación a temperatura ambiente. Puede entrar.",
+   "alias": [
+    "ji dan gan",
+    "egg tofu",
+    "tofu de huevo"
+   ]
+  },
+  "hawthorn": {
+   "name": "Tejocote seco",
+   "why": "El ACIR indica claramente que los productos secos del género Crataegus no necesitan permiso. Se inspeccionan en el puerto de entrada.",
+   "alias": [
+    "tejocote",
+    "espino",
+    "shan zha",
+    "hawthorn"
+   ]
+  },
+  "lily-bulb": {
+   "name": "Bulbo de lirio seco",
+   "why": "El ACIR indica claramente que los productos secos del género Lilium no necesitan permiso. Se inspeccionan en el puerto de entrada.",
+   "alias": [
+    "bulbo de lirio",
+    "azucena",
+    "bai he"
+   ]
+  },
+  "chinese-yam": {
+   "name": "Ñame chino seco",
+   "why": "El ACIR indica claramente que el ñame seco o procesado no necesita permiso. Se inspecciona en el puerto de entrada.",
+   "alias": [
+    "ñame",
+    "shan yao",
+    "chinese yam"
+   ]
+  },
+  "jiuniang": {
+   "name": "Arroz glutinoso fermentado dulce",
+   "why": "El jiuniang tiene alcohol y viene en su jugo. Ninguna página para viajeros lo menciona, así que el oficial decide.",
+   "alias": [
+    "jiuniang",
+    "jiu niang",
+    "arroz fermentado"
+   ]
+  },
+  "raw-peanuts": {
+   "name": "Cacahuates crudos",
+   "why": "El ACIR pone a China en la lista de países cuyos cacahuates crudos no se pueden importar. Están prohibidos.",
+   "alias": [
+    "cacahuates crudos",
+    "maní crudo",
+    "sheng hua sheng"
+   ]
+  },
+  "fresh-ginger": {
+   "name": "Jengibre fresco",
+   "why": "La página del APHIS para viajeros dice que casi todas las verduras frescas están prohibidas. Pero el ACIR tiene un documento específico para el jengibre de China, que dice que no necesita permiso y se inspecciona en el puerto de entrada. Si lo llevas, decláralo. El agente decide.",
+   "alias": [
+    "jengibre",
+    "jiang",
+    "ginger"
+   ]
+  },
+  "fresh-vegetables": {
+   "name": "Verduras frescas",
+   "why": "Casi todas las verduras frescas están prohibidas.",
+   "alias": [
+    "verduras",
+    "verduras frescas",
+    "shu cai"
+   ]
   }
+ }
 }

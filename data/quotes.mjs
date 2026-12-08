@@ -90,5 +90,6 @@ export const Q = {
   penalty300: q('cbp_prohibited', 'The civil penalty for failing to declare agricultural items at U.S. ports of entry will cost first time offenders $300. The penalty for the second violation goes up to $500.'),
   mailSameFines: q('cbp_ag', 'The same fines apply to prohibited agricultural products sent through international mail.'),
   chinaAsf: q('aphis_region', 'Cambodia; China; Cuba'),
+  chinaHpai: q('aphis_region', "Burkina Faso, Cambodia, Cameroon, China, Cote d'Ivoire"),
   fiftyPounds: q('aphis_meat', 'Travelers may not bring back more than 50 pounds of an item.'),
 };

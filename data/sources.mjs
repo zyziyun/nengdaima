@@ -61,7 +61,7 @@ export const SOURCES = {
     agency: 'CBP',
     title: 'Prohibited and Restricted Items',
     url: 'https://www.cbp.gov/travel/us-citizens/know-before-you-go/prohibited-and-restricted-items',
-    page_updated: null,
+    page_updated: '2025-03-14',
     raw: 'cbp_prohib.txt',
   },
   cbp_form: {
@@ -75,7 +75,7 @@ export const SOURCES = {
     agency: 'FDA',
     title: 'Personal Importation',
     url: 'https://www.fda.gov/industry/import-basics/personal-importation',
-    page_updated: null,
+    page_updated: '2025-08-18',
     raw: 'fda_personal.txt',
   },
   fda_ia_33_15: {

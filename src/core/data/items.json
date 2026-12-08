@@ -631,14 +631,14 @@
     "冰皮",
     "冰皮奶黄"
    ],
-   "why": "要冷藏的冰皮月饼常含奶或蛋，按成分判断；不含肉蛋才按普通月饼放行。",
-   "why_en": "Snow skin mooncakes often contain dairy or egg and need chilling. Only meat-free, egg-free ones follow the plain rule.",
+   "why": "冰皮月饼不经过烘烤。APHIS 的月饼规定只看肉和蛋：含蛋黄或蛋的要看起来完全熟透，冰皮里的奶黄、蛋黄常常做不到，由官员判断；不含肉和蛋的按普通月饼放行。",
+   "why_en": "Snow skin mooncakes are not baked. The APHIS mooncake rule looks only at meat and egg: egg or yolk must look thoroughly cooked, which custard and yolk fillings often do not, so the officer decides. Ones with no meat or egg follow the plain mooncake rule.",
    "tip": null,
    "verified": "2026-12-08",
    "t": {
     "zh": {
      "name": "冰皮月饼",
-     "why": "要冷藏的冰皮月饼常含奶或蛋，按成分判断；不含肉蛋才按普通月饼放行。",
+     "why": "冰皮月饼不经过烘烤。APHIS 的月饼规定只看肉和蛋：含蛋黄或蛋的要看起来完全熟透，冰皮里的奶黄、蛋黄常常做不到，由官员判断；不含肉和蛋的按普通月饼放行。",
      "tip": null,
      "alias": [
       "冰皮",
@@ -647,13 +647,13 @@
     },
     "en": {
      "name": "Snow skin mooncake",
-     "why": "Snow skin mooncakes often contain dairy or egg and need chilling. Only meat-free, egg-free ones follow the plain rule.",
+     "why": "Snow skin mooncakes are not baked. The APHIS mooncake rule looks only at meat and egg: egg or yolk must look thoroughly cooked, which custard and yolk fillings often do not, so the officer decides. Ones with no meat or egg follow the plain mooncake rule.",
      "tip": null,
      "alias": []
     },
     "fr": {
      "name": "Gâteau de lune à peau de neige",
-     "why": "Ce gâteau se garde au frais et contient souvent du lait ou de l'œuf. On juge selon les ingrédients. Seuls ceux sans viande ni œuf suivent la règle du gâteau de lune ordinaire.",
+     "why": "Le gâteau de lune à peau de neige n'est pas cuit au four. La règle APHIS ne regarde que la viande et l'œuf : l'œuf ou le jaune doit paraître bien cuit, ce qui est rarement le cas des garnitures à la crème ou au jaune, donc l'agent décide. Sans viande ni œuf, il suit la règle des gâteaux de lune ordinaires.",
      "tip": null,
      "alias": [
       "mooncake",
@@ -663,7 +663,7 @@
     },
     "es": {
      "name": "Pastel de luna de piel de nieve",
-     "why": "Este pastel se guarda refrigerado y muchas veces lleva leche o huevo. Se decide según los ingredientes. Solo los que no tienen carne ni huevo siguen la regla del pastel de luna común.",
+     "why": "El pastel de luna de piel de nieve no se hornea. La regla de APHIS solo mira la carne y el huevo: el huevo o la yema deben verse bien cocidos, y los rellenos de crema o yema muchas veces no lo están, así que el oficial decide. Si no lleva carne ni huevo, sigue la regla del pastel de luna común.",
      "tip": null,
      "alias": [
       "mooncake",
@@ -679,8 +679,7 @@
      "url": "https://www.aphis.usda.gov/traveling-with-ag-products/milk-dairy-eggs",
      "quotes": [
       "Moon cakes that do not contain meat, egg, or egg yolk may enter.",
-      "Moon cakes containing egg or egg yolk that do not appear “thoroughly cooked throughout” are not allowed.",
-      "Most milk and dairy items from countries with foot-and-mouth disease (FMD) are not allowed."
+      "Moon cakes containing egg or egg yolk that do not appear “thoroughly cooked throughout” are not allowed."
      ]
     }
    ],
@@ -1426,14 +1425,14 @@
     "rousong",
     "meat floss"
    ],
-   "why": "中国大陆在非洲猪瘟和口蹄疫疫区名单里，猪牛羊肉制品基本都不让带。",
-   "why_en": "China is on the African swine fever and foot-and-mouth lists, so pork and beef products are not allowed.",
+   "why": "中国大陆在 APHIS 的非洲猪瘟名单里，也不在口蹄疫无疫地区名单里，猪牛羊肉制品基本都不让带。",
+   "why_en": "China is on the APHIS African swine fever list and not among regions free of foot and mouth disease, so pork and beef products are not allowed.",
    "tip": "鸡肉松同样按禽肉规则，非商业熟制密封包装的会被拒。",
    "verified": "2026-12-08",
    "t": {
     "zh": {
      "name": "肉松",
-     "why": "中国大陆在非洲猪瘟和口蹄疫疫区名单里，猪牛羊肉制品基本都不让带。",
+     "why": "中国大陆在 APHIS 的非洲猪瘟名单里，也不在口蹄疫无疫地区名单里，猪牛羊肉制品基本都不让带。",
      "tip": "鸡肉松同样按禽肉规则，非商业熟制密封包装的会被拒。",
      "alias": [
       "猪肉松",
@@ -1444,7 +1443,7 @@
     },
     "en": {
      "name": "Pork floss",
-     "why": "China is on the African swine fever and foot-and-mouth lists, so pork and beef products are not allowed.",
+     "why": "China is on the APHIS African swine fever list and not among regions free of foot and mouth disease, so pork and beef products are not allowed.",
      "tip": "Chicken floss follows the poultry rule too. It is refused unless it is commercially cooked and in a sealed package.",
      "alias": [
       "rousong",
@@ -1453,7 +1452,7 @@
     },
     "fr": {
      "name": "Porc séché effiloché",
-     "why": "La Chine continentale figure sur les listes des zones touchées par la peste porcine africaine et la fièvre aphteuse. Les produits à base de porc, de bœuf ou de mouton sont presque tous refusés.",
+     "why": "La Chine continentale figure sur la liste APHIS de la peste porcine africaine et ne fait pas partie des régions indemnes de fièvre aphteuse. Les produits de porc, de bœuf et de mouton sont presque tous refusés.",
      "tip": "La viande de poulet effilochée suit aussi la règle de la volaille. Elle est refusée si elle n'est pas cuite de façon industrielle et vendue sous emballage scellé.",
      "alias": [
       "rousong",
@@ -1464,7 +1463,7 @@
     },
     "es": {
      "name": "Carne de cerdo deshebrada seca",
-     "why": "China continental está en las listas de zonas afectadas por la peste porcina africana y la fiebre aftosa. Casi todos los productos de cerdo, res o cordero están prohibidos.",
+     "why": "China continental está en la lista de APHIS de peste porcina africana y no está entre las regiones libres de fiebre aftosa. Casi todos los productos de cerdo, res y cordero se rechazan.",
      "tip": "La carne de pollo deshebrada también sigue la regla de las aves. Se rechaza si no está cocida de forma comercial y en empaque sellado.",
      "alias": [
       "rousong",
@@ -1527,14 +1526,14 @@
     "灯影牛肉",
     "jerky"
    ],
-   "why": "牛肉制品，中国大陆是口蹄疫疫区，不允许入境。",
-   "why_en": "Beef from a foot-and-mouth affected country is not allowed.",
+   "why": "牛肉制品，中国大陆不在 APHIS 的口蹄疫无疫地区名单里，不允许入境。",
+   "why_en": "China is not on the APHIS list of regions free of foot and mouth disease, so beef products are not allowed.",
    "tip": null,
    "verified": "2026-12-08",
    "t": {
     "zh": {
      "name": "牛肉干",
-     "why": "牛肉制品，中国大陆是口蹄疫疫区，不允许入境。",
+     "why": "牛肉制品，中国大陆不在 APHIS 的口蹄疫无疫地区名单里，不允许入境。",
      "tip": null,
      "alias": [
       "牛肉粒",
@@ -1544,7 +1543,7 @@
     },
     "en": {
      "name": "Beef jerky",
-     "why": "Beef from a foot-and-mouth affected country is not allowed.",
+     "why": "China is not on the APHIS list of regions free of foot and mouth disease, so beef products are not allowed.",
      "tip": null,
      "alias": [
       "jerky"
@@ -1552,7 +1551,7 @@
     },
     "fr": {
      "name": "Bœuf séché",
-     "why": "Un produit à base de bœuf. La Chine continentale est une zone touchée par la fièvre aphteuse, donc il ne peut pas entrer.",
+     "why": "La Chine continentale ne figure pas sur la liste APHIS des régions indemnes de fièvre aphteuse, donc les produits de bœuf sont interdits.",
      "tip": null,
      "alias": [
       "beef jerky",
@@ -1562,7 +1561,7 @@
     },
     "es": {
      "name": "Carne seca de res",
-     "why": "Es un producto de res. China continental es zona afectada por la fiebre aftosa, así que no puede entrar.",
+     "why": "China continental no está en la lista de APHIS de regiones libres de fiebre aftosa, así que los productos de res no se permiten.",
      "tip": null,
      "alias": [
       "beef jerky",
@@ -2025,6 +2024,14 @@
       "USDA does not allow travelers to bring back most poultry meat or poultry meat products from countries affected with certain serious poultry diseases",
       "Commercially packaged and labeled, cooked, shelf-stable poultry items from affected countries that are in unopened packages are allowed."
      ]
+    },
+    {
+     "agency": "USDA APHIS",
+     "title": "Animal Health Status of Regions",
+     "url": "https://www.aphis.usda.gov/regionalization-evaluation-services/region-health-status",
+     "quotes": [
+      "Burkina Faso, Cambodia, Cameroon, China, Cote d'Ivoire"
+     ]
     }
    ],
    "py": [
@@ -2107,6 +2114,14 @@
      "quotes": [
       "USDA does not allow travelers to bring back most poultry meat or poultry meat products from countries affected with certain serious poultry diseases",
       "Commercially packaged and labeled, cooked, shelf-stable poultry items from affected countries that are in unopened packages are allowed."
+     ]
+    },
+    {
+     "agency": "USDA APHIS",
+     "title": "Animal Health Status of Regions",
+     "url": "https://www.aphis.usda.gov/regionalization-evaluation-services/region-health-status",
+     "quotes": [
+      "Burkina Faso, Cambodia, Cameroon, China, Cote d'Ivoire"
      ]
     }
    ],
@@ -2223,7 +2238,7 @@
     "肉罐头"
    ],
    "why": "APHIS 对密封罐装、商业杀菌、常温保存的无骨肉有单独规定；CBP 又说大多数国家的罐头肉都不能进口，实际很难通过。",
-   "why_en": "APHIS has a narrow rule for sealed, commercially sterilized boneless meat, while CBP says canned meat from most countries may not be imported. Expect refusal.",
+   "why_en": "APHIS has a narrow rule for sealed, commercially sterilized boneless meat, while CBP says canned meat from most countries may not be imported. In practice it rarely gets through.",
    "tip": "建议不带。",
    "verified": "2026-12-08",
    "t": {
@@ -2240,7 +2255,7 @@
     },
     "en": {
      "name": "Canned luncheon meat",
-     "why": "APHIS has a narrow rule for sealed, commercially sterilized boneless meat, while CBP says canned meat from most countries may not be imported. Expect refusal.",
+     "why": "APHIS has a narrow rule for sealed, commercially sterilized boneless meat, while CBP says canned meat from most countries may not be imported. In practice it rarely gets through.",
      "tip": "We suggest not bringing it.",
      "alias": []
     },
@@ -2315,13 +2330,13 @@
    ],
    "why": "肉馅食品属于用肉做的食品，不能进口。",
    "why_en": "Food prepared with meat may not be imported.",
-   "tip": "纯素馅的按速食品看配料。",
+   "tip": "纯素馅的按速食品看配料。素三鲜常含生鸡蛋，没熟透的蛋不行。",
    "verified": "2026-12-08",
    "t": {
     "zh": {
      "name": "速冻饺子",
      "why": "肉馅食品属于用肉做的食品，不能进口。",
-     "tip": "纯素馅的按速食品看配料。",
+     "tip": "纯素馅的按速食品看配料。素三鲜常含生鸡蛋，没熟透的蛋不行。",
      "alias": [
       "饺子",
       "水饺",
@@ -2333,13 +2348,13 @@
     "en": {
      "name": "Frozen pork dumplings",
      "why": "Food prepared with meat may not be imported.",
-     "tip": "Dumplings with a fully vegetarian filling are judged like other instant foods, by their ingredients.",
+     "tip": "For vegetable-only fillings, check the ingredients like any instant food. Vegetable fillings often contain raw egg, and egg that is not fully cooked is not allowed.",
      "alias": []
     },
     "fr": {
      "name": "Raviolis chinois surgelés",
      "why": "Une farce à la viande en fait un aliment préparé avec de la viande. Il ne peut pas être importé.",
-     "tip": "Les raviolis à farce entièrement végétale sont jugés comme les autres plats instantanés, selon leurs ingrédients.",
+     "tip": "Pour les farces 100 % légumes, vérifiez les ingrédients comme pour un plat instantané. Elles contiennent souvent de l'œuf cru, et l'œuf pas complètement cuit est interdit.",
      "alias": [
       "jiaozi",
       "dumplings",
@@ -2350,7 +2365,7 @@
     "es": {
      "name": "Dumplings chinos congelados",
      "why": "El relleno de carne los convierte en un alimento preparado con carne. No se pueden importar.",
-     "tip": "Los de relleno totalmente vegetal se evalúan como cualquier comida instantánea, según sus ingredientes.",
+     "tip": "Si el relleno es solo de verduras, revisa los ingredientes como cualquier comida instantánea. Muchas veces lleva huevo crudo, y el huevo que no está bien cocido no se permite.",
      "alias": [
       "jiaozi",
       "dumplings",
@@ -2393,6 +2408,7 @@
    "cat": "meat",
    "label": "banned",
    "alias": [
+    "粽子",
     "鲜肉粽",
     "蛋黄肉粽",
     "嘉兴粽子",
@@ -2408,6 +2424,7 @@
      "why": "有猪肉馅，属于用肉做的食品。",
      "tip": null,
      "alias": [
+      "粽子",
       "鲜肉粽",
       "蛋黄肉粽",
       "嘉兴粽子",
@@ -2453,6 +2470,7 @@
    ],
    "py": [
     "rouzong",
+    "zongzi",
     "xianrouzong",
     "danhuangrouzong",
     "jiaxingzongzi",
@@ -2460,6 +2478,7 @@
    ],
    "pyi": [
     "rz",
+    "zz",
     "xrz",
     "dhrz",
     "jxzz",
@@ -2529,6 +2548,14 @@
      "quotes": [
       "USDA does not allow travelers to bring back most eggs or egg products from countries affected with certain serious poultry diseases",
       "Commercially packaged and labeled, cooked, shelf-stable, fully finished food items from affected countries that are in unopened packages are allowed."
+     ]
+    },
+    {
+     "agency": "USDA APHIS",
+     "title": "Animal Health Status of Regions",
+     "url": "https://www.aphis.usda.gov/regionalization-evaluation-services/region-health-status",
+     "quotes": [
+      "Burkina Faso, Cambodia, Cameroon, China, Cote d'Ivoire"
      ]
     }
    ],
@@ -2612,6 +2639,14 @@
       "USDA does not allow travelers to bring back most eggs or egg products from countries affected with certain serious poultry diseases",
       "Travelers may bring back fresh or preserved eggs from countries without these diseases"
      ]
+    },
+    {
+     "agency": "USDA APHIS",
+     "title": "Animal Health Status of Regions",
+     "url": "https://www.aphis.usda.gov/regionalization-evaluation-services/region-health-status",
+     "quotes": [
+      "Burkina Faso, Cambodia, Cameroon, China, Cote d'Ivoire"
+     ]
     }
    ],
    "py": [
@@ -2688,6 +2723,14 @@
      "quotes": [
       "USDA does not allow travelers to bring back most eggs or egg products from countries affected with certain serious poultry diseases",
       "Travelers may bring back fresh or preserved eggs from countries without these diseases"
+     ]
+    },
+    {
+     "agency": "USDA APHIS",
+     "title": "Animal Health Status of Regions",
+     "url": "https://www.aphis.usda.gov/regionalization-evaluation-services/region-health-status",
+     "quotes": [
+      "Burkina Faso, Cambodia, Cameroon, China, Cote d'Ivoire"
      ]
     }
    ],
@@ -2878,14 +2921,14 @@
     "鲜奶",
     "儿童奶"
    ],
-   "why": "中国大陆是口蹄疫疫区，奶制品大多不行；给婴幼儿的少量液态奶例外。",
-   "why_en": "Most dairy from foot-and-mouth countries is not allowed. Small amounts of liquid milk for infants are an exception.",
+   "why": "中国大陆不在口蹄疫无疫地区名单里，奶制品大多不行；给婴幼儿的少量液态奶例外。",
+   "why_en": "China is not among regions free of foot and mouth disease, so most dairy is not allowed. Small amounts of liquid milk for infants are an exception.",
    "tip": null,
    "verified": "2026-12-08",
    "t": {
     "zh": {
      "name": "牛奶",
-     "why": "中国大陆是口蹄疫疫区，奶制品大多不行；给婴幼儿的少量液态奶例外。",
+     "why": "中国大陆不在口蹄疫无疫地区名单里，奶制品大多不行；给婴幼儿的少量液态奶例外。",
      "tip": null,
      "alias": [
       "纯牛奶",
@@ -2896,13 +2939,13 @@
     },
     "en": {
      "name": "Liquid milk",
-     "why": "Most dairy from foot-and-mouth countries is not allowed. Small amounts of liquid milk for infants are an exception.",
+     "why": "China is not among regions free of foot and mouth disease, so most dairy is not allowed. Small amounts of liquid milk for infants are an exception.",
      "tip": null,
      "alias": []
     },
     "fr": {
      "name": "Lait",
-     "why": "La Chine continentale est une zone touchée par la fièvre aphteuse, donc la plupart des produits laitiers sont refusés. Les petites quantités de lait liquide pour bébés et jeunes enfants font exception.",
+     "why": "La Chine continentale ne fait pas partie des régions indemnes de fièvre aphteuse, donc la plupart des produits laitiers sont refusés. Une petite quantité de lait liquide pour bébé fait exception.",
      "tip": null,
      "alias": [
       "lait",
@@ -2912,7 +2955,7 @@
     },
     "es": {
      "name": "Leche",
-     "why": "China continental es zona afectada por la fiebre aftosa, así que la mayoría de los lácteos no pasan. La excepción es la leche líquida en poca cantidad para bebés y niños pequeños.",
+     "why": "China continental no está entre las regiones libres de fiebre aftosa, así que la mayoría de los lácteos no se permiten. Una cantidad pequeña de leche líquida para bebés es la excepción.",
      "tip": null,
      "alias": [
       "leche",
@@ -3192,9 +3235,9 @@
    "cat": "egg_dairy",
    "label": "ok",
    "alias": [
-    "牛油",
     "酥油",
-    "黄油块"
+    "黄油块",
+    "无盐黄油"
    ],
    "why": "黄油在豁免清单里，任何国家都允许入境。",
    "why_en": "Butter is exempt and may come from any country.",
@@ -3206,9 +3249,9 @@
      "why": "黄油在豁免清单里，任何国家都允许入境。",
      "tip": "火锅用的牛油底料不是这一条，见火锅底料。",
      "alias": [
-      "牛油",
       "酥油",
-      "黄油块"
+      "黄油块",
+      "无盐黄油"
      ]
     },
     "en": {
@@ -3250,15 +3293,15 @@
    ],
    "py": [
     "huangyou",
-    "niuyou",
     "suyou",
-    "huangyoukuai"
+    "huangyoukuai",
+    "wuyanhuangyou"
    ],
    "pyi": [
     "hy",
-    "ny",
     "sy",
-    "hyk"
+    "hyk",
+    "wyhy"
    ]
   },
   {
@@ -4575,7 +4618,8 @@
     "牛油火锅底料",
     "海底捞底料",
     "麻辣烫底料",
-    "清油火锅"
+    "清油火锅",
+    "牛油"
    ],
    "why": "牛油底料含牛的成分，CBP 说含肉成分的产品通常禁止；纯植物油的清油底料属于调味品。",
    "why_en": "Beef tallow bases contain beef ingredients, which usually makes a product prohibited. Plant-oil bases count as condiments.",
@@ -4590,7 +4634,8 @@
       "牛油火锅底料",
       "海底捞底料",
       "麻辣烫底料",
-      "清油火锅"
+      "清油火锅",
+      "牛油"
      ]
     },
     "en": {
@@ -4645,14 +4690,16 @@
     "niuyouhuoguodiliao",
     "haidilaodiliao",
     "malatangdiliao",
-    "qingyouhuoguo"
+    "qingyouhuoguo",
+    "niuyou"
    ],
    "pyi": [
     "hgdl",
     "nyhgdl",
     "hdldl",
     "mltdl",
-    "qyhg"
+    "qyhg",
+    "ny"
    ]
   },
   {
@@ -4897,41 +4944,39 @@
    "zh": "鸡精",
    "en": "Chicken bouillon powder",
    "cat": "sauce",
-   "label": "banned",
+   "label": "depends",
    "alias": [
     "鸡粉",
     "高汤块",
     "浓汤宝",
-    "鸡汁",
-    "牛肉粉"
+    "鸡汁"
    ],
-   "why": "CBP 点名高汤块、汤料这类含肉产品不能入境。",
-   "why_en": "CBP names bouillon and soup mixes with meat as not admissible.",
-   "tip": "纯味精不含肉，可以申报后带。",
+   "why": "CBP 点名高汤块、汤料这类含肉产品不能入境；APHIS 又写明商业包装、熟制、常温保存、未开封的禽肉制品允许。两条规定都沾边，结果由官员决定，被拒的情况不少。",
+   "why_en": "CBP names bouillon and soup mixes with meat as not admissible, while APHIS allows commercially packaged, cooked, shelf-stable poultry in unopened packs. Both rules touch it, so the officer decides, and refusals are common.",
+   "tip": "纯味精不含肉，申报后通常放行。含牛肉的汤料按牛肉制品，不能带。",
    "verified": "2026-12-08",
    "t": {
     "zh": {
      "name": "鸡精",
-     "why": "CBP 点名高汤块、汤料这类含肉产品不能入境。",
-     "tip": "纯味精不含肉，可以申报后带。",
+     "why": "CBP 点名高汤块、汤料这类含肉产品不能入境；APHIS 又写明商业包装、熟制、常温保存、未开封的禽肉制品允许。两条规定都沾边，结果由官员决定，被拒的情况不少。",
+     "tip": "纯味精不含肉，申报后通常放行。含牛肉的汤料按牛肉制品，不能带。",
      "alias": [
       "鸡粉",
       "高汤块",
       "浓汤宝",
-      "鸡汁",
-      "牛肉粉"
+      "鸡汁"
      ]
     },
     "en": {
      "name": "Chicken bouillon powder",
-     "why": "CBP names bouillon and soup mixes with meat as not admissible.",
-     "tip": "Plain MSG has no meat and can be brought after declaring it.",
+     "why": "CBP names bouillon and soup mixes with meat as not admissible, while APHIS allows commercially packaged, cooked, shelf-stable poultry in unopened packs. Both rules touch it, so the officer decides, and refusals are common.",
+     "tip": "Plain MSG has no meat and is usually allowed after declaring. Soup bases with beef count as beef products and cannot be brought.",
      "alias": []
     },
     "fr": {
      "name": "Bouillon de poulet en poudre",
-     "why": "Le CBP cite nommément les cubes de bouillon et les préparations pour soupe contenant de la viande comme non admis.",
-     "tip": "Le glutamate seul ne contient pas de viande. Vous pouvez l'emporter après l'avoir déclaré.",
+     "why": "Le CBP interdit les bouillons et préparations pour soupe contenant de la viande, mais l'APHIS autorise les produits de volaille cuits, emballés commercialement, stables à température ambiante et non ouverts. Les deux règles s'appliquent, l'agent décide, et les refus sont fréquents.",
+     "tip": "Le glutamate pur ne contient pas de viande et passe généralement une fois déclaré. Les bouillons au bœuf comptent comme produits de bœuf et sont interdits.",
      "alias": [
       "ji jing",
       "bouillon de poulet",
@@ -4940,8 +4985,8 @@
     },
     "es": {
      "name": "Consomé de pollo en polvo",
-     "why": "La CBP menciona por nombre los cubos de caldo y las mezclas para sopa con carne como no admisibles.",
-     "tip": "El glutamato solo no lleva carne. Puedes llevarlo después de declararlo.",
+     "why": "CBP prohíbe los cubos de caldo y sopas instantáneas con carne, pero APHIS permite productos de ave cocidos, empacados comercialmente, estables sin refrigeración y sin abrir. Aplican las dos reglas, el oficial decide y los rechazos son comunes.",
+     "tip": "El glutamato puro no tiene carne y por lo general pasa si lo declaras. Los caldos con res cuentan como producto de res y no se pueden traer.",
      "alias": [
       "ji jing",
       "consomé de pollo",
@@ -4958,6 +5003,14 @@
      "quotes": [
       "Many prepared foods are admissible. However, bush meat made from African wildlife and almost anything containing meat products, such as bouillon, soup mixes, etc., is not admissible."
      ]
+    },
+    {
+     "agency": "USDA APHIS",
+     "title": "International Traveler: Meats, Poultry, and Seafood",
+     "url": "https://www.aphis.usda.gov/traveling-with-ag-products/meats-poultry-seafood",
+     "quotes": [
+      "Commercially packaged and labeled, cooked, shelf-stable poultry items from affected countries that are in unopened packages are allowed."
+     ]
     }
    ],
    "py": [
@@ -4965,16 +5018,14 @@
     "jifen",
     "gaotangkuai",
     "nongtangbao",
-    "jizhi",
-    "niuroufen"
+    "jizhi"
    ],
    "pyi": [
     "jj",
     "jf",
     "gtk",
     "ntb",
-    "jz",
-    "nrf"
+    "jz"
    ]
   },
   {
@@ -5060,7 +5111,7 @@
     "二荆条"
    ],
    "why": "大多数干香料允许入境，柑橘叶和籽类除外。",
-   "why_en": "Most dried spices can be imported, except citrus leaves and some seeds.",
+   "why_en": "Most dried spices can be imported, except citrus leaves and seeds.",
    "tip": null,
    "verified": "2026-12-08",
    "t": {
@@ -5077,7 +5128,7 @@
     },
     "en": {
      "name": "Dried chili peppers",
-     "why": "Most dried spices can be imported, except citrus leaves and some seeds.",
+     "why": "Most dried spices can be imported, except citrus leaves and seeds.",
      "tip": null,
      "alias": []
     },
@@ -5143,21 +5194,21 @@
    "zh": "花椒",
    "en": "Sichuan peppercorns",
    "cat": "sauce",
-   "label": "ok",
+   "label": "depends",
    "alias": [
     "麻椒",
     "青花椒",
     "红花椒"
    ],
-   "why": "APHIS 干货允许清单里点名列出了花椒。",
-   "why_en": "APHIS lists Szechwan peppercorns among dried products generally allowed.",
-   "tip": null,
+   "why": "APHIS 旅客页面把花椒列在一般允许的干货里，但 ACIR 把花椒属归在柑橘类文件下：整粒带皮的要有加热到 60 度以上、10 分钟以上的证明，磨成粉的可以。申报后由官员决定。",
+   "why_en": "The APHIS traveler page lists Szechwan peppercorns among allowed dried products, but ACIR files Zanthoxylum under a citrus document: whole peppercorns with husk need proof of heating to 60 C for 10 minutes, while ground pepper is admissible. The officer decides.",
+   "tip": "花椒粉比整粒花椒更容易通过。",
    "verified": "2026-12-08",
    "t": {
     "zh": {
      "name": "花椒",
-     "why": "APHIS 干货允许清单里点名列出了花椒。",
-     "tip": null,
+     "why": "APHIS 旅客页面把花椒列在一般允许的干货里，但 ACIR 把花椒属归在柑橘类文件下：整粒带皮的要有加热到 60 度以上、10 分钟以上的证明，磨成粉的可以。申报后由官员决定。",
+     "tip": "花椒粉比整粒花椒更容易通过。",
      "alias": [
       "麻椒",
       "青花椒",
@@ -5166,14 +5217,14 @@
     },
     "en": {
      "name": "Sichuan peppercorns",
-     "why": "APHIS lists Szechwan peppercorns among dried products generally allowed.",
-     "tip": null,
+     "why": "The APHIS traveler page lists Szechwan peppercorns among allowed dried products, but ACIR files Zanthoxylum under a citrus document: whole peppercorns with husk need proof of heating to 60 C for 10 minutes, while ground pepper is admissible. The officer decides.",
+     "tip": "Ground Sichuan pepper gets through more easily than whole peppercorns.",
      "alias": []
     },
     "fr": {
      "name": "Poivre du Sichuan",
-     "why": "L'APHIS cite nommément le poivre du Sichuan dans sa liste de produits secs autorisés.",
-     "tip": null,
+     "why": "La page voyageurs de l'APHIS classe le poivre du Sichuan parmi les produits secs autorisés, mais l'ACIR le range dans un document sur les agrumes : les grains entiers avec leur enveloppe exigent une preuve de chauffage à 60 °C pendant au moins 10 minutes, la poudre est admise. L'agent décide après déclaration.",
+     "tip": "Le poivre du Sichuan moulu passe plus facilement que les grains entiers.",
      "alias": [
       "poivre du sichuan",
       "hua jiao",
@@ -5182,8 +5233,8 @@
     },
     "es": {
      "name": "Pimienta de Sichuan",
-     "why": "El APHIS menciona por nombre la pimienta de Sichuan en su lista de productos secos permitidos.",
-     "tip": null,
+     "why": "La página para viajeros de APHIS incluye la pimienta de Sichuan entre los productos secos permitidos, pero ACIR la clasifica en un documento de cítricos: los granos enteros con cáscara necesitan prueba de calentamiento a 60 °C por al menos 10 minutos, y la molida sí se admite. El oficial decide después de que la declares.",
+     "tip": "La pimienta de Sichuan molida pasa más fácil que los granos enteros.",
      "alias": [
       "pimienta de sichuan",
       "hua jiao",
@@ -5200,6 +5251,18 @@
       "The following dried products are generally allowed but you must declare and present them to U.S. Customs and Border Protection for inspection:",
       "Szechwan peppercorns"
      ]
+    },
+    {
+     "agency": "USDA APHIS",
+     "title": "ACIR: Citrus Tea, Citrus Spice, or Other Concoctions to be Boiled from Citrus Peel Prohibited Countries Into All Ports except Guam Doc 4",
+     "url": "https://acir.aphis.usda.gov/s/",
+     "quotes": [
+      "No permit is required for this commodity.",
+      "Whole, dried citrus fruit with peel or the peel alone is admissible if there is documentation showing the citrus was heated to 140 F (60 C) or above for 10 minutes or longer",
+      "Dried, ground citrus, with or without peel, is admissible."
+     ],
+     "published": "2026-10-01",
+     "acir": true
     }
    ],
    "py": [
@@ -5596,8 +5659,7 @@
    "alias": [
     "白粽",
     "蜜枣粽",
-    "碱水粽",
-    "粽子"
+    "碱水粽"
    ],
    "why": "不含肉的熟制食品，申报后一般放行。",
    "why_en": "A meat-free prepared food.",
@@ -5611,8 +5673,7 @@
      "alias": [
       "白粽",
       "蜜枣粽",
-      "碱水粽",
-      "粽子"
+      "碱水粽"
      ]
     },
     "en": {
@@ -5656,15 +5717,13 @@
     "doushazong",
     "baizong",
     "mizaozong",
-    "jianshuizong",
-    "zongzi"
+    "jianshuizong"
    ],
    "pyi": [
     "dsz",
     "bz",
     "mzz",
-    "jsz",
-    "zz"
+    "jsz"
    ]
   },
   {
@@ -5678,14 +5737,14 @@
     "黑芝麻汤圆",
     "思念汤圆"
    ],
-   "why": "很多芝麻汤圆用猪油做馅，含猪油就算用肉的产品；还要全程冷冻。",
+   "why": "很多芝麻汤圆用猪油做馅，含猪油就算用肉的产品。",
    "why_en": "Many sesame tangyuan use lard, which counts as a pork ingredient.",
    "tip": null,
    "verified": "2026-12-08",
    "t": {
     "zh": {
      "name": "汤圆",
-     "why": "很多芝麻汤圆用猪油做馅，含猪油就算用肉的产品；还要全程冷冻。",
+     "why": "很多芝麻汤圆用猪油做馅，含猪油就算用肉的产品。",
      "tip": null,
      "alias": [
       "元宵",
@@ -5701,7 +5760,7 @@
     },
     "fr": {
      "name": "Boulettes de riz gluant surgelées",
-     "why": "Beaucoup de tangyuan au sésame sont faits avec du saindoux. S'ils contiennent du saindoux, ils comptent comme un produit à base de viande. Ils doivent aussi rester surgelés tout le temps.",
+     "why": "Beaucoup de tangyuan au sésame sont garnis au saindoux, ce qui en fait un produit à base de viande.",
      "tip": null,
      "alias": [
       "tangyuan",
@@ -5711,7 +5770,7 @@
     },
     "es": {
      "name": "Bolitas de arroz glutinoso congeladas",
-     "why": "Muchos tangyuan de ajonjolí se hacen con manteca de cerdo. Si llevan manteca, cuentan como producto con cerdo. Además deben mantenerse congelados todo el tiempo.",
+     "why": "Muchos tangyuan de ajonjolí llevan manteca de cerdo en el relleno, y eso los vuelve un producto con carne.",
      "tip": null,
      "alias": [
       "tangyuan",
@@ -5842,21 +5901,21 @@
    "zh": "榨菜",
    "en": "Pickled mustard tuber",
    "cat": "instant",
-   "label": "ok",
+   "label": "depends",
    "alias": [
     "乌江榨菜",
     "咸菜",
     "酱菜",
     "下饭菜"
    ],
-   "why": "商业密封的蔬菜制品，按罐装蔬菜处理，申报即可。",
-   "why_en": "A commercially sealed vegetable product, treated like canned vegetables.",
+   "why": "商业密封的榨菜是腌制蔬菜。APHIS 写明罐装蔬菜允许，袋装的没有专门条款，我们按罐装推断，结果由官员决定。",
+   "why_en": "Sealed zha cai is a pickled vegetable. APHIS allows canned vegetables, but has no line on pouch packs, so we treat it like canned by inference and the officer decides.",
    "tip": "自家腌的不行。",
    "verified": "2026-12-08",
    "t": {
     "zh": {
      "name": "榨菜",
-     "why": "商业密封的蔬菜制品，按罐装蔬菜处理，申报即可。",
+     "why": "商业密封的榨菜是腌制蔬菜。APHIS 写明罐装蔬菜允许，袋装的没有专门条款，我们按罐装推断，结果由官员决定。",
      "tip": "自家腌的不行。",
      "alias": [
       "乌江榨菜",
@@ -5867,13 +5926,13 @@
     },
     "en": {
      "name": "Pickled mustard tuber",
-     "why": "A commercially sealed vegetable product, treated like canned vegetables.",
+     "why": "Sealed zha cai is a pickled vegetable. APHIS allows canned vegetables, but has no line on pouch packs, so we treat it like canned by inference and the officer decides.",
      "tip": "Home-pickled ones are not allowed.",
      "alias": []
     },
     "fr": {
      "name": "Tige de moutarde marinée",
-     "why": "Un produit végétal sous emballage commercial scellé. Il est traité comme un légume en conserve. Il suffit de le déclarer.",
+     "why": "Le zha cai sous emballage scellé est un légume en saumure. L'APHIS autorise les légumes en conserve mais ne dit rien des sachets ; nous l'assimilons à une conserve par déduction, et l'agent décide.",
      "tip": "Les légumes marinés faits maison sont refusés.",
      "alias": [
       "zhacai",
@@ -5883,7 +5942,7 @@
     },
     "es": {
      "name": "Tallo de mostaza encurtido",
-     "why": "Es un producto vegetal en empaque comercial sellado. Se trata como verdura enlatada. Basta con declararlo.",
+     "why": "El zha cai sellado es una verdura encurtida. APHIS permite las verduras enlatadas pero no dice nada de las bolsas; lo tratamos como enlatado por deducción y el oficial decide.",
      "tip": "Los encurtidos caseros no se permiten.",
      "alias": [
       "zhacai",
@@ -5925,8 +5984,7 @@
    "label": "ok",
    "alias": [
     "黄桃罐头",
-    "橘子罐头",
-    "罐头"
+    "橘子罐头"
    ],
    "why": "商业罐装的蔬果允许入境，自制罐头不行。",
    "why_en": "Commercially canned fruit and vegetables are allowed. Home-canned ones are not.",
@@ -5939,8 +5997,7 @@
      "tip": null,
      "alias": [
       "黄桃罐头",
-      "橘子罐头",
-      "罐头"
+      "橘子罐头"
      ]
     },
     "en": {
@@ -5983,14 +6040,12 @@
    "py": [
     "shuiguoguantou",
     "huangtaoguantou",
-    "juziguantou",
-    "guantou"
+    "juziguantou"
    ],
    "pyi": [
     "sggt",
     "htgt",
-    "jzgt",
-    "gt"
+    "jzgt"
    ]
   },
   {
@@ -6425,7 +6480,8 @@
     "茅台",
     "五粮液",
     "黄酒",
-    "酒"
+    "酒",
+    "米酒"
    ],
    "why": "酒不归农业检疫管，但数量受入境州法律限制，超出免税额还要交税。",
    "why_en": "Alcohol is not an agricultural item, but the state you land in limits how much you may bring.",
@@ -6440,7 +6496,8 @@
       "茅台",
       "五粮液",
       "黄酒",
-      "酒"
+      "酒",
+      "米酒"
      ]
     },
     "en": {
@@ -6487,14 +6544,16 @@
     "maotai",
     "wuliangye",
     "huangjiu",
-    "jiu"
+    "jiu",
+    "mijiu"
    ],
    "pyi": [
     "bj",
     "mt",
     "wly",
     "hj",
-    "j"
+    "j",
+    "mj"
    ]
   },
   {
@@ -6754,24 +6813,22 @@
    "alias": [
     "红豆",
     "绿豆",
-    "黄豆",
     "黑豆",
     "赤小豆",
     "豆子"
    ],
    "why": "APHIS 干货允许清单里有豆类。",
    "why_en": "APHIS lists dried beans as generally allowed.",
-   "tip": null,
+   "tip": "黄豆不在这份 ACIR 文件里。",
    "verified": "2026-12-08",
    "t": {
     "zh": {
      "name": "红豆绿豆",
      "why": "APHIS 干货允许清单里有豆类。",
-     "tip": null,
+     "tip": "黄豆不在这份 ACIR 文件里。",
      "alias": [
       "红豆",
       "绿豆",
-      "黄豆",
       "黑豆",
       "赤小豆",
       "豆子"
@@ -6780,13 +6837,13 @@
     "en": {
      "name": "Dried red and mung beans",
      "why": "APHIS lists dried beans as generally allowed.",
-     "tip": null,
+     "tip": "Soybeans are not in this ACIR document.",
      "alias": []
     },
     "fr": {
      "name": "Haricots rouges et mungo secs",
      "why": "La liste des produits secs autorisés de l'APHIS inclut les légumineuses.",
-     "tip": null,
+     "tip": "Le soja ne figure pas dans ce document ACIR.",
      "alias": [
       "haricots rouges",
       "azuki",
@@ -6797,7 +6854,7 @@
     "es": {
      "name": "Frijol rojo y frijol mungo secos",
      "why": "La lista de productos secos permitidos del APHIS incluye los frijoles.",
-     "tip": null,
+     "tip": "La soya no está en este documento ACIR.",
      "alias": [
       "frijol rojo",
       "azuki",
@@ -6832,7 +6889,6 @@
     "hongdoulüdou",
     "hongdou",
     "lüdou",
-    "huangdou",
     "heidou",
     "chixiaodou",
     "douzi"
@@ -6854,8 +6910,7 @@
    "alias": [
     "板栗仁",
     "熟板栗",
-    "糖炒栗子",
-    "栗子"
+    "糖炒栗子"
    ],
    "why": "坚果经过煮、烤、蒸等加热就允许入境。",
    "why_en": "Nuts that have been boiled, cooked, roasted or steamed are allowed.",
@@ -6869,8 +6924,7 @@
      "alias": [
       "板栗仁",
       "熟板栗",
-      "糖炒栗子",
-      "栗子"
+      "糖炒栗子"
      ]
     },
     "en": {
@@ -6928,15 +6982,13 @@
     "ganliren",
     "banliren",
     "shubanli",
-    "tangchaolizi",
-    "lizi"
+    "tangchaolizi"
    ],
    "pyi": [
     "glr",
     "blr",
     "sbl",
-    "tclz",
-    "lz"
+    "tclz"
    ]
   },
   {
@@ -6946,6 +6998,7 @@
    "cat": "dried",
    "label": "banned",
    "alias": [
+    "栗子",
     "鲜栗子",
     "生栗子"
    ],
@@ -6959,6 +7012,7 @@
      "why": "ACIR 写明生栗子要事先申请进口许可证，入境时还要熏蒸，中国在名单里。没有许可证的旅客带不进来。",
      "tip": null,
      "alias": [
+      "栗子",
       "鲜栗子",
       "生栗子"
      ]
@@ -7016,11 +7070,13 @@
    ],
    "py": [
     "shengbanli",
+    "lizi",
     "xianlizi",
     "shenglizi"
    ],
    "pyi": [
     "sbl",
+    "lz",
     "xlz",
     "slz"
    ]
@@ -7123,7 +7179,6 @@
    "label": "ok",
    "alias": [
     "熟花生",
-    "花生米",
     "鱼皮花生",
     "五香花生"
    ],
@@ -7138,7 +7193,6 @@
      "tip": "生花生不行，见生花生。",
      "alias": [
       "熟花生",
-      "花生米",
       "鱼皮花生",
       "五香花生"
      ]
@@ -7194,14 +7248,12 @@
    "py": [
     "huasheng",
     "shuhuasheng",
-    "huashengmi",
     "yupihuasheng",
     "wuxianghuasheng"
    ],
    "pyi": [
     "hs",
     "shs",
-    "hsm",
     "yphs",
     "wxhs"
    ]
@@ -7300,35 +7352,33 @@
    "cat": "dried",
    "label": "ok",
    "alias": [
-    "山核桃",
     "纸皮核桃",
-    "核桃仁"
+    "带壳核桃"
    ],
    "why": "ACIR 对带壳坚果写明不需要许可证，到港检查，前提是外面那层青皮已经去掉。",
    "why_en": "ACIR says nuts in shell without the fleshy husk need no permit and are inspected at the port.",
-   "tip": null,
+   "tip": "剥好的核桃仁不在这份文件里，按炒熟坚果那一条看。山核桃是另一个属，也不在里面。",
    "verified": "2026-12-08",
    "t": {
     "zh": {
      "name": "核桃",
      "why": "ACIR 对带壳坚果写明不需要许可证，到港检查，前提是外面那层青皮已经去掉。",
-     "tip": null,
+     "tip": "剥好的核桃仁不在这份文件里，按炒熟坚果那一条看。山核桃是另一个属，也不在里面。",
      "alias": [
-      "山核桃",
       "纸皮核桃",
-      "核桃仁"
+      "带壳核桃"
      ]
     },
     "en": {
      "name": "Walnuts in shell",
      "why": "ACIR says nuts in shell without the fleshy husk need no permit and are inspected at the port.",
-     "tip": null,
+     "tip": "Shelled walnut kernels are not in this document; see the roasted nuts entry. Hickory nuts are a different genus and are not covered either.",
      "alias": []
     },
     "fr": {
      "name": "Noix en coque",
      "why": "L'ACIR indique clairement que les fruits à coque en coque n'ont pas besoin de permis et sont contrôlés au point d'entrée, à condition que l'enveloppe verte extérieure soit retirée.",
-     "tip": null,
+     "tip": "Les cerneaux décortiqués ne sont pas couverts par ce document ; voir la fiche des fruits à coque grillés. Les noix de hickory appartiennent à un autre genre et ne sont pas couvertes non plus.",
      "alias": [
       "noix",
       "he tao",
@@ -7338,7 +7388,7 @@
     "es": {
      "name": "Nueces con cáscara",
      "why": "El ACIR indica claramente que las nueces con cáscara no necesitan permiso y se inspeccionan en el puerto de entrada, siempre que ya no tengan la cubierta verde exterior.",
-     "tip": null,
+     "tip": "La nuez pelada no está en este documento; mira la ficha de frutos secos tostados. La nuez pecanera es de otro género y tampoco está cubierta.",
      "alias": [
       "nueces",
       "nuez",
@@ -7370,15 +7420,13 @@
    ],
    "py": [
     "hetao",
-    "shanhetao",
     "zhipihetao",
-    "hetaoren"
+    "daikehetao"
    ],
    "pyi": [
     "ht",
-    "sht",
     "zpht",
-    "htr"
+    "dkht"
    ]
   },
   {
@@ -7390,7 +7438,6 @@
    "alias": [
     "米",
     "糯米",
-    "小米",
     "五常大米"
    ],
    "why": "ACIR 写明碾过的大米不需要许可证，但会抽查杂质；CBP 也说大米容易带虫，最好别带。",
@@ -7405,7 +7452,6 @@
      "alias": [
       "米",
       "糯米",
-      "小米",
       "五常大米"
      ]
     },
@@ -7462,14 +7508,12 @@
     "dami",
     "mi",
     "nuomi",
-    "xiaomi",
     "wuchangdami"
    ],
    "pyi": [
     "dm",
     "m",
     "nm",
-    "xm",
     "wcdm"
    ]
   },
@@ -8582,8 +8626,7 @@
    "cat": "tcm",
    "label": "unknown",
    "alias": [
-    "虫草",
-    "虫草花"
+    "虫草"
    ],
    "why": "虫草同时涉及真菌和昆虫，我们没查到旅客适用的明确规定。",
    "why_en": "Cordyceps involves both a fungus and an insect, and we found no traveler rule.",
@@ -8595,8 +8638,7 @@
      "why": "虫草同时涉及真菌和昆虫，我们没查到旅客适用的明确规定。",
      "tip": "虫草花是另一种人工培育的菌，见虫草花。",
      "alias": [
-      "虫草",
-      "虫草花"
+      "虫草"
      ]
     },
     "en": {
@@ -8636,13 +8678,11 @@
    ],
    "py": [
     "dongchongxiacao",
-    "chongcao",
-    "chongcaohua"
+    "chongcao"
    ],
    "pyi": [
     "dcxc",
-    "cc",
-    "cch"
+    "cc"
    ]
   },
   {
@@ -8657,14 +8697,14 @@
     "燕盏",
     "bird nest"
    ],
-   "why": "燕窝是禽类来源产品，中国大陆又在禽流感疫区里，旅客页面没有专门条款。",
-   "why_en": "Bird's nest is an avian product from an avian flu affected country, and no traveler page addresses it.",
+   "why": "燕窝是鸟类来源的产品，中国大陆在 APHIS 的高致病性禽流感名单里，旅客页面没有专门条款。",
+   "why_en": "Bird's nest comes from birds, China is on the APHIS highly pathogenic avian influenza list, and no traveler page addresses it.",
    "tip": "可以用 APHIS 的 VS Permitting Assistant 查，或直接不带。",
    "verified": "2026-12-08",
    "t": {
     "zh": {
      "name": "燕窝",
-     "why": "燕窝是禽类来源产品，中国大陆又在禽流感疫区里，旅客页面没有专门条款。",
+     "why": "燕窝是鸟类来源的产品，中国大陆在 APHIS 的高致病性禽流感名单里，旅客页面没有专门条款。",
      "tip": "可以用 APHIS 的 VS Permitting Assistant 查，或直接不带。",
      "alias": [
       "即食燕窝",
@@ -8674,7 +8714,7 @@
     },
     "en": {
      "name": "Edible bird's nest",
-     "why": "Bird's nest is an avian product from an avian flu affected country, and no traveler page addresses it.",
+     "why": "Bird's nest comes from birds, China is on the APHIS highly pathogenic avian influenza list, and no traveler page addresses it.",
      "tip": "You can check with the APHIS VS Permitting Assistant, or simply not bring it.",
      "alias": [
       "bird nest"
@@ -8682,7 +8722,7 @@
     },
     "fr": {
      "name": "Nid d'hirondelle",
-     "why": "Le nid d'hirondelle est un produit d'origine aviaire, et la Chine continentale est une zone touchée par la grippe aviaire. Aucune page pour les voyageurs n'en parle spécifiquement.",
+     "why": "Le nid d'hirondelle est un produit d'origine aviaire, la Chine continentale figure sur la liste APHIS de l'influenza aviaire hautement pathogène, et aucune page voyageurs n'en parle.",
      "tip": "Vous pouvez vérifier avec le VS Permitting Assistant de l'APHIS, ou simplement ne pas en emporter.",
      "alias": [
       "nid d'hirondelle",
@@ -8693,7 +8733,7 @@
     },
     "es": {
      "name": "Nido de golondrina",
-     "why": "El nido de golondrina es un producto de origen aviar, y China continental es zona afectada por la influenza aviar. Ninguna página para viajeros lo menciona en específico.",
+     "why": "El nido de golondrina viene de aves, China continental está en la lista de APHIS de influenza aviar altamente patógena y ninguna página para viajeros lo menciona.",
      "tip": "Puedes consultarlo con el VS Permitting Assistant del APHIS, o simplemente no llevarlo.",
      "alias": [
       "nido de golondrina",
@@ -8704,6 +8744,14 @@
     }
    },
    "sources": [
+    {
+     "agency": "USDA APHIS",
+     "title": "Animal Health Status of Regions",
+     "url": "https://www.aphis.usda.gov/regionalization-evaluation-services/region-health-status",
+     "quotes": [
+      "Burkina Faso, Cambodia, Cameroon, China, Cote d'Ivoire"
+     ]
+    },
     {
      "agency": "USDA APHIS",
      "title": "Veterinary Services Permitting Assistant",
@@ -8979,14 +9027,14 @@
     "藿香正气",
     "药"
    ],
-   "why": "药品归 FDA 管。非美国公民通常可带最多 90 天的自用量，美国公民从国外带药大多数情况下不合法。",
-   "why_en": "Medicine falls under FDA. Foreign nationals may usually bring a 90-day supply; for US citizens it is mostly illegal.",
+   "why": "药品归 FDA 管。既不是美国公民也不是绿卡持有人的旅客，FDA 允许带最多 90 天的自用量；美国公民和绿卡持有人从国外带药，大多数情况下不合法。",
+   "why_en": "Medicine falls under FDA. Travelers who are neither US citizens nor permanent residents may bring up to a 90-day personal supply. For US citizens and green card holders it is illegal in most cases.",
    "tip": "带英文处方或医生证明，保留原包装。含麻黄等管制成分的另有限制。",
    "verified": "2026-12-08",
    "t": {
     "zh": {
      "name": "中成药",
-     "why": "药品归 FDA 管。非美国公民通常可带最多 90 天的自用量，美国公民从国外带药大多数情况下不合法。",
+     "why": "药品归 FDA 管。既不是美国公民也不是绿卡持有人的旅客，FDA 允许带最多 90 天的自用量；美国公民和绿卡持有人从国外带药，大多数情况下不合法。",
      "tip": "带英文处方或医生证明，保留原包装。含麻黄等管制成分的另有限制。",
      "alias": [
       "感冒药",
@@ -8998,13 +9046,13 @@
     },
     "en": {
      "name": "Chinese patent medicine",
-     "why": "Medicine falls under FDA. Foreign nationals may usually bring a 90-day supply; for US citizens it is mostly illegal.",
+     "why": "Medicine falls under FDA. Travelers who are neither US citizens nor permanent residents may bring up to a 90-day personal supply. For US citizens and green card holders it is illegal in most cases.",
      "tip": "Bring an English prescription or a doctor's note, and keep the original packaging. Medicines with controlled ingredients such as ephedra have extra restrictions.",
      "alias": []
     },
     "fr": {
      "name": "Médicaments chinois traditionnels",
-     "why": "Les médicaments relèvent de la FDA. Les non-citoyens américains peuvent en général apporter jusqu'à 90 jours de traitement pour leur usage personnel. Pour les citoyens américains, rapporter des médicaments de l'étranger est illégal dans la plupart des cas.",
+     "why": "Les médicaments relèvent de la FDA. Les voyageurs qui ne sont ni citoyens américains ni résidents permanents peuvent apporter jusqu'à 90 jours de traitement personnel. Pour les citoyens américains et les titulaires d'une carte verte, c'est illégal dans la plupart des cas.",
      "tip": "Apportez une ordonnance ou un certificat médical en anglais, et gardez l'emballage d'origine. Les médicaments contenant des substances contrôlées comme l'éphédra ont des restrictions en plus.",
      "alias": [
       "médicament chinois",
@@ -9014,7 +9062,7 @@
     },
     "es": {
      "name": "Medicina china patentada",
-     "why": "Los medicamentos los regula la FDA. Quienes no son ciudadanos de Estados Unidos por lo general pueden traer hasta 90 días de tratamiento para uso personal. Para los ciudadanos estadounidenses, traer medicamentos del extranjero es ilegal en la mayoría de los casos.",
+     "why": "Los medicamentos los regula la FDA. Los viajeros que no son ciudadanos estadounidenses ni residentes permanentes pueden traer hasta 90 días de uso personal. Para ciudadanos y titulares de green card, en la mayoría de los casos es ilegal.",
      "tip": "Lleva una receta o constancia médica en inglés y conserva el empaque original. Los medicamentos con sustancias controladas como la efedra tienen restricciones adicionales.",
      "alias": [
       "medicina china",
@@ -9528,7 +9576,7 @@
     "砂糖橘"
    ],
    "why": "新鲜水果几乎都不能入境，柑橘类风险更高。",
-   "why_en": "Almost all fresh fruit is prohibited.",
+   "why_en": "Almost all fresh fruit is prohibited, and citrus is higher risk.",
    "tip": null,
    "verified": "2026-12-08",
    "t": {
@@ -9545,7 +9593,7 @@
     },
     "en": {
      "name": "Pomelo",
-     "why": "Almost all fresh fruit is prohibited.",
+     "why": "Almost all fresh fruit is prohibited, and citrus is higher risk.",
      "tip": null,
      "alias": []
     },
@@ -9943,29 +9991,29 @@
    "label": "banned",
    "alias": [
     "阳澄湖大闸蟹",
-    "活螃蟹",
+    "活大闸蟹",
     "中华绒螯蟹",
     "mitten crab"
    ],
    "why": "活的绒螯蟹被列为有害野生动物，没有许可证进口就是违法。",
    "why_en": "Live mitten crabs are listed as injurious wildlife and are illegal to import without a permit.",
-   "tip": null,
+   "tip": "这条只管活的绒螯蟹。熟的、冷冻的大闸蟹我们没查到官方规定。",
    "verified": "2026-12-08",
    "t": {
     "zh": {
      "name": "大闸蟹",
      "why": "活的绒螯蟹被列为有害野生动物，没有许可证进口就是违法。",
-     "tip": null,
+     "tip": "这条只管活的绒螯蟹。熟的、冷冻的大闸蟹我们没查到官方规定。",
      "alias": [
       "阳澄湖大闸蟹",
-      "活螃蟹",
+      "活大闸蟹",
       "中华绒螯蟹"
      ]
     },
     "en": {
      "name": "Live hairy crab",
      "why": "Live mitten crabs are listed as injurious wildlife and are illegal to import without a permit.",
-     "tip": null,
+     "tip": "This rule covers live mitten crabs only. We found no official rule for cooked or frozen ones.",
      "alias": [
       "mitten crab"
      ]
@@ -9973,7 +10021,7 @@
     "fr": {
      "name": "Crabe chinois vivant",
      "why": "Le crabe chinois à mitaines vivant est classé comme espèce sauvage nuisible. L'importer sans permis est illégal.",
-     "tip": null,
+     "tip": "Cette règle ne vise que les crabes chinois vivants. Nous n'avons trouvé aucune règle pour les crabes cuits ou surgelés.",
      "alias": [
       "crabe chinois",
       "da zha xie",
@@ -9984,7 +10032,7 @@
     "es": {
      "name": "Cangrejo peludo vivo",
      "why": "El cangrejo chino de mitones vivo está clasificado como fauna silvestre dañina. Importarlo sin permiso es ilegal.",
-     "tip": null,
+     "tip": "Esta regla solo cubre al cangrejo chino vivo. No encontramos regla oficial para el cocido o congelado.",
      "alias": [
       "cangrejo peludo",
       "da zha xie",
@@ -10006,13 +10054,13 @@
    "py": [
     "dazhaxie",
     "yangchenghudazhaxie",
-    "huopangxie",
+    "huodazhaxie",
     "zhonghuarongaoxie"
    ],
    "pyi": [
     "dzx",
     "ychdzx",
-    "hpx",
+    "hdzx",
     "zhrax"
    ]
   },
@@ -10828,14 +10876,14 @@
     "牛筋",
     "五香牛肉"
    ],
-   "why": "牛肉制品，中国大陆是口蹄疫疫区。",
-   "why_en": "Beef from a foot-and-mouth affected country is not allowed.",
+   "why": "牛肉制品，中国大陆不在 APHIS 的口蹄疫无疫地区名单里。密封罐装、商业杀菌、常温保存的无骨肉另有例外，可以看午餐肉那一条；散装、冷藏、风干的都不行。",
+   "why_en": "China is not on the APHIS list of regions free of foot and mouth disease. Boneless meat sealed in a can and commercially sterilized has a narrow exception, see luncheon meat. Loose, chilled or air-dried beef is not allowed.",
    "tip": null,
    "verified": "2026-12-08",
    "t": {
     "zh": {
      "name": "酱牛肉",
-     "why": "牛肉制品，中国大陆是口蹄疫疫区。",
+     "why": "牛肉制品，中国大陆不在 APHIS 的口蹄疫无疫地区名单里。密封罐装、商业杀菌、常温保存的无骨肉另有例外，可以看午餐肉那一条；散装、冷藏、风干的都不行。",
      "tip": null,
      "alias": [
       "卤牛肉",
@@ -10847,13 +10895,13 @@
     },
     "en": {
      "name": "Braised beef",
-     "why": "Beef from a foot-and-mouth affected country is not allowed.",
+     "why": "China is not on the APHIS list of regions free of foot and mouth disease. Boneless meat sealed in a can and commercially sterilized has a narrow exception, see luncheon meat. Loose, chilled or air-dried beef is not allowed.",
      "tip": null,
      "alias": []
     },
     "fr": {
      "name": "Bœuf braisé",
-     "why": "Un produit à base de bœuf, et la Chine continentale est une zone touchée par la fièvre aphteuse.",
+     "why": "La Chine continentale ne figure pas sur la liste APHIS des régions indemnes de fièvre aphteuse. La viande désossée en conserve stérilisée industriellement fait l'objet d'une exception étroite, voir le pâté de porc en conserve. Le bœuf en vrac, réfrigéré ou séché n'est pas admis.",
      "tip": null,
      "alias": [
       "bœuf braisé",
@@ -10863,7 +10911,7 @@
     },
     "es": {
      "name": "Res estofada",
-     "why": "Es un producto de res, y China continental es zona afectada por la fiebre aftosa.",
+     "why": "China continental no está en la lista de APHIS de regiones libres de fiebre aftosa. La carne sin hueso enlatada y esterilizada comercialmente tiene una excepción limitada, mira la carne enlatada. La res suelta, refrigerada o secada al aire no se permite.",
      "tip": null,
      "alias": [
       "res estofada",
@@ -10878,7 +10926,8 @@
      "title": "International Traveler: Meats, Poultry, and Seafood",
      "url": "https://www.aphis.usda.gov/traveling-with-ag-products/meats-poultry-seafood",
      "quotes": [
-      "USDA does not allow travelers to bring back most cattle, swine, sheep or goat meat or meat products from countries affected with certain serious livestock diseases"
+      "USDA does not allow travelers to bring back most cattle, swine, sheep or goat meat or meat products from countries affected with certain serious livestock diseases",
+      "Travelers may bring back boneless meat in commercially packaged, labeled, and contained in unopened hermetically sealed containers or packages that are cooked by a commercial method after such packing to produce articles that are shelf-stable without refrigeration."
      ]
     },
     {
@@ -11693,34 +11742,34 @@
    "zh": "酒酿",
    "en": "Fermented sweet rice",
    "cat": "instant",
-   "label": "ok",
+   "label": "depends",
    "alias": [
     "醪糟",
-    "米酒"
+    "甜酒酿"
    ],
-   "why": "包装好的加工食品，申报后一般放行。",
-   "why_en": "A packaged prepared food.",
+   "why": "酒酿含酒精，又泡在汁里，旅客页面没有专门条款，由官员判断。",
+   "why_en": "Jiuniang contains alcohol and is kept in liquid. No traveler page addresses it, so the officer decides.",
    "tip": null,
    "verified": "2026-12-08",
    "t": {
     "zh": {
      "name": "酒酿",
-     "why": "包装好的加工食品，申报后一般放行。",
+     "why": "酒酿含酒精，又泡在汁里，旅客页面没有专门条款，由官员判断。",
      "tip": null,
      "alias": [
       "醪糟",
-      "米酒"
+      "甜酒酿"
      ]
     },
     "en": {
      "name": "Fermented sweet rice",
-     "why": "A packaged prepared food.",
+     "why": "Jiuniang contains alcohol and is kept in liquid. No traveler page addresses it, so the officer decides.",
      "tip": null,
      "alias": []
     },
     "fr": {
      "name": "Riz gluant fermenté sucré",
-     "why": "Un aliment transformé et emballé. En général, il passe après déclaration.",
+     "why": "Le jiuniang contient de l'alcool et baigne dans son jus. Aucune page voyageurs n'en parle, donc l'agent décide.",
      "tip": null,
      "alias": [
       "jiuniang",
@@ -11730,7 +11779,7 @@
     },
     "es": {
      "name": "Arroz glutinoso fermentado dulce",
-     "why": "Es un alimento procesado y empacado. Por lo general pasa después de declararlo.",
+     "why": "El jiuniang tiene alcohol y viene en su jugo. Ninguna página para viajeros lo menciona, así que el oficial decide.",
      "tip": null,
      "alias": [
       "jiuniang",
@@ -11752,12 +11801,12 @@
    "py": [
     "jiuniang",
     "laozao",
-    "mijiu"
+    "tianjiuniang"
    ],
    "pyi": [
     "jn",
     "lz",
-    "mj"
+    "tjn"
    ]
   },
   {
@@ -11767,6 +11816,7 @@
    "cat": "dried",
    "label": "banned",
    "alias": [
+    "花生米",
     "带壳花生",
     "生花生米",
     "红皮花生"
@@ -11781,6 +11831,7 @@
      "why": "ACIR 把中国列在生花生不准进口的国家名单里，禁止入境。",
      "tip": null,
      "alias": [
+      "花生米",
       "带壳花生",
       "生花生米",
       "红皮花生"
@@ -11828,12 +11879,14 @@
    ],
    "py": [
     "shenghuasheng",
+    "huashengmi",
     "daikehuasheng",
     "shenghuashengmi",
     "hongpihuasheng"
    ],
    "pyi": [
     "shs",
+    "hsm",
     "dkhs",
     "shsm",
     "hphs"
