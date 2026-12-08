@@ -2096,6 +2096,17 @@
      "quotes": [
       "Many prepared foods are admissible. However, bush meat made from African wildlife and almost anything containing meat products, such as bouillon, soup mixes, etc., is not admissible."
      ]
+    },
+    {
+     "agency": "USDA APHIS",
+     "title": "ACIR: Cooked, Dried, Frozen, and other Processed Algae, Seaweed from All Countries into All Ports",
+     "url": "https://acir.aphis.usda.gov/s/",
+     "quotes": [
+      "No permit is required for this commodity.",
+      "APHIS does not restrict the importation of this commodity."
+     ],
+     "published": "2026-06-26",
+     "acir": true
     }
    ],
    "py": [
@@ -2625,6 +2636,17 @@
      "quotes": [
       "Most dried spices can be imported except for orange, lemon, lime, and other citrus leaves and seeds, and many vegetable and fruit seeds."
      ]
+    },
+    {
+     "agency": "USDA APHIS",
+     "title": "ACIR: Dried Pepper from Countries Free of Khapra Beetle into All Ports",
+     "url": "https://acir.aphis.usda.gov/s/",
+     "quotes": [
+      "No permit is required for this commodity.",
+      "This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 319.56-3."
+     ],
+     "published": "2024-07-01",
+     "acir": true
     }
    ],
    "py": [
@@ -2706,6 +2728,28 @@
      "quotes": [
       "Most dried spices can be imported except for orange, lemon, lime, and other citrus leaves and seeds, and many vegetable and fruit seeds."
      ]
+    },
+    {
+     "agency": "USDA APHIS",
+     "title": "ACIR: Dried Products of Various Kinds from All Countries into All Ports Doc 1",
+     "url": "https://acir.aphis.usda.gov/s/",
+     "quotes": [
+      "No permit is required for this commodity.",
+      "This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 319.56-3."
+     ],
+     "published": "2026-10-27",
+     "acir": true
+    },
+    {
+     "agency": "USDA APHIS",
+     "title": "ACIR: Dried Products from the Laurales Order from All Countries into All Ports Doc 1",
+     "url": "https://acir.aphis.usda.gov/s/",
+     "quotes": [
+      "No permit is required for this commodity.",
+      "This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 319.56-3."
+     ],
+     "published": "2025-10-20",
+     "acir": true
     }
    ],
    "py": [
@@ -3176,22 +3220,27 @@
    "zh": "菊花茶",
    "en": "Chrysanthemum tea",
    "cat": "tea_drink",
-   "label": "unknown",
+   "label": "ok",
    "alias": [
     "菊花",
     "胎菊",
     "贡菊"
    ],
-   "why": "APHIS 旅客页面没有单独写菊花，我们没查到明确规定。",
-   "why_en": "The APHIS traveler pages do not mention chrysanthemum, and we found no specific rule.",
+   "why": "ACIR 对菊花属的干制品写明不需要许可证，到港检查。",
+   "why_en": "ACIR says dried Chrysanthemum products need no permit and are inspected at the port.",
    "tip": null,
    "verified": "2026-12-08",
    "sources": [
     {
      "agency": "USDA APHIS",
-     "title": "Agricultural Commodity Import Requirements (ACIR)",
+     "title": "ACIR: Dried Products from the Asterales Order from All Countries into All Ports Doc 1",
      "url": "https://acir.aphis.usda.gov/s/",
-     "quotes": []
+     "quotes": [
+      "No permit is required for this commodity.",
+      "This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 319.56-3."
+     ],
+     "published": "2026-09-18",
+     "acir": true
     }
    ],
    "py": [
@@ -3477,6 +3526,17 @@
       "The following dried products are generally allowed but you must declare and present them to U.S. Customs and Border Protection for inspection:",
       "Beans"
      ]
+    },
+    {
+     "agency": "USDA APHIS",
+     "title": "ACIR: Dried Seed from the Fabaceae Family (Except Lentils, Chickpeas, Faba Beans, Soybean, Sweet Pea, Vetch, Peanut) from All Countries into All Ports Doc 1",
+     "url": "https://acir.aphis.usda.gov/s/",
+     "quotes": [
+      "No permit is required for this commodity.",
+      "This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 319.56-3."
+     ],
+     "published": "2026-10-27",
+     "acir": true
     }
    ],
    "py": [
@@ -3520,6 +3580,18 @@
      "quotes": [
       "Nuts are allowed entry if they have been boiled, cooked, ground, oven dried, pureed, roasted, or steamed."
      ]
+    },
+    {
+     "agency": "USDA APHIS",
+     "title": "ACIR: Chestnuts and Acorns with Additional Processing from All Countries into All Ports",
+     "url": "https://acir.aphis.usda.gov/s/",
+     "quotes": [
+      "No permit is required for this commodity.",
+      "This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 319.56-3.",
+      "The following are admissible only in commercial consignments: Commodities preserved in liquid (e.g."
+     ],
+     "published": "2025-09-18",
+     "acir": true
     }
    ],
    "py": [
@@ -3542,14 +3614,14 @@
    "zh": "生板栗",
    "en": "Raw chestnuts",
    "cat": "dried",
-   "label": "depends",
+   "label": "banned",
    "alias": [
     "鲜栗子",
     "生栗子"
    ],
-   "why": "APHIS 干货清单特意把栗子排除在外，生坚果要另外咨询。",
-   "why_en": "APHIS excludes chestnuts from its dried nut list, and raw nuts need a separate inquiry.",
-   "tip": "建议不带。",
+   "why": "ACIR 写明生栗子要事先申请进口许可证，入境时还要熏蒸，中国在名单里。没有许可证的旅客带不进来。",
+   "why_en": "ACIR requires an import permit and fumigation on arrival for raw chestnuts from China. Travelers without a permit cannot bring them.",
+   "tip": null,
    "verified": "2026-12-08",
    "sources": [
     {
@@ -3562,11 +3634,15 @@
     },
     {
      "agency": "USDA APHIS",
-     "title": "International Traveler: Coffee, Teas, Honey, Nuts, and Spices",
-     "url": "https://www.aphis.usda.gov/traveling-with-ag-products/coffee-tea-honey-nuts-spices",
+     "title": "ACIR: Shelled or Unshelled Chestnut from All Countries except Canada, Chile, North Korea, South Korea and Mexico into All Ports except Guam and CNMI",
+     "url": "https://acir.aphis.usda.gov/s/",
      "quotes": [
-      "For guidance on whether certain nuts prepared in other ways (for instance, raw, blanched, or in shells/husks) may enter and under which conditions, please contact USDA’s Plant Import Information Line"
-     ]
+      "An Import Permit is required.",
+      "This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 319.56-3.",
+      "T101-t-1 (Methyl Bromide Fumigation, Tarp or Chamber) : The consignment must be treated upon arrival using treatments T101-t-1."
+     ],
+     "published": "2026-12-07",
+     "acir": true
     }
    ],
    "py": [
@@ -3641,7 +3717,7 @@
    ],
    "why": "炒熟的花生属于加热过的坚果，允许入境。",
    "why_en": "Roasted peanuts count as cooked nuts.",
-   "tip": "生花生要看 ACIR，建议带熟的。",
+   "tip": "生花生不行，见生花生。",
    "verified": "2026-12-08",
    "sources": [
     {
@@ -3651,6 +3727,17 @@
      "quotes": [
       "Nuts are allowed entry if they have been boiled, cooked, ground, oven dried, pureed, roasted, or steamed."
      ]
+    },
+    {
+     "agency": "USDA APHIS",
+     "title": "ACIR: Roasted Peanuts from All Countries into All Ports",
+     "url": "https://acir.aphis.usda.gov/s/",
+     "quotes": [
+      "No permit is required for this commodity.",
+      "This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 319.56-3."
+     ],
+     "published": "2022-09-06",
+     "acir": true
     }
    ],
    "py": [
@@ -3673,16 +3760,15 @@
    "zh": "瓜子",
    "en": "Roasted sunflower seeds",
    "cat": "dried",
-   "label": "depends",
+   "label": "ok",
    "alias": [
     "葵花籽",
     "恰恰瓜子",
-    "西瓜子",
-    "南瓜子"
+    "炒瓜子"
    ],
-   "why": "炒熟的瓜子一般按加热坚果看待；但 APHIS 提醒很多蔬果种子不能带，生的更不行。",
-   "why_en": "Roasted seeds are usually treated like cooked nuts, but APHIS warns that many fruit and vegetable seeds are not allowed.",
-   "tip": null,
+   "why": "ACIR 对炒熟的葵花籽写明不需要许可证，到港检查。",
+   "why_en": "ACIR says roasted sunflower seeds need no permit and are inspected at the port.",
+   "tip": "西瓜子、南瓜子不在这份文件里，我们没查到。",
    "verified": "2026-12-08",
    "sources": [
     {
@@ -3690,24 +3776,32 @@
      "title": "International Traveler: Coffee, Teas, Honey, Nuts, and Spices",
      "url": "https://www.aphis.usda.gov/traveling-with-ag-products/coffee-tea-honey-nuts-spices",
      "quotes": [
-      "Nuts are allowed entry if they have been boiled, cooked, ground, oven dried, pureed, roasted, or steamed.",
-      "Most dried spices can be imported except for orange, lemon, lime, and other citrus leaves and seeds, and many vegetable and fruit seeds."
+      "Nuts are allowed entry if they have been boiled, cooked, ground, oven dried, pureed, roasted, or steamed."
      ]
+    },
+    {
+     "agency": "USDA APHIS",
+     "title": "ACIR: Roasted Sunflower Seed from All Countries into All Ports",
+     "url": "https://acir.aphis.usda.gov/s/",
+     "quotes": [
+      "No permit is required for this commodity.",
+      "This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 319.56-3."
+     ],
+     "published": "2025-09-17",
+     "acir": true
     }
    ],
    "py": [
     "guazi",
     "kuihuazi",
     "qiaqiaguazi",
-    "xiguazi",
-    "nanguazi"
+    "chaoguazi"
    ],
    "pyi": [
     "gz",
     "khz",
     "qqgz",
-    "xgz",
-    "ngz"
+    "cgz"
    ]
   },
   {
@@ -3715,14 +3809,14 @@
    "zh": "核桃",
    "en": "Walnuts in shell",
    "cat": "dried",
-   "label": "depends",
+   "label": "ok",
    "alias": [
     "山核桃",
     "纸皮核桃",
     "核桃仁"
    ],
-   "why": "带壳的生坚果要另外咨询 APHIS；炒熟的核桃仁属于加热坚果，可以。",
-   "why_en": "Raw nuts in shell need a separate inquiry. Roasted kernels count as cooked nuts.",
+   "why": "ACIR 对带壳坚果写明不需要许可证，到港检查，前提是外面那层青皮已经去掉。",
+   "why_en": "ACIR says nuts in shell without the fleshy husk need no permit and are inspected at the port.",
    "tip": null,
    "verified": "2026-12-08",
    "sources": [
@@ -3731,9 +3825,19 @@
      "title": "International Traveler: Coffee, Teas, Honey, Nuts, and Spices",
      "url": "https://www.aphis.usda.gov/traveling-with-ag-products/coffee-tea-honey-nuts-spices",
      "quotes": [
-      "For guidance on whether certain nuts prepared in other ways (for instance, raw, blanched, or in shells/husks) may enter and under which conditions, please contact USDA’s Plant Import Information Line",
       "Nuts are allowed entry if they have been boiled, cooked, ground, oven dried, pureed, roasted, or steamed."
      ]
+    },
+    {
+     "agency": "USDA APHIS",
+     "title": "ACIR: Nuts in Shell from All Countries into All Ports",
+     "url": "https://acir.aphis.usda.gov/s/",
+     "quotes": [
+      "No permit is required for this commodity.",
+      "This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 319.56-3."
+     ],
+     "published": "2026-03-05",
+     "acir": true
     }
    ],
    "py": [
@@ -3761,8 +3865,8 @@
     "小米",
     "五常大米"
    ],
-   "why": "CBP 明说大米容易带虫，最好别带。",
-   "why_en": "CBP says rice can often harbor insects and it is best to avoid bringing it.",
+   "why": "ACIR 写明碾过的大米不需要许可证，但会抽查杂质；CBP 也说大米容易带虫，最好别带。",
+   "why_en": "ACIR says milled rice needs no permit but is checked for hulls, and CBP says it is best to avoid bringing rice.",
    "tip": "建议不带。",
    "verified": "2026-12-08",
    "sources": [
@@ -3773,6 +3877,18 @@
      "quotes": [
       "Because rice can often harbor insects, it is best to avoid bringing it into the United States."
      ]
+    },
+    {
+     "agency": "USDA APHIS",
+     "title": "ACIR: Rice Products, (Milled / Crushed or Husked or Polished, Uncooked) from Khapra Beetle Free Countries into All Ports",
+     "url": "https://acir.aphis.usda.gov/s/",
+     "quotes": [
+      "No permit is required for this commodity.",
+      "This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 319.55",
+      "If there are 28 or fewer contaminant hulls (including whole seeds) in a quart sample the consignment may be admissible."
+     ],
+     "published": "2024-04-01",
+     "acir": true
     }
    ],
    "py": [
@@ -3801,8 +3917,8 @@
     "黑枸杞",
     "wolfberry"
    ],
-   "why": "干果大多要满足特殊条件，旅客页面没有点名枸杞。",
-   "why_en": "Most dried fruit needs special clearance, and the traveler pages do not name goji.",
+   "why": "ACIR 有枸杞的加工品文件，但覆盖的是煮过、磨粉、腌渍这些状态，单纯晒干的枸杞不在里面，所以算没查到。",
+   "why_en": "ACIR covers cooked, ground or pickled goji, but plain dried goji berries are not among the listed states.",
    "tip": null,
    "verified": "2026-12-08",
    "sources": [
@@ -3829,23 +3945,28 @@
    "zh": "红枣",
    "en": "Dried red dates",
    "cat": "dried",
-   "label": "unknown",
+   "label": "ok",
    "alias": [
     "大枣",
     "和田大枣",
     "枣",
     "jujube"
    ],
-   "why": "APHIS 允许清单里的 dates 是椰枣，红枣是另一种植物，旅客页面没写。",
-   "why_en": "The \"dates\" on the APHIS list are date palm fruit. Jujube is a different plant and is not named.",
+   "why": "ACIR 对枣属的干制品写明不需要许可证，到港检查。",
+   "why_en": "ACIR says dried jujube needs no permit and is inspected at the port.",
    "tip": null,
    "verified": "2026-12-08",
    "sources": [
     {
      "agency": "USDA APHIS",
-     "title": "Agricultural Commodity Import Requirements (ACIR)",
+     "title": "ACIR: Dried Products from the Rosales Order from All Countries into All Ports Doc 2",
      "url": "https://acir.aphis.usda.gov/s/",
-     "quotes": []
+     "quotes": [
+      "No permit is required for this commodity.",
+      "This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 319.56-3."
+     ],
+     "published": "2026-10-14",
+     "acir": true
     }
    ],
    "py": [
@@ -3866,35 +3987,43 @@
    "zh": "桂圆干",
    "en": "Dried longan",
    "cat": "dried",
-   "label": "unknown",
+   "label": "ok",
    "alias": [
     "龙眼干",
     "桂圆肉",
-    "桂圆"
+    "桂圆",
+    "荔枝干"
    ],
-   "why": "干果大多要满足特殊条件，旅客页面没有点名桂圆。",
-   "why_en": "Most dried fruit needs special clearance, and longan is not named.",
+   "why": "ACIR 对龙眼、荔枝的干制品写明不需要许可证，到港检查。",
+   "why_en": "ACIR says dried longan and lychee need no permit and are inspected at the port.",
    "tip": null,
    "verified": "2026-12-08",
    "sources": [
     {
      "agency": "USDA APHIS",
-     "title": "Agricultural Commodity Import Requirements (ACIR)",
+     "title": "ACIR: Dried Products from the Sapindales Order (except Rutaceae and Mango) from All Countries into All Ports Doc 1",
      "url": "https://acir.aphis.usda.gov/s/",
-     "quotes": []
+     "quotes": [
+      "No permit is required for this commodity.",
+      "This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 319.56-3."
+     ],
+     "published": "2026-08-27",
+     "acir": true
     }
    ],
    "py": [
     "guiyuangan",
     "longyangan",
     "guiyuanrou",
-    "guiyuan"
+    "guiyuan",
+    "lizhigan"
    ],
    "pyi": [
     "gyg",
     "lyg",
     "gyr",
-    "gy"
+    "gy",
+    "lzg"
    ]
   },
   {
@@ -3902,21 +4031,26 @@
    "zh": "莲子",
    "en": "Dried lotus seeds",
    "cat": "dried",
-   "label": "unknown",
+   "label": "ok",
    "alias": [
     "湘莲",
     "莲子芯"
    ],
-   "why": "旅客页面没有点名莲子。",
-   "why_en": "The traveler pages do not name lotus seeds.",
+   "why": "ACIR 对莲的干制品写明不需要许可证，到港检查。",
+   "why_en": "ACIR says dried lotus seeds need no permit and are inspected at the port.",
    "tip": null,
    "verified": "2026-12-08",
    "sources": [
     {
      "agency": "USDA APHIS",
-     "title": "Agricultural Commodity Import Requirements (ACIR)",
+     "title": "ACIR: Dried Products of Various Kinds from All Countries into All Ports Doc 1",
      "url": "https://acir.aphis.usda.gov/s/",
-     "quotes": []
+     "quotes": [
+      "No permit is required for this commodity.",
+      "This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 319.56-3."
+     ],
+     "published": "2026-10-27",
+     "acir": true
     }
    ],
    "py": [
@@ -3935,21 +4069,26 @@
    "zh": "银耳",
    "en": "Dried white fungus",
    "cat": "dried",
-   "label": "unknown",
+   "label": "ok",
    "alias": [
     "白木耳",
     "雪耳"
    ],
-   "why": "ACIR 食用菌文件的物种列表里没有银耳，我们没查到明确规定。",
-   "why_en": "White fungus is not in the species list of the ACIR edible fungi document.",
+   "why": "ACIR 食用菌文件写明银耳不需要许可证，到港检查。",
+   "why_en": "ACIR lists white fungus among edible fungi needing no permit, subject to inspection.",
    "tip": null,
    "verified": "2026-12-08",
    "sources": [
     {
      "agency": "USDA APHIS",
-     "title": "Agricultural Commodity Import Requirements (ACIR)",
+     "title": "ACIR: Edible Mushroom, Truffle, Matsutake, and other Fungi from All Countries except Mexico into All Ports Doc 2",
      "url": "https://acir.aphis.usda.gov/s/",
-     "quotes": []
+     "quotes": [
+      "No permit is required for this commodity.",
+      "This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 330.105"
+     ],
+     "published": "2026-06-22",
+     "acir": true
     }
    ],
    "py": [
@@ -3968,22 +4107,27 @@
    "zh": "笋干",
    "en": "Dried bamboo shoots",
    "cat": "dried",
-   "label": "unknown",
+   "label": "ok",
    "alias": [
     "笋",
     "玉兰片",
     "扁尖"
    ],
-   "why": "干蔬菜大多要满足特殊条件，旅客页面没有点名笋干。",
-   "why_en": "Most dried vegetables need special clearance, and bamboo shoots are not named.",
+   "why": "ACIR 对加工过的竹笋写明不需要许可证，到港检查。",
+   "why_en": "ACIR says processed bamboo shoots need no permit and are inspected at the port.",
    "tip": null,
    "verified": "2026-12-08",
    "sources": [
     {
      "agency": "USDA APHIS",
-     "title": "Agricultural Commodity Import Requirements (ACIR)",
+     "title": "ACIR: Processed Bamboo (Leaf, Shoot) from All Countries into All Ports Doc 2",
      "url": "https://acir.aphis.usda.gov/s/",
-     "quotes": []
+     "quotes": [
+      "No permit is required for this commodity.",
+      "This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 319.56-3."
+     ],
+     "published": "2025-03-04",
+     "acir": true
     }
    ],
    "py": [
@@ -4042,21 +4186,26 @@
    "zh": "柿饼",
    "en": "Dried persimmon",
    "cat": "dried",
-   "label": "unknown",
+   "label": "ok",
    "alias": [
     "柿子饼",
     "富平柿饼"
    ],
-   "why": "干果大多要满足特殊条件，旅客页面没有点名柿饼。",
-   "why_en": "Most dried fruit needs special clearance, and persimmon is not named.",
+   "why": "ACIR 对柿子的干制品写明不需要许可证，到港检查。",
+   "why_en": "ACIR says dried persimmon needs no permit and is inspected at the port.",
    "tip": null,
    "verified": "2026-12-08",
    "sources": [
     {
      "agency": "USDA APHIS",
-     "title": "Agricultural Commodity Import Requirements (ACIR)",
+     "title": "ACIR: Dried Products from the Ericales Order from All Countries into All Ports Doc 1",
      "url": "https://acir.aphis.usda.gov/s/",
-     "quotes": []
+     "quotes": [
+      "No permit is required for this commodity.",
+      "This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 319.56-3."
+     ],
+     "published": "2025-10-20",
+     "acir": true
     }
    ],
    "py": [
@@ -4075,22 +4224,27 @@
    "zh": "芝麻",
    "en": "Sesame seeds",
    "cat": "dried",
-   "label": "unknown",
+   "label": "ok",
    "alias": [
     "黑芝麻",
     "白芝麻",
     "芝麻粉"
    ],
-   "why": "生芝麻是种子，旅客页面没有点名；磨成粉或炒熟的另说。",
-   "why_en": "Raw sesame is a seed and is not named. Ground or roasted sesame is a different case.",
+   "why": "ACIR 对芝麻写明不需要许可证，到港检查。",
+   "why_en": "ACIR says sesame seed needs no permit and is inspected at the port.",
    "tip": null,
    "verified": "2026-12-08",
    "sources": [
     {
      "agency": "USDA APHIS",
-     "title": "Agricultural Commodity Import Requirements (ACIR)",
+     "title": "ACIR: Dried and Processed Seed from the Lamiales Order from All Countries into All Ports Doc 2",
      "url": "https://acir.aphis.usda.gov/s/",
-     "quotes": []
+     "quotes": [
+      "No permit is required for this commodity.",
+      "This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 319.56-3."
+     ],
+     "published": "2026-07-22",
+     "acir": true
     }
    ],
    "py": [
@@ -4111,22 +4265,27 @@
    "zh": "海带",
    "en": "Dried kelp",
    "cat": "dried",
-   "label": "unknown",
+   "label": "ok",
    "alias": [
     "昆布",
     "海带丝",
     "裙带菜"
    ],
-   "why": "海带是藻类，旅客页面没有单独写。",
-   "why_en": "Kelp is an alga, and the traveler pages do not mention it.",
+   "why": "ACIR 对晒干或加工过的藻类写明不需要许可证，APHIS 不限制进口。",
+   "why_en": "ACIR says APHIS does not restrict dried or processed algae and seaweed.",
    "tip": null,
    "verified": "2026-12-08",
    "sources": [
     {
      "agency": "USDA APHIS",
-     "title": "Agricultural Commodity Import Requirements (ACIR)",
+     "title": "ACIR: Cooked, Dried, Frozen, and other Processed Algae, Seaweed from All Countries into All Ports",
      "url": "https://acir.aphis.usda.gov/s/",
-     "quotes": []
+     "quotes": [
+      "No permit is required for this commodity.",
+      "APHIS does not restrict the importation of this commodity."
+     ],
+     "published": "2026-06-26",
+     "acir": true
     }
    ],
    "py": [
@@ -4185,18 +4344,17 @@
    "zh": "人参",
    "en": "Dried ginseng",
    "cat": "tcm",
-   "label": "depends",
+   "label": "ok",
    "alias": [
     "干人参",
     "高丽参",
-    "西洋参",
-    "花旗参",
+    "红参",
     "参片",
     "人参茶"
    ],
-   "why": "商业包装、可直接煮泡的人参茶写明允许；整根干参旅客页面没写，官员判断。",
-   "why_en": "Packaged ready-to-steep ginseng tea is allowed. Whole dried roots are not named, so the officer decides.",
-   "tip": "野山参可能涉及濒危物种保护。",
+   "why": "ACIR 写明亚洲人参整根、切片或磨粉不需要许可证，到港检查。",
+   "why_en": "ACIR says whole, sliced or ground Asian ginseng needs no permit and is inspected at the port.",
+   "tip": "西洋参属于濒危物种公约保护的品种，规定不同，不在这一条里。",
    "verified": "2026-12-08",
    "sources": [
     {
@@ -4206,14 +4364,25 @@
      "quotes": [
       "Herbal tea products containing ginseng or goldenseal are permitted, subject to inspection, if commercially packaged and ready to be boiled, steeped, or microwaved in liquid."
      ]
+    },
+    {
+     "agency": "USDA APHIS",
+     "title": "ACIR: Processed Ginseng or Goldenseal (Roots) from All Countries into All Ports",
+     "url": "https://acir.aphis.usda.gov/s/",
+     "quotes": [
+      "Whole, Sliced, Ground, or Fully Manufactured from All Countries Except Russia",
+      "No permit is required for this commodity.",
+      "This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 319.56-3."
+     ],
+     "published": "2026-09-30",
+     "acir": true
     }
    ],
    "py": [
     "renshen",
     "ganrenshen",
     "gaolishen",
-    "xiyangshen",
-    "huaqican",
+    "hongcan",
     "canpian",
     "renshencha"
    ],
@@ -4221,8 +4390,7 @@
     "rs",
     "grs",
     "gls",
-    "xys",
-    "hqc",
+    "hc",
     "cp",
     "rsc"
    ]
@@ -4232,21 +4400,26 @@
    "zh": "当归",
    "en": "Dong quai root",
    "cat": "tcm",
-   "label": "unknown",
+   "label": "ok",
    "alias": [
     "当归片",
     "归头"
    ],
-   "why": "旅客页面没有点名当归。",
-   "why_en": "The traveler pages do not name dong quai.",
+   "why": "ACIR 对当归属的干制品写明不需要许可证，到港检查。",
+   "why_en": "ACIR says dried Angelica products need no permit and are inspected at the port.",
    "tip": null,
    "verified": "2026-12-08",
    "sources": [
     {
      "agency": "USDA APHIS",
-     "title": "Agricultural Commodity Import Requirements (ACIR)",
+     "title": "ACIR: Dried Products from the Apiales Order from All Countries into All Ports Doc 1",
      "url": "https://acir.aphis.usda.gov/s/",
-     "quotes": []
+     "quotes": [
+      "No permit is required for this commodity.",
+      "This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 319.56-3."
+     ],
+     "published": "2026-09-01",
+     "acir": true
     }
    ],
    "py": [
@@ -4265,21 +4438,27 @@
    "zh": "黄芪",
    "en": "Astragalus root",
    "cat": "tcm",
-   "label": "unknown",
+   "label": "ok",
    "alias": [
     "北芪",
     "黄芪片"
    ],
-   "why": "旅客页面没有点名黄芪。",
-   "why_en": "The traveler pages do not name astragalus.",
+   "why": "ACIR 对黄芪属的干制品写明不需要许可证，到港检查。",
+   "why_en": "ACIR says dried Astragalus products need no permit and are inspected at the port.",
    "tip": null,
    "verified": "2026-12-08",
    "sources": [
     {
      "agency": "USDA APHIS",
-     "title": "Agricultural Commodity Import Requirements (ACIR)",
+     "title": "ACIR: Dried and Processed Products from the Fabaceae Family from All Countries into All Ports Doc 2",
      "url": "https://acir.aphis.usda.gov/s/",
-     "quotes": []
+     "quotes": [
+      "No permit is required for this commodity.",
+      "This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 319.56-3.",
+      "The following are admissible only in commercial consignments: Commodities preserved in liquid (e.g."
+     ],
+     "published": "2026-10-27",
+     "acir": true
     }
    ],
    "py": [
@@ -4305,7 +4484,7 @@
    ],
    "why": "虫草同时涉及真菌和昆虫，我们没查到旅客适用的明确规定。",
    "why_en": "Cordyceps involves both a fungus and an insect, and we found no traveler rule.",
-   "tip": "虫草花是另一种人工培育的菌，ACIR 食用菌文件列了 Cordyceps militaris。",
+   "tip": "虫草花是另一种人工培育的菌，见虫草花。",
    "verified": "2026-12-08",
    "sources": [
     {
@@ -4664,11 +4843,11 @@
    "alias": [
     "妃子笑",
     "桂味",
-    "龙眼",
+    "鲜龙眼",
     "鲜桂圆"
    ],
-   "why": "新鲜水果几乎都不能入境。",
-   "why_en": "Almost all fresh fruit is prohibited.",
+   "why": "新鲜荔枝要进口许可证和冷处理，只走商业渠道，旅客带不了。",
+   "why_en": "Fresh lychee from China needs an import permit and cold treatment, so travelers cannot bring it.",
    "tip": null,
    "verified": "2026-12-08",
    "sources": [
@@ -4679,20 +4858,31 @@
      "quotes": [
       "Almost all fresh fruits and vegetables (whole or cut) are prohibited from entering the United States because of the potential pest and disease risks to American agriculture."
      ]
+    },
+    {
+     "agency": "USDA APHIS",
+     "title": "ACIR: Litchi (Cluster of fruit, Fruit) from China into All Ports Except Florida",
+     "url": "https://acir.aphis.usda.gov/s/",
+     "quotes": [
+      "An Import Permit is required.",
+      "This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 319.56-3."
+     ],
+     "published": "2026-04-29",
+     "acir": true
     }
    ],
    "py": [
     "lizhi",
     "feizixiao",
     "guiwei",
-    "longyan",
+    "xianlongyan",
     "xianguiyuan"
    ],
    "pyi": [
     "lz",
     "fzx",
     "gw",
-    "ly",
+    "xly",
     "xgy"
    ]
   },
@@ -4749,8 +4939,8 @@
     "库尔勒香梨",
     "雪梨"
    ],
-   "why": "新鲜水果几乎都不能由旅客带入。",
-   "why_en": "Almost all fresh fruit is prohibited for travelers.",
+   "why": "中国鸭梨只允许有许可证的商业货物进口，旅客带不了。",
+   "why_en": "Ya pears from China are allowed only as permitted commercial shipments.",
    "tip": null,
    "verified": "2026-12-08",
    "sources": [
@@ -4761,6 +4951,18 @@
      "quotes": [
       "Almost all fresh fruits and vegetables (whole or cut) are prohibited from entering the United States because of the potential pest and disease risks to American agriculture."
      ]
+    },
+    {
+     "agency": "USDA APHIS",
+     "title": "ACIR: Ya Pear (Fruit) from China into All Ports",
+     "url": "https://acir.aphis.usda.gov/s/",
+     "quotes": [
+      "An Import Permit is required.",
+      "This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 319.56-3.",
+      "Commercial Consignments Only"
+     ],
+     "published": "2025-12-15",
+     "acir": true
     }
    ],
    "py": [
@@ -4778,20 +4980,19 @@
    ]
   },
   {
-   "slug": "fresh-ginger-garlic",
-   "zh": "生姜大蒜",
-   "en": "Fresh ginger and garlic",
+   "slug": "fresh-garlic",
+   "zh": "大蒜",
+   "en": "Fresh garlic",
    "cat": "fresh",
    "label": "banned",
    "alias": [
     "大蒜",
-    "生姜",
     "蒜头",
-    "葱",
-    "新鲜蔬菜"
+    "独头蒜",
+    "紫皮蒜"
    ],
-   "why": "新鲜蔬菜几乎都不能入境。",
-   "why_en": "Almost all fresh vegetables are prohibited.",
+   "why": "中国的带皮大蒜没有进口准入，禁止入境。剥好皮、没有外衣的蒜瓣例外，要检查。",
+   "why_en": "Unpeeled garlic from China has no market access and is prohibited. Fully peeled cloves are the exception.",
    "tip": null,
    "verified": "2026-12-08",
    "sources": [
@@ -4802,23 +5003,29 @@
      "quotes": [
       "Almost all fresh fruits and vegetables (whole or cut) are prohibited from entering the United States because of the potential pest and disease risks to American agriculture."
      ]
+    },
+    {
+     "agency": "USDA APHIS",
+     "title": "ACIR: Garlic (Fresh, All Plant Parts) from Inadmissible Countries into All Ports",
+     "url": "https://acir.aphis.usda.gov/s/",
+     "quotes": [
+      "This commodity does not currently have market access from the countries listed in this document."
+     ],
+     "published": "2025-08-05",
+     "acir": true
     }
    ],
    "py": [
-    "shengjiangdasuan",
     "dasuan",
-    "shengjiang",
     "suantou",
-    "cong",
-    "xinxianshucai"
+    "dutousuan",
+    "zipisuan"
    ],
    "pyi": [
-    "sjds",
     "ds",
-    "sj",
     "st",
-    "c",
-    "xxsc"
+    "dts",
+    "zps"
    ]
   },
   {
@@ -5690,21 +5897,26 @@
    "zh": "山楂干",
    "en": "Dried hawthorn",
    "cat": "tcm",
-   "label": "unknown",
+   "label": "ok",
    "alias": [
     "山楂",
     "干山楂片"
    ],
-   "why": "旅客页面没有点名山楂干，干果大多要满足特殊条件。",
-   "why_en": "Dried hawthorn is not named, and most dried fruit needs special clearance.",
+   "why": "ACIR 对山楂属的干制品写明不需要许可证，到港检查。",
+   "why_en": "ACIR says dried hawthorn needs no permit and is inspected at the port.",
    "tip": null,
    "verified": "2026-12-08",
    "sources": [
     {
      "agency": "USDA APHIS",
-     "title": "Agricultural Commodity Import Requirements (ACIR)",
+     "title": "ACIR: Dried Products from the Rosales Order from All Countries into All Ports Doc 1",
      "url": "https://acir.aphis.usda.gov/s/",
-     "quotes": []
+     "quotes": [
+      "No permit is required for this commodity.",
+      "This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 319.56-3."
+     ],
+     "published": "2026-10-14",
+     "acir": true
     }
    ],
    "py": [
@@ -5723,21 +5935,26 @@
    "zh": "百合干",
    "en": "Dried lily bulb",
    "cat": "tcm",
-   "label": "unknown",
+   "label": "ok",
    "alias": [
     "兰州百合",
     "干百合"
    ],
-   "why": "旅客页面没有点名百合干。",
-   "why_en": "Dried lily bulb is not named.",
+   "why": "ACIR 对百合属的干制品写明不需要许可证，到港检查。",
+   "why_en": "ACIR says dried lily products need no permit and are inspected at the port.",
    "tip": null,
    "verified": "2026-12-08",
    "sources": [
     {
      "agency": "USDA APHIS",
-     "title": "Agricultural Commodity Import Requirements (ACIR)",
+     "title": "ACIR: Dried Products from the Liliales Order from All Countries into All Ports Doc 1",
      "url": "https://acir.aphis.usda.gov/s/",
-     "quotes": []
+     "quotes": [
+      "No permit is required for this commodity.",
+      "This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 319.56-3."
+     ],
+     "published": "2026-10-21",
+     "acir": true
     }
    ],
    "py": [
@@ -5756,22 +5973,28 @@
    "zh": "山药干",
    "en": "Dried Chinese yam",
    "cat": "tcm",
-   "label": "unknown",
+   "label": "ok",
    "alias": [
     "淮山",
     "山药片",
     "怀山药"
    ],
-   "why": "旅客页面没有点名山药干。",
-   "why_en": "Dried Chinese yam is not named.",
+   "why": "ACIR 对晒干或加工过的山药写明不需要许可证，到港检查。",
+   "why_en": "ACIR says dried or processed yam needs no permit and is inspected at the port.",
    "tip": null,
    "verified": "2026-12-08",
    "sources": [
     {
      "agency": "USDA APHIS",
-     "title": "Agricultural Commodity Import Requirements (ACIR)",
+     "title": "ACIR: Cooked, Dried, and other Processed Yam from All Countries into All Ports",
      "url": "https://acir.aphis.usda.gov/s/",
-     "quotes": []
+     "quotes": [
+      "No permit is required for this commodity.",
+      "This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 319.56-3.",
+      "The following are admissible only in commercial consignments: Commodities preserved in liquid (e.g."
+     ],
+     "published": "2022-05-10",
+     "acir": true
     }
    ],
    "py": [
@@ -5820,6 +6043,144 @@
     "jn",
     "lz",
     "mj"
+   ]
+  },
+  {
+   "slug": "raw-peanuts",
+   "zh": "生花生",
+   "en": "Raw peanuts",
+   "cat": "dried",
+   "label": "banned",
+   "alias": [
+    "带壳花生",
+    "生花生米",
+    "红皮花生"
+   ],
+   "why": "ACIR 把中国列在生花生不准进口的国家名单里，禁止入境。",
+   "why_en": "ACIR lists China among countries whose raw peanuts are prohibited.",
+   "tip": null,
+   "verified": "2026-12-08",
+   "sources": [
+    {
+     "agency": "USDA APHIS",
+     "title": "ACIR: Peanuts (raw) from Inadmissible Countries into All Ports",
+     "url": "https://acir.aphis.usda.gov/s/",
+     "quotes": [
+      "Alerts: No imports are authorized.",
+      "Consignments of this commodity are prohibited entry."
+     ],
+     "published": "2026-08-14",
+     "acir": true
+    }
+   ],
+   "py": [
+    "shenghuasheng",
+    "daikehuasheng",
+    "shenghuashengmi",
+    "hongpihuasheng"
+   ],
+   "pyi": [
+    "shs",
+    "dkhs",
+    "shsm",
+    "hphs"
+   ]
+  },
+  {
+   "slug": "fresh-ginger",
+   "zh": "生姜",
+   "en": "Fresh ginger",
+   "cat": "fresh",
+   "label": "depends",
+   "alias": [
+    "姜",
+    "老姜",
+    "鲜姜",
+    "仔姜"
+   ],
+   "why": "APHIS 旅客页面说新鲜蔬菜几乎都不行，但 ACIR 有中国生姜的专门文件，写明不需要许可证、到港检查。带了就申报，由官员决定。",
+   "why_en": "The traveler page says almost all fresh vegetables are prohibited, but ACIR has a China ginger document with no permit, subject to inspection.",
+   "tip": null,
+   "verified": "2026-12-08",
+   "sources": [
+    {
+     "agency": "USDA APHIS",
+     "title": "International Traveler: Fruits and Vegetables",
+     "url": "https://www.aphis.usda.gov/traveling-with-ag-products/fruits-vegetables",
+     "quotes": [
+      "Almost all fresh fruits and vegetables (whole or cut) are prohibited from entering the United States because of the potential pest and disease risks to American agriculture."
+     ]
+    },
+    {
+     "agency": "USDA APHIS",
+     "title": "ACIR: Ginger (Rhizome, Root) from China into All Ports",
+     "url": "https://acir.aphis.usda.gov/s/",
+     "quotes": [
+      "No permit is required for this commodity.",
+      "This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 319.56-3.",
+      "Commercial consignments of ginger from China must be accompanied by a phytosanitary certificate issued by the National Plant Protection Organization (NPPO) of China."
+     ],
+     "published": "2025-04-15",
+     "acir": true
+    }
+   ],
+   "py": [
+    "shengjiang",
+    "jiang",
+    "laojiang",
+    "xianjiang",
+    "zaijiang"
+   ],
+   "pyi": [
+    "sj",
+    "j",
+    "lj",
+    "xj",
+    "zj"
+   ]
+  },
+  {
+   "slug": "fresh-vegetables",
+   "zh": "新鲜蔬菜",
+   "en": "Fresh vegetables",
+   "cat": "fresh",
+   "label": "banned",
+   "alias": [
+    "蔬菜",
+    "葱",
+    "青菜",
+    "辣椒",
+    "香菜"
+   ],
+   "why": "几乎所有新鲜蔬菜都不能入境。",
+   "why_en": "Almost all fresh vegetables are prohibited.",
+   "tip": null,
+   "verified": "2026-12-08",
+   "sources": [
+    {
+     "agency": "USDA APHIS",
+     "title": "International Traveler: Fruits and Vegetables",
+     "url": "https://www.aphis.usda.gov/traveling-with-ag-products/fruits-vegetables",
+     "quotes": [
+      "Almost all fresh fruits and vegetables (whole or cut) are prohibited from entering the United States because of the potential pest and disease risks to American agriculture."
+     ]
+    }
+   ],
+   "py": [
+    "xinxianshucai",
+    "shucai",
+    "cong",
+    "qingcai",
+    "lajiao",
+    "xiangcai"
+   ],
+   "pyi": [
+    "xxsc",
+    "sc",
+    "c",
+    "qc",
+    "lj",
+    "xc"
    ]
   }
  ]

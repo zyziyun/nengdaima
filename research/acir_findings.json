@@ -1,0 +1,757 @@
+[
+  {
+    "item": "goji berry dried",
+    "found": true,
+    "doc_name": "Processed Products from the Solanales Order (except Capsicum) from All Countries except Canada into All Ports Doc 1",
+    "published_date": "11/19/2026",
+    "covers_china": true,
+    "processed_states": [
+      "Cooked",
+      "Extracted",
+      "Ground",
+      "Pickled",
+      "Preserved in Liquid",
+      "Pureed",
+      "Sterilized"
+    ],
+    "requirements": [
+      "1 No permit is required for this commodity. Letter of No Permit Required is optional and may facilitate clearance of the commodity through the port of entry. To obtain a Letter of No Permit Required go to APHIS eFile and submit a PPQ587 application.",
+      "2 This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 319.56-3.",
+      "3 Produce Preserved in Liquid 3.1 The following are admissible only in commercial consignments: Commodities preserved in liquid (e.g. syrup, brine, oil, vinegar, or alcohol); Commodities immersed in water with antimicrobials, and destined for further processing",
+      "4 Canned Commodities 4.1 Canned commodities must be commercially produced, shelf stable and can come in a variety of airtight containers including glass."
+    ],
+    "plain_verdict": "conditions (Dried not listed; only cooked/ground/extracted/pureed etc. covered, no permit + inspection)",
+    "search_terms_tried": [
+      "Lycium barbarum (scientific, Country=China)",
+      "goji (common name, earlier by caller)"
+    ],
+    "notes": "Only ACIR result for Lycium barbarum with Country=China. Header lists Lycium, Lycium barbarum, Lycium chinense, Goji Berry, Wolfberry. Region: All Countries except Canada. The Processed State list does NOT include Dried, so plain dried goji berries are not covered by this or any document returned. Note title on the document page says Solanales (search table showed Solanaceae)."
+  },
+  {
+    "item": "jujube / red date dried",
+    "found": true,
+    "doc_name": "Dried Products from the Rosales Order from All Countries into All Ports Doc 2",
+    "published_date": "10/14/2026",
+    "covers_china": true,
+    "processed_states": [
+      "Dried"
+    ],
+    "requirements": [
+      "1 No permit is required for this commodity. Letter of No Permit Required is optional and may facilitate clearance of the commodity through the port of entry. To obtain a Letter of No Permit Required go to APHIS eFile and submit a PPQ587 application.",
+      "2 This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 319.56-3."
+    ],
+    "plain_verdict": "no permit + inspection",
+    "search_terms_tried": [
+      "Ziziphus jujuba (scientific, Country=China)"
+    ],
+    "notes": "Header lists Ziziphus and Ziziphus jujuba; All Plant Parts Including Seed; Intended Use Not for Planting or Propagation. Region on document: All Countries (document was also returned by ACIR search with Country = China). Fresh jujube is a separate doc: Common Jujube (Fruit) from China into Continental U.S. Ports (not opened)."
+  },
+  {
+    "item": "longan dried",
+    "found": true,
+    "doc_name": "Dried Products from the Sapindales Order (except Rutaceae and Mango) from All Countries into All Ports Doc 1",
+    "published_date": "8/27/2026",
+    "covers_china": true,
+    "processed_states": [
+      "Dried"
+    ],
+    "requirements": [
+      "1 No permit is required for this commodity. Letter of No Permit Required is optional and may facilitate clearance of the commodity through the port of entry. To obtain a Letter of No Permit Required go to APHIS eFile and submit a PPQ587 application.",
+      "2 This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 319.56-3."
+    ],
+    "plain_verdict": "no permit + inspection",
+    "search_terms_tried": [
+      "Dimocarpus longan (scientific, Country=China)"
+    ],
+    "notes": "Header lists Dimocarpus longan (Longan). Important Information 3: Commercially dried fruits are considered a sufficiently processed plant product. Region on document: All Countries (document was also returned by ACIR search with Country = China). Fresh longan is a separate doc: Longan (Cluster of fruit, Fruit) from China into All Ports Except Florida (not opened)."
+  },
+  {
+    "item": "lychee dried",
+    "found": true,
+    "doc_name": "Dried Products from the Sapindales Order (except Rutaceae and Mango) from All Countries into All Ports Doc 1",
+    "published_date": "8/27/2026",
+    "covers_china": true,
+    "processed_states": [
+      "Dried"
+    ],
+    "requirements": [
+      "1 No permit is required for this commodity. Letter of No Permit Required is optional and may facilitate clearance of the commodity through the port of entry. To obtain a Letter of No Permit Required go to APHIS eFile and submit a PPQ587 application.",
+      "2 This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 319.56-3."
+    ],
+    "plain_verdict": "no permit + inspection",
+    "search_terms_tried": [
+      "Litchi chinensis (scientific, Country=China)",
+      "Dimocarpus longan (scientific, Country=China)"
+    ],
+    "notes": "Header lists Litchi chinensis (Litchi). Same document as longan. Region on document: All Countries (document was also returned by ACIR search with Country = China)."
+  },
+  {
+    "item": "lotus seed dried",
+    "found": true,
+    "doc_name": "Dried Products of Various Kinds from All Countries into All Ports Doc 1",
+    "published_date": "10/27/2026",
+    "covers_china": true,
+    "processed_states": [
+      "Dried"
+    ],
+    "requirements": [
+      "1 No permit is required for this commodity. Letter of No Permit Required is optional and may facilitate clearance of the commodity through the port of entry. To obtain a Letter of No Permit Required go to APHIS eFile and submit a PPQ587 application.",
+      "2 This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 319.56-3."
+    ],
+    "plain_verdict": "no permit + inspection",
+    "search_terms_tried": [
+      "Nelumbo nucifera (scientific, Country=China)"
+    ],
+    "notes": "Header lists Nelumbo nucifera (Lotus, Lotus Root); Plant Part: All Plant Parts Including Seed. Region on document: All Countries (document was also returned by ACIR search with Country = China)."
+  },
+  {
+    "item": "chestnut raw/dried (shelled or unshelled)",
+    "found": true,
+    "doc_name": "Shelled or Unshelled Chestnut from All Countries except Canada, Chile, North Korea, South Korea and Mexico into All Ports except Guam and CNMI",
+    "published_date": "12/7/2026",
+    "covers_china": true,
+    "processed_states": [
+      "Dried",
+      "Fresh",
+      "Husked"
+    ],
+    "requirements": [
+      "1 An Import Permit is required. To obtain a permit, go to APHIS eFile and submit a PPQ 587 application.",
+      "2 This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 319.56-3.",
+      "3 T101-t-1 (Methyl Bromide Fumigation, Tarp or Chamber) : The consignment must be treated upon arrival using treatments T101-t-1."
+    ],
+    "plain_verdict": "permit required",
+    "search_terms_tried": [
+      "Castanea mollissima (scientific, Country=China)"
+    ],
+    "notes": "China is in the document's explicit country list. Plant Part: Seed. Important Information: Chestnuts must be husked and are allowed with or without shell; regulated for chestnut weevils and moths. Requires import permit plus methyl bromide fumigation on arrival."
+  },
+  {
+    "item": "chestnut roasted/cooked",
+    "found": true,
+    "doc_name": "Chestnuts and Acorns with Additional Processing from All Countries into All Ports",
+    "published_date": "9/18/2025",
+    "covers_china": true,
+    "processed_states": [
+      "Boiled",
+      "Cooked",
+      "Extracted",
+      "Ground",
+      "Parboiled",
+      "Pickled",
+      "Preserved in Liquid",
+      "Pureed",
+      "Roasted",
+      "Steamed"
+    ],
+    "requirements": [
+      "1 No permit is required for this commodity. Letter of No Permit Required is optional and may facilitate clearance of the commodity through the port of entry. To obtain a Letter of No Permit Required go to APHIS eFile and submit a PPQ587 application.",
+      "2 This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 319.56-3.",
+      "3 Produce Preserved in Liquid 3.1 The following are admissible only in commercial consignments: Commodities preserved in liquid (e.g. syrup, brine, oil, vinegar, or alcohol); Commodities immersed in water with antimicrobials, and destined for further processing"
+    ],
+    "plain_verdict": "no permit + inspection",
+    "search_terms_tried": [
+      "Castanea mollissima (scientific, Country=China)"
+    ],
+    "notes": "Header: Castanea, Quercus; Plant Part: Nut. Important Information says it applies whether or not these processes are done to nuts still in their shell or husk. Region on document: All Countries (document was also returned by ACIR search with Country = China)."
+  },
+  {
+    "item": "peanut raw",
+    "found": true,
+    "doc_name": "Peanuts (raw) from Inadmissible Countries into All Ports",
+    "published_date": "8/14/2026",
+    "covers_china": true,
+    "processed_states": [
+      "Dried",
+      "Fresh",
+      "Peeled or Shelled"
+    ],
+    "requirements": [
+      "Alerts: No imports are authorized.",
+      "Consignments of this commodity are prohibited entry."
+    ],
+    "plain_verdict": "prohibited",
+    "search_terms_tried": [
+      "Arachis hypogaea (scientific, Country=China)"
+    ],
+    "notes": "China is in the explicit country list (Argentina, Brazil, Burkina Faso, China, Cote d'Ivoire, India, Indonesia, Japan, Philippines, Senegal, Thailand, Timor-Leste). Covers peanuts that are raw, unroasted, and still in their shells OR shelled but otherwise unprocessed. Pests: peanut smut (Thecaphora), peanut clump virus, peanut stripe virus."
+  },
+  {
+    "item": "peanut roasted",
+    "found": true,
+    "doc_name": "Roasted Peanuts from All Countries into All Ports",
+    "published_date": "9/6/2022",
+    "covers_china": true,
+    "processed_states": [
+      "Roasted"
+    ],
+    "requirements": [
+      "1 No permit is required for this commodity. Letter of No Permit Required is optional and may facilitate clearance of the commodity through the port of entry. To obtain a Letter of No Permit Required go to APHIS eFile and submit a PPQ587 application.",
+      "2 This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 319.56-3."
+    ],
+    "plain_verdict": "no permit + inspection",
+    "search_terms_tried": [
+      "Arachis hypogaea (scientific, Country=China)"
+    ],
+    "notes": "Header: Arachis hypogaea; Plant Part: Seed. Region on document: All Countries (document was also returned by ACIR search with Country = China)."
+  },
+  {
+    "item": "sunflower seed roasted",
+    "found": true,
+    "doc_name": "Roasted Sunflower Seed from All Countries into All Ports",
+    "published_date": "9/17/2025",
+    "covers_china": true,
+    "processed_states": [
+      "Roasted"
+    ],
+    "requirements": [
+      "1 No permit is required for this commodity. Letter of No Permit Required is optional and may facilitate clearance of the commodity through the port of entry. To obtain a Letter of No Permit Required go to APHIS eFile and submit a PPQ587 application.",
+      "2 This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 319.56-3."
+    ],
+    "plain_verdict": "no permit + inspection",
+    "search_terms_tried": [
+      "Helianthus annuus (scientific, Country=China)"
+    ],
+    "notes": "Header: Helianthus; Plant Part: Seed. Region on document: All Countries (document was also returned by ACIR search with Country = China)."
+  },
+  {
+    "item": "rice milled",
+    "found": true,
+    "doc_name": "Rice Products, (Milled / Crushed or Husked or Polished, Uncooked) from Khapra Beetle Free Countries into All Ports",
+    "published_date": "4/1/2024",
+    "covers_china": true,
+    "processed_states": [
+      "Crushed",
+      "Husked",
+      "Polished"
+    ],
+    "requirements": [
+      "1 No permit is required for this commodity. Letter of No Permit Required is optional and may facilitate clearance of the commodity through the port of entry. To obtain a Letter of No Permit Required go to APHIS eFile and submit a PPQ587 application.",
+      "2 This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 319.55",
+      "3 If there are 28 or fewer contaminant hulls (including whole seeds) in a quart sample the consignment may be admissible.",
+      "4 If there are 29 or more contaminant hulls (including whole seeds) in a quart sample the consignment is not admissible."
+    ],
+    "plain_verdict": "conditions (no permit + inspection; rejected if 29+ contaminant hulls per quart sample)",
+    "search_terms_tried": [
+      "Oryza sativa (scientific, Country=China)"
+    ],
+    "notes": "covers_china inferred: document region is 'Khapra Beetle Free Countries' with no country list shown; it was returned by ACIR search with Country=China, and no Khapra-beetle-affected rice doc appeared in the China results. Other China results: Cooked Rice Products from All Countries into All Ports; Rice Flour or Powder (Ground) from All Countries into All Ports; Unprocessed Rice (Seed) (Oryza spp.) from All Countries into All Ports (not opened)."
+  },
+  {
+    "item": "red bean / mung bean dried",
+    "found": true,
+    "doc_name": "Dried Seed from the Fabaceae Family (Except Lentils, Chickpeas, Faba Beans, Soybean, Sweet Pea, Vetch, Peanut) from All Countries into All Ports Doc 1",
+    "published_date": "10/27/2026",
+    "covers_china": true,
+    "processed_states": [
+      "Dried"
+    ],
+    "requirements": [
+      "1 No permit is required for this commodity. Letter of No Permit Required is optional and may facilitate clearance of the commodity through the port of entry. To obtain a Letter of No Permit Required go to APHIS eFile and submit a PPQ587 application.",
+      "2 This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 319.56-3."
+    ],
+    "plain_verdict": "no permit + inspection",
+    "search_terms_tried": [
+      "Vigna angularis (scientific, Country=China)"
+    ],
+    "notes": "Header lists genus Vigna and Vigna radiata var. radiata (Mung Bean); Plant Part: Seed. Vigna angularis is not named individually but falls under the listed genus Vigna, and this doc was returned for Vigna angularis. Region on document: All Countries (document was also returned by ACIR search with Country = China)."
+  },
+  {
+    "item": "chrysanthemum flower dried (tea)",
+    "found": true,
+    "doc_name": "Dried Products from the Asterales Order from All Countries into All Ports Doc 1",
+    "published_date": "9/18/2026",
+    "covers_china": true,
+    "processed_states": [
+      "Dried"
+    ],
+    "requirements": [
+      "1 No permit is required for this commodity. Letter of No Permit Required is optional and may facilitate clearance of the commodity through the port of entry. To obtain a Letter of No Permit Required go to APHIS eFile and submit a PPQ587 application.",
+      "2 This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 319.56-3."
+    ],
+    "plain_verdict": "no permit + inspection",
+    "search_terms_tried": [
+      "Chrysanthemum morifolium (scientific, Country=China)",
+      "Helianthus annuus (scientific, Country=China)"
+    ],
+    "notes": "Header lists genus Chrysanthemum; All Plant Parts Including Seed. Not a tea-specific document; no tea-specific doc was returned for Chrysanthemum morifolium. Region on document: All Countries (document was also returned by ACIR search with Country = China)."
+  },
+  {
+    "item": "ginseng root dried",
+    "found": true,
+    "doc_name": "Processed Ginseng or Goldenseal (Roots) from All Countries into All Ports",
+    "published_date": "9/30/2026",
+    "covers_china": true,
+    "processed_states": [
+      "Dried",
+      "Fully Manufactured",
+      "Ground"
+    ],
+    "requirements": [
+      "2 Asian ginseng (Panax ginseng) 2.1 Whole, Sliced, Ground, or Fully Manufactured from All Countries Except Russia",
+      "2.1.1 No permit is required for this commodity. Letter of No Permit Required is optional and may facilitate clearance of the commodity through the port of entry. To obtain a Letter of No Permit Required go to APHIS eFile and submit a PPQ587 application.",
+      "2.1.2 This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 319.56-3."
+    ],
+    "plain_verdict": "no permit + inspection",
+    "search_terms_tried": [
+      "Panax ginseng (scientific, Country=China)"
+    ],
+    "notes": "Plant Part: Root, Tuber; Intended Use: Not for Planting or Propagation, Tea. Important Information: covers dried, fully manufactured, and ground ginseng; does not cover fresh or fresh cut ginseng. Only the Russian population of Panax ginseng is CITES-regulated. American ginseng (Panax quinquefolius) whole or sliced roots are CITES II and need a CITES export permit and CITES port, so a product that is actually American ginseng grown in China is not covered by the Asian ginseng lines."
+  },
+  {
+    "item": "Chinese angelica / dang gui dried root",
+    "found": true,
+    "doc_name": "Dried Products from the Apiales Order from All Countries into All Ports Doc 1",
+    "published_date": "9/1/2026",
+    "covers_china": true,
+    "processed_states": [
+      "Dried"
+    ],
+    "requirements": [
+      "1 No permit is required for this commodity. Letter of No Permit Required is optional and may facilitate clearance of the commodity through the port of entry. To obtain a Letter of No Permit Required go to APHIS eFile and submit a PPQ587 application.",
+      "2 This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 319.56-3."
+    ],
+    "plain_verdict": "no permit + inspection",
+    "search_terms_tried": [
+      "Panax ginseng (scientific, Country=China) - doc found in those results"
+    ],
+    "notes": "Header lists genus Angelica; All Plant Parts Including Seed. Angelica sinensis was not searched by name; coverage is via the genus Angelica listed on the document. Region on document: All Countries (document was also returned by ACIR search with Country = China)."
+  },
+  {
+    "item": "astragalus / huang qi dried root",
+    "found": true,
+    "doc_name": "Dried and Processed Products from the Fabaceae Family from All Countries into All Ports Doc 2",
+    "published_date": "10/27/2026",
+    "covers_china": true,
+    "processed_states": [
+      "Cooked",
+      "Dried",
+      "Extracted",
+      "Ground",
+      "Parboiled",
+      "Pickled",
+      "Preserved in Liquid",
+      "Pureed",
+      "Roasted",
+      "Sterilized"
+    ],
+    "requirements": [
+      "1 No permit is required for this commodity. Letter of No Permit Required is optional and may facilitate clearance of the commodity through the port of entry. To obtain a Letter of No Permit Required go to APHIS eFile and submit a PPQ587 application.",
+      "2 This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 319.56-3.",
+      "3 Produce Preserved in Liquid 3.1 The following are admissible only in commercial consignments: Commodities preserved in liquid (e.g. syrup, brine, oil, vinegar, or alcohol); Commodities immersed in water with antimicrobials, and destined for further processing",
+      "4 Canned Commodities 4.1 Canned commodities must be commercially produced, shelf stable and can come in a variety of airtight containers including glass."
+    ],
+    "plain_verdict": "no permit + inspection",
+    "search_terms_tried": [
+      "Astragalus membranaceus (scientific, Country=China)"
+    ],
+    "notes": "Header lists genus Astragalus; Plant Part: All Plant Parts Except Seeds. Astragalus membranaceus is not on the ESA exclusion list. Region on document: All Countries (document was also returned by ACIR search with Country = China)."
+  },
+  {
+    "item": "dried citrus peel / chen pi",
+    "found": true,
+    "doc_name": "Citrus Tea, Citrus Spice, or Other Concoctions to be Boiled from Citrus Peel Prohibited Countries Into All Ports except Guam Doc 1",
+    "published_date": "9/30/2026",
+    "covers_china": true,
+    "processed_states": [
+      "Dried",
+      "Fully Manufactured",
+      "Ground",
+      "Peeled or Shelled"
+    ],
+    "requirements": [
+      "1 Dried, Peeled Citrus Fruit 1.1 No permit is required for this commodity. Letter of No Permit Required is optional and may facilitate clearance of the commodity through the port of entry. To obtain a Letter of No Permit Required go to APHIS eFile and submit a PPQ587 application. 1.2 This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 319.56-3. 1.3 Fruit must be dried sufficiently to not harbor fruit flies. 1.4 Fruit MUST be peeled.",
+      "2 Dried, Citrus Fruit with Peel 2.1 No permit is required for this commodity. Letter of No Permit Required is optional and may facilitate clearance of the commodity through the port of entry. To obtain a Letter of No Permit Required go to APHIS eFile and submit a PPQ587 application. 2.2 This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 319.56-3. 2.3 Whole, dried citrus fruit with peel or the peel alone is admissible if there is documentation showing the citrus was heated to 140 F (60 C) or above for 10 minutes or longer and it can be verified the product was thoroughly cooked or preservative was used (e.g., sugar [candies], salt [brine], or spices)",
+      "3 Dried Concoctions to be Boiled, including Leaves and Roots 3.1 Commercially Packaged 3.1.1 No permit is required for this commodity. Letter of No Permit Required is optional and may facilitate clearance of the commodity through the port of entry. To obtain a Letter of No Permit Required go to APHIS eFile and submit a PPQ587 application. 3.1.2 This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 319.56-3. 3.1.3 The commodity is admissible without further documentation if commercially packaged and ready to be boiled, steeped, or microwaved in liquid.",
+      "3.2 Not Commercially Packaged or Intended for Processing into Tea or other Concoction 3.2.1 Refer to the Related Document section for cooked citrus leaves and roots"
+    ],
+    "plain_verdict": "conditions (peel needs proof heated 60C/10min or preserved; commercially packaged tea admissible)",
+    "search_terms_tried": [
+      "Citrus reticulata (scientific, Country=China)"
+    ],
+    "notes": "covers_china inferred: region is 'Citrus Peel Prohibited Countries' with no country list shown; returned by ACIR search with Country=China. Pests: fruit flies (Tephritidae), citrus canker (Xanthomonas axonopodis pv. citri). Port group: All Ports Except Guam. Plain homemade dried peel without heat/preservative documentation does not meet item 2.3."
+  },
+  {
+    "item": "tremella / white fungus dried",
+    "found": true,
+    "doc_name": "Edible Mushroom, Truffle, Matsutake, and other Fungi from All Countries except Mexico into All Ports Doc 2",
+    "published_date": "6/22/2026",
+    "covers_china": true,
+    "processed_states": [
+      "Cooked",
+      "Dried",
+      "Fresh",
+      "Fresh Cut",
+      "Ground",
+      "Juiced",
+      "Juiced, Frozen",
+      "Quick Frozen",
+      "Sterilized"
+    ],
+    "requirements": [
+      "1 No permit is required for this commodity. Letter of No Permit Required is optional and may facilitate clearance of the commodity through the port of entry. To obtain a Letter of No Permit Required go to APHIS eFile and submit a PPQ587 application.",
+      "2 This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 330.105"
+    ],
+    "plain_verdict": "no permit + inspection",
+    "search_terms_tried": [
+      "Tremella fuciformis (scientific, Country=China)"
+    ],
+    "notes": "Header lists Tremella fuciformis (also Ganoderma lucidum, Auricularia auricula). Region: All countries except Mexico. Doc 1 of the same series (shiitake, wood ear, Cordyceps militaris) has identical requirements."
+  },
+  {
+    "item": "dried bamboo shoot",
+    "found": true,
+    "doc_name": "Processed Bamboo (Leaf, Shoot) from All Countries into All Ports Doc 2",
+    "published_date": "3/4/2025",
+    "covers_china": true,
+    "processed_states": [
+      "Cooked",
+      "Dried",
+      "Pickled",
+      "Preserved in Liquid"
+    ],
+    "requirements": [
+      "1 No permit is required for this commodity. Letter of No Permit Required is optional and may facilitate clearance of the commodity through the port of entry. To obtain a Letter of No Permit Required go to APHIS eFile and submit a PPQ587 application.",
+      "2 This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 319.56-3."
+    ],
+    "plain_verdict": "no permit + inspection",
+    "search_terms_tried": [
+      "Phyllostachys edulis (scientific, Country=China)"
+    ],
+    "notes": "Doc 2 lists genus Phyllostachys; Doc 1 (same date, same requirements) lists Bambusa, Dendrocalamus and others. Plant Part: Leaf, Shoot. Region on document: All Countries (document was also returned by ACIR search with Country = China)."
+  },
+  {
+    "item": "dried lily bulb",
+    "found": true,
+    "doc_name": "Dried Products from the Liliales Order from All Countries into All Ports Doc 1",
+    "published_date": "10/21/2026",
+    "covers_china": true,
+    "processed_states": [
+      "Dried"
+    ],
+    "requirements": [
+      "1 No permit is required for this commodity. Letter of No Permit Required is optional and may facilitate clearance of the commodity through the port of entry. To obtain a Letter of No Permit Required go to APHIS eFile and submit a PPQ587 application.",
+      "2 This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 319.56-3."
+    ],
+    "plain_verdict": "no permit + inspection",
+    "search_terms_tried": [
+      "Lilium brownii (scientific, Country=China)"
+    ],
+    "notes": "Header lists genus Lilium (Lily); All Plant Parts Including Seed. Region on document: All Countries (document was also returned by ACIR search with Country = China). Fresh lily bulb is a separate doc: Lily (Bulb) from All Countries into All Ports (not opened)."
+  },
+  {
+    "item": "Chinese yam dried slices",
+    "found": true,
+    "doc_name": "Cooked, Dried, and other Processed Yam from All Countries into All Ports",
+    "published_date": "5/10/2022",
+    "covers_china": true,
+    "processed_states": [
+      "Cooked",
+      "Dried",
+      "Preserved in Liquid"
+    ],
+    "requirements": [
+      "1 No permit is required for this commodity. Letter of No Permit Required is optional and may facilitate clearance of the commodity through the port of entry. To obtain a Letter of No Permit Required go to APHIS eFile and submit a PPQ587 application.",
+      "2 This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 319.56-3.",
+      "3 Produce Preserved in Liquid 3.1 The following are admissible only in commercial consignments: Commodities preserved in liquid (e.g. syrup, brine, oil, vinegar, or alcohol); Commodities immersed in water with antimicrobials, and destined for further processing",
+      "4 Canned Commodities 4.1 Canned commodities must be commercially produced, shelf stable and can come in a variety of airtight containers including glass."
+    ],
+    "plain_verdict": "no permit + inspection",
+    "search_terms_tried": [
+      "Dioscorea polystachya (scientific, Country=China)"
+    ],
+    "notes": "Header: Dioscorea (Yam); All Plant Parts Including Seed. Region on document: All Countries (document was also returned by ACIR search with Country = China)."
+  },
+  {
+    "item": "hawthorn dried slices",
+    "found": true,
+    "doc_name": "Dried Products from the Rosales Order from All Countries into All Ports Doc 1",
+    "published_date": "10/14/2026",
+    "covers_china": true,
+    "processed_states": [
+      "Dried"
+    ],
+    "requirements": [
+      "1 No permit is required for this commodity. Letter of No Permit Required is optional and may facilitate clearance of the commodity through the port of entry. To obtain a Letter of No Permit Required go to APHIS eFile and submit a PPQ587 application.",
+      "2 This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 319.56-3."
+    ],
+    "plain_verdict": "no permit + inspection",
+    "search_terms_tried": [
+      "Crataegus pinnatifida (scientific, Country=China)"
+    ],
+    "notes": "Header lists genus Crataegus (Hawthorn). Region on document: All Countries (document was also returned by ACIR search with Country = China)."
+  },
+  {
+    "item": "dried persimmon",
+    "found": true,
+    "doc_name": "Dried Products from the Ericales Order from All Countries into All Ports Doc 1",
+    "published_date": "10/20/2025",
+    "covers_china": true,
+    "processed_states": [
+      "Dried"
+    ],
+    "requirements": [
+      "1 No permit is required for this commodity. Letter of No Permit Required is optional and may facilitate clearance of the commodity through the port of entry. To obtain a Letter of No Permit Required go to APHIS eFile and submit a PPQ587 application.",
+      "2 This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 319.56-3."
+    ],
+    "plain_verdict": "no permit + inspection",
+    "search_terms_tried": [
+      "Diospyros kaki (scientific, Country=China)"
+    ],
+    "notes": "Header lists Diospyros kaki (Persimmon). Region on document: All Countries (document was also returned by ACIR search with Country = China). Fresh persimmon: Persimmon from Inadmissible Countries into All Ports (not opened)."
+  },
+  {
+    "item": "walnut in shell",
+    "found": true,
+    "doc_name": "Nuts in Shell from All Countries into All Ports",
+    "published_date": "3/5/2026",
+    "covers_china": true,
+    "processed_states": [
+      "Dried",
+      "Husked"
+    ],
+    "requirements": [
+      "1 No permit is required for this commodity. Letter of No Permit Required is optional and may facilitate clearance of the commodity through the port of entry. To obtain a Letter of No Permit Required go to APHIS eFile and submit a PPQ587 application.",
+      "2 This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 319.56-3."
+    ],
+    "plain_verdict": "no permit + inspection",
+    "search_terms_tried": [
+      "Juglans regia (scientific, Country=China)"
+    ],
+    "notes": "Header lists Juglans, Juglans regia (Walnut); Plant Part: Nut. Important Information: unshelled nuts, i.e. in their shell but without the fleshy husk. Region on document: All Countries (document was also returned by ACIR search with Country = China). Fresh walnut: Walnut from Inadmissible Countries into All Ports (not opened)."
+  },
+  {
+    "item": "sesame seed",
+    "found": true,
+    "doc_name": "Dried and Processed Seed from the Lamiales Order from All Countries into All Ports Doc 2",
+    "published_date": "7/22/2026",
+    "covers_china": true,
+    "processed_states": [
+      "Cooked",
+      "Dried",
+      "Extracted",
+      "Ground",
+      "Roasted"
+    ],
+    "requirements": [
+      "1 No permit is required for this commodity. Letter of No Permit Required is optional and may facilitate clearance of the commodity through the port of entry. To obtain a Letter of No Permit Required go to APHIS eFile and submit a PPQ587 application.",
+      "2 This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 319.56-3."
+    ],
+    "plain_verdict": "no permit + inspection",
+    "search_terms_tried": [
+      "Sesamum indicum (scientific, Country=China)"
+    ],
+    "notes": "Header lists Sesamum, Sesamum indicum (Sesame); Plant Part: Seed. Region on document: All Countries (document was also returned by ACIR search with Country = China)."
+  },
+  {
+    "item": "star anise dried",
+    "found": true,
+    "doc_name": "Dried Products of Various Kinds from All Countries into All Ports Doc 1",
+    "published_date": "10/27/2026",
+    "covers_china": true,
+    "processed_states": [
+      "Dried"
+    ],
+    "requirements": [
+      "1 No permit is required for this commodity. Letter of No Permit Required is optional and may facilitate clearance of the commodity through the port of entry. To obtain a Letter of No Permit Required go to APHIS eFile and submit a PPQ587 application.",
+      "2 This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 319.56-3."
+    ],
+    "plain_verdict": "no permit + inspection",
+    "search_terms_tried": [
+      "Nelumbo nucifera (scientific, Country=China) - doc found in those results"
+    ],
+    "notes": "Header lists genus Illicium. Illicium verum was not searched by name; coverage is via the genus listed on the document. Region on document: All Countries (document was also returned by ACIR search with Country = China)."
+  },
+  {
+    "item": "cinnamon bark (Cinnamomum cassia) dried",
+    "found": true,
+    "doc_name": "Dried Products from the Laurales Order from All Countries into All Ports Doc 1",
+    "published_date": "10/20/2025",
+    "covers_china": true,
+    "processed_states": [
+      "Dried"
+    ],
+    "requirements": [
+      "1 No permit is required for this commodity. Letter of No Permit Required is optional and may facilitate clearance of the commodity through the port of entry. To obtain a Letter of No Permit Required go to APHIS eFile and submit a PPQ587 application.",
+      "2 This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 319.56-3."
+    ],
+    "plain_verdict": "no permit + inspection",
+    "search_terms_tried": [
+      "Cinnamomum cassia (scientific, Country=China)"
+    ],
+    "notes": "Header lists genus Cinnamomum; All Plant Parts Including Seed. Important Information: does NOT apply to wood products/byproducts or handicrafts. Region on document: All Countries (document was also returned by ACIR search with Country = China)."
+  },
+  {
+    "item": "dried chili pepper",
+    "found": true,
+    "doc_name": "Dried Pepper from Countries Free of Khapra Beetle into All Ports",
+    "published_date": "7/1/2024",
+    "covers_china": true,
+    "processed_states": [
+      "Crushed",
+      "Dried",
+      "Ground"
+    ],
+    "requirements": [
+      "1 No permit is required for this commodity. Letter of No Permit Required is optional and may facilitate clearance of the commodity through the port of entry. To obtain a Letter of No Permit Required go to APHIS eFile and submit a PPQ587 application.",
+      "2 This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 319.56-3."
+    ],
+    "plain_verdict": "no permit + inspection",
+    "search_terms_tried": [
+      "Capsicum annuum (scientific, Country=China)"
+    ],
+    "notes": "covers_china inferred: region is 'Khapra Beetle Free Countries' with no country list shown; returned by ACIR search with Country=China, and the Khapra-beetle-affected dried pepper doc did not appear in the China results. Important Information: pepper must be dried to the point where there is no moisture that would harbor fruit fly larvae."
+  },
+  {
+    "item": "Sichuan pepper (Zanthoxylum) dried",
+    "found": true,
+    "doc_name": "Citrus Tea, Citrus Spice, or Other Concoctions to be Boiled from Citrus Peel Prohibited Countries Into All Ports except Guam Doc 4",
+    "published_date": "10/1/2026",
+    "covers_china": true,
+    "processed_states": [
+      "Dried",
+      "Fully Manufactured",
+      "Ground",
+      "Peeled or Shelled"
+    ],
+    "requirements": [
+      "1 Dried, Peeled Citrus Fruit 1.1 No permit is required for this commodity. Letter of No Permit Required is optional and may facilitate clearance of the commodity through the port of entry. To obtain a Letter of No Permit Required go to APHIS eFile and submit a PPQ587 application. 1.2 This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 319.56-3. 1.3 Fruit must be dried sufficiently to not harbor fruit flies. 1.4 Fruit MUST be peeled.",
+      "2 Dried, Citrus Fruit with Peel 2.1 No permit is required for this commodity. Letter of No Permit Required is optional and may facilitate clearance of the commodity through the port of entry. To obtain a Letter of No Permit Required go to APHIS eFile and submit a PPQ587 application. 2.2 This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 319.56-3. 2.3 Whole, dried citrus fruit with peel or the peel alone is admissible if there is documentation showing the citrus was heated to 140 F (60 C) or above for 10 minutes or longer and it can be verified the product was thoroughly cooked or preservative was used (e.g., sugar [candies], salt [brine], or spices)",
+      "3 Ground Citrus Spice 3.1 No permit is required for this commodity. Letter of No Permit Required is optional and may facilitate clearance of the commodity through the port of entry. To obtain a Letter of No Permit Required go to APHIS eFile and submit a PPQ587 application. 3.2 This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 319.56-3. 3.3 Dried, ground citrus, with or without peel, is admissible.",
+      "4 Dried Concoctions to be Boiled, including Leaves and Roots 4.1 Commercially Packaged (remaining lines not captured; page text truncated)"
+    ],
+    "plain_verdict": "conditions (ground OK; whole dried husks need heat/preservative documentation; Rutaceae citrus-peel rules)",
+    "search_terms_tried": [
+      "Zanthoxylum bungeanum (scientific, Country=China)"
+    ],
+    "notes": "Header lists genus Zanthoxylum. covers_china inferred: region is 'Citrus Peel Prohibited Countries', returned by ACIR search with Country=China. Whether whole Sichuan peppercorn husks count as 'peel' under item 2.3 is my reading, not stated for Zanthoxylum specifically. Item 4 text was cut off in my capture."
+  },
+  {
+    "item": "fresh ginger from China",
+    "found": true,
+    "doc_name": "Ginger (Rhizome, Root) from China into All Ports",
+    "published_date": "4/15/2025",
+    "covers_china": true,
+    "processed_states": [
+      "Fresh",
+      "Fresh Cut"
+    ],
+    "requirements": [
+      "1 No permit is required for this commodity. Letter of No Permit Required is optional and may facilitate clearance of the commodity through the port of entry. To obtain a Letter of No Permit Required go to APHIS eFile and submit a PPQ587 application.",
+      "2 This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 319.56-3.",
+      "3 Commercial consignments of ginger from China must be accompanied by a phytosanitary certificate issued by the National Plant Protection Organization (NPPO) of China."
+    ],
+    "plain_verdict": "no permit + inspection",
+    "search_terms_tried": [
+      "Zingiber officinale (scientific, Country=China)"
+    ],
+    "notes": "Countries: China; Plant Part: Rhizome, Root; Special Program: NARP. Phytosanitary certificate only stated for commercial consignments."
+  },
+  {
+    "item": "fresh garlic from China (unpeeled)",
+    "found": true,
+    "doc_name": "Garlic (Fresh, All Plant Parts) from Inadmissible Countries into All Ports",
+    "published_date": "8/5/2025",
+    "covers_china": true,
+    "processed_states": [
+      "Fresh"
+    ],
+    "requirements": [
+      "This commodity does not currently have market access from the countries listed in this document. Therefore, IMPORT PERMITS WILL NOT BE ISSUED AT THIS TIME. The National Plant Protection Organization (NPPO) of the exporting country must make a formal request, and APHIS must scientifically review the phytosanitary impact of the request, and solicit public comment before market access can be granted."
+    ],
+    "plain_verdict": "prohibited",
+    "search_terms_tried": [
+      "Allium sativum (scientific, Country=China)"
+    ],
+    "notes": "China is in the explicit country list. Important Information: Unpeeled garlic from these countries is prohibited entry. Note: Peeled cloves (no papery portion remaining) are allowed, subject to inspection, from all countries into all ports (Garlic (Peeled Cloves) from All Countries into All Ports, not opened). A separate China doc 'Garlic Bulb from China into All Ports' (pub 3/5/2025, Processed State: Dried, whole unpeeled bulbs and cloves) requires: '1 An Import Permit is required. To obtain a permit, go to APHIS eFile and submit a PPQ 587 application.' '2 This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 319.56-3.' '3 Refer to the Related Documents section below for import requirements for peeled cloves.'"
+  },
+  {
+    "item": "dried kelp / seaweed",
+    "found": true,
+    "doc_name": "Cooked, Dried, Frozen, and other Processed Algae, Seaweed from All Countries into All Ports",
+    "published_date": "6/26/2026",
+    "covers_china": true,
+    "processed_states": [
+      "Cooked",
+      "Dried",
+      "Extracted",
+      "Ground",
+      "Pickled",
+      "Preserved in Liquid",
+      "Quick Frozen",
+      "Sterilized"
+    ],
+    "requirements": [
+      "1 No permit is required for this commodity. Letter of No Permit Required is optional and may facilitate clearance of the commodity through the port of entry. To obtain a Letter of No Permit Required go to APHIS eFile and submit a PPQ587 application.",
+      "2 APHIS does not restrict the importation of this commodity."
+    ],
+    "plain_verdict": "conditions (no permit; document says APHIS does not restrict)",
+    "search_terms_tried": [
+      "Saccharina japonica (scientific, Country=China) - no results",
+      "Porphyra (scientific, Country=China) - no results",
+      "seaweed (common name, Country=China)"
+    ],
+    "notes": "Header lists Phaeophyceae (brown algae class), Laminaria digitata, Neopyropia, Ulva, Sargassum and others; Saccharina and Porphyra are NOT named individually. Important Information: dried and processed algae and seaweed intended for consumption in soups, foods and medicines. Region on document: All Countries (document was also returned by ACIR search with Country = China)."
+  },
+  {
+    "item": "cordyceps (Ophiocordyceps sinensis) dried",
+    "found": false,
+    "doc_name": null,
+    "published_date": null,
+    "covers_china": null,
+    "processed_states": [],
+    "requirements": [],
+    "plain_verdict": "not found",
+    "search_terms_tried": [
+      "Ophiocordyceps sinensis (scientific, Country=China) - no results",
+      "Cordyceps (scientific, Country=China)",
+      "cordyceps (common name, Country=China) - no results"
+    ],
+    "notes": "Searching 'Cordyceps' returned only 'Edible Mushroom, Truffle, Matsutake, and other Fungi from All Countries except Mexico into All Ports Doc 1' (pub 6/22/2026), whose header lists Cordyceps militaris but not Ophiocordyceps sinensis. No ACIR document names O. sinensis."
+  },
+  {
+    "item": "fresh lychee from China",
+    "found": true,
+    "doc_name": "Litchi (Cluster of fruit, Fruit) from China into All Ports Except Florida",
+    "published_date": "4/29/2026",
+    "covers_china": true,
+    "processed_states": [
+      "Fresh",
+      "Fresh Cut"
+    ],
+    "requirements": [
+      "1 An Import Permit is required. To obtain a permit, go to APHIS eFile and submit a PPQ 587 application.",
+      "2 This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 319.56-3.",
+      "3 T107-h (Cold Treatment) If treatment has not been completed or fails, the fruits or vegetables may arrive in the United States at either of the following locations: At ports located north of 39° latitude and east of 104° longitude. At ports with approved cold-treatment facilities.",
+      "4 Boxes must be stamped, “Not for importation into or distribution within FL.\""
+    ],
+    "plain_verdict": "conditions (import permit, T107-h cold treatment, not into Florida)",
+    "search_terms_tried": [
+      "Litchi chinensis (scientific, Country=China)"
+    ],
+    "notes": "Countries: China; Port Groups: All Ports Except Florida."
+  },
+  {
+    "item": "fresh Ya pear from China",
+    "found": true,
+    "doc_name": "Ya Pear (Fruit) from China into All Ports",
+    "published_date": "12/15/2025",
+    "covers_china": true,
+    "processed_states": [
+      "Fresh",
+      "Fresh Cut"
+    ],
+    "requirements": [
+      "1 An Import Permit is required. To obtain a permit, go to APHIS eFile and submit a PPQ 587 application.",
+      "2 This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 319.56-3.",
+      "3 Commercial Consignments Only",
+      "4 Ya pears are only admissible from the Hebei or Shandong Provinces.",
+      "5 All consignments of Ya pears destined to the United States must be accompanied by a phytosanitary certificate issued by the National Plant Protection Organization (NPPO) of China with an additional declaration stating all fruit described in this consignment has been grown in accordance with conditions authorized under 7 CFR 319.56-4. ... Ya pears must have been grown in approved orchards and must have been packed in approved packinghouses (refer to the facilities section at the bottom of this page)."
+    ],
+    "plain_verdict": "conditions (commercial consignments only with permit and phyto certificate; not passenger baggage)",
+    "search_terms_tried": [
+      "Pyrus ×bretschneideri (scientific, Country=China)"
+    ],
+    "notes": "Special Program: Offshore Programs. 'Commercial Consignments Only' means a traveler's personal pears do not qualify under this document. Dried Ya pear is covered separately by 'Dried Products from the Rosales Order from All Countries into All Ports Doc 2' (no permit + inspection)."
+  }
+]

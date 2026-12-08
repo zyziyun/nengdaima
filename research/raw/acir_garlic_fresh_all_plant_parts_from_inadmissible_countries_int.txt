@@ -1,0 +1,12 @@
+https://acir.aphis.usda.gov/s/ (document detail, found with Country = China)
+
+Captured 2026-12-08 in a browser by reading the rendered ACIR document. Requirement lines are verbatim; ACIR prints numbers with no space, one space was added.
+
+Commodity Import Requirements
+Published Date 8/5/2025
+Garlic (Fresh, All Plant Parts) from Inadmissible Countries into All Ports
+
+Import Requirements
+This commodity does not currently have market access from the countries listed in this document. Therefore, IMPORT PERMITS WILL NOT BE ISSUED AT THIS TIME. The National Plant Protection Organization (NPPO) of the exporting country must make a formal request, and APHIS must scientifically review the phytosanitary impact of the request, and solicit public comment before market access can be granted.
+
+Capture notes: China is in the explicit country list. Important Information: Unpeeled garlic from these countries is prohibited entry. Note: Peeled cloves (no papery portion remaining) are allowed, subject to inspection, from all countries into all ports (Garlic (Peeled Cloves) from All Countries into All Ports, not opened). A separate China doc 'Garlic Bulb from China into All Ports' (pub 3/5/2025, Processed State: Dried, whole unpeeled bulbs and cloves) requires: '1 An Import Permit is required. To obtain a permit, go to APHIS eFile and submit a PPQ 587 application.' '2 This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 319.56-3.' '3 Refer to the Related Documents section below for import requirements for peeled cloves.'

@@ -1,0 +1,13 @@
+https://acir.aphis.usda.gov/s/ (document detail, found with Country = China)
+
+Captured 2026-12-08 in a browser by reading the rendered ACIR document. Requirement lines are verbatim; ACIR prints numbers with no space, one space was added.
+
+Commodity Import Requirements
+Published Date 6/22/2026
+Edible Mushroom, Truffle, Matsutake, and other Fungi from All Countries except Mexico into All Ports Doc 2
+
+Import Requirements
+1 No permit is required for this commodity. Letter of No Permit Required is optional and may facilitate clearance of the commodity through the port of entry. To obtain a Letter of No Permit Required go to APHIS eFile and submit a PPQ587 application.
+2 This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 330.105
+
+Capture notes: Header lists Tremella fuciformis (also Ganoderma lucidum, Auricularia auricula). Region: All countries except Mexico. Doc 1 of the same series (shiitake, wood ear, Cordyceps militaris) has identical requirements.

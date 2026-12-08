@@ -1,0 +1,15 @@
+https://acir.aphis.usda.gov/s/ (document detail, found with Country = China)
+
+Captured 2026-12-08 in a browser by reading the rendered ACIR document. Requirement lines are verbatim; ACIR prints numbers with no space, one space was added.
+
+Commodity Import Requirements
+Published Date 10/1/2026
+Citrus Tea, Citrus Spice, or Other Concoctions to be Boiled from Citrus Peel Prohibited Countries Into All Ports except Guam Doc 4
+
+Import Requirements
+1 Dried, Peeled Citrus Fruit 1.1 No permit is required for this commodity. Letter of No Permit Required is optional and may facilitate clearance of the commodity through the port of entry. To obtain a Letter of No Permit Required go to APHIS eFile and submit a PPQ587 application. 1.2 This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 319.56-3. 1.3 Fruit must be dried sufficiently to not harbor fruit flies. 1.4 Fruit MUST be peeled.
+2 Dried, Citrus Fruit with Peel 2.1 No permit is required for this commodity. Letter of No Permit Required is optional and may facilitate clearance of the commodity through the port of entry. To obtain a Letter of No Permit Required go to APHIS eFile and submit a PPQ587 application. 2.2 This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 319.56-3. 2.3 Whole, dried citrus fruit with peel or the peel alone is admissible if there is documentation showing the citrus was heated to 140 F (60 C) or above for 10 minutes or longer and it can be verified the product was thoroughly cooked or preservative was used (e.g., sugar [candies], salt [brine], or spices)
+3 Ground Citrus Spice 3.1 No permit is required for this commodity. Letter of No Permit Required is optional and may facilitate clearance of the commodity through the port of entry. To obtain a Letter of No Permit Required go to APHIS eFile and submit a PPQ587 application. 3.2 This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 319.56-3. 3.3 Dried, ground citrus, with or without peel, is admissible.
+4 Dried Concoctions to be Boiled, including Leaves and Roots 4.1 Commercially Packaged (remaining lines not captured; page text truncated)
+
+Capture notes: Header lists genus Zanthoxylum. covers_china inferred: region is 'Citrus Peel Prohibited Countries', returned by ACIR search with Country=China. Whether whole Sichuan peppercorn husks count as 'peel' under item 2.3 is my reading, not stated for Zanthoxylum specifically. Item 4 text was cut off in my capture.

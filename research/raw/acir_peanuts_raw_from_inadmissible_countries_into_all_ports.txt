@@ -1,0 +1,13 @@
+https://acir.aphis.usda.gov/s/ (document detail, found with Country = China)
+
+Captured 2026-12-08 in a browser by reading the rendered ACIR document. Requirement lines are verbatim; ACIR prints numbers with no space, one space was added.
+
+Commodity Import Requirements
+Published Date 8/14/2026
+Peanuts (raw) from Inadmissible Countries into All Ports
+
+Import Requirements
+Alerts: No imports are authorized.
+Consignments of this commodity are prohibited entry.
+
+Capture notes: China is in the explicit country list (Argentina, Brazil, Burkina Faso, China, Cote d'Ivoire, India, Indonesia, Japan, Philippines, Senegal, Thailand, Timor-Leste). Covers peanuts that are raw, unroasted, and still in their shells OR shelled but otherwise unprocessed. Pests: peanut smut (Thecaphora), peanut clump virus, peanut stripe virus.

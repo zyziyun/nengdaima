@@ -1,0 +1,15 @@
+https://acir.aphis.usda.gov/s/ (document detail, found with Country = China)
+
+Captured 2026-12-08 in a browser by reading the rendered ACIR document. Requirement lines are verbatim; ACIR prints numbers with no space, one space was added.
+
+Commodity Import Requirements
+Published Date 4/29/2026
+Litchi (Cluster of fruit, Fruit) from China into All Ports Except Florida
+
+Import Requirements
+1 An Import Permit is required. To obtain a permit, go to APHIS eFile and submit a PPQ 587 application.
+2 This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 319.56-3.
+3 T107-h (Cold Treatment) If treatment has not been completed or fails, the fruits or vegetables may arrive in the United States at either of the following locations: At ports located north of 39° latitude and east of 104° longitude. At ports with approved cold-treatment facilities.
+4 Boxes must be stamped, “Not for importation into or distribution within FL."
+
+Capture notes: Countries: China; Port Groups: All Ports Except Florida.

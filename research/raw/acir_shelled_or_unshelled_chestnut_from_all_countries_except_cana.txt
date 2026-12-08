@@ -1,0 +1,14 @@
+https://acir.aphis.usda.gov/s/ (document detail, found with Country = China)
+
+Captured 2026-12-08 in a browser by reading the rendered ACIR document. Requirement lines are verbatim; ACIR prints numbers with no space, one space was added.
+
+Commodity Import Requirements
+Published Date 12/7/2026
+Shelled or Unshelled Chestnut from All Countries except Canada, Chile, North Korea, South Korea and Mexico into All Ports except Guam and CNMI
+
+Import Requirements
+1 An Import Permit is required. To obtain a permit, go to APHIS eFile and submit a PPQ 587 application.
+2 This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 319.56-3.
+3 T101-t-1 (Methyl Bromide Fumigation, Tarp or Chamber) : The consignment must be treated upon arrival using treatments T101-t-1.
+
+Capture notes: China is in the document's explicit country list. Plant Part: Seed. Important Information: Chestnuts must be husked and are allowed with or without shell; regulated for chestnut weevils and moths. Requires import permit plus methyl bromide fumigation on arrival.

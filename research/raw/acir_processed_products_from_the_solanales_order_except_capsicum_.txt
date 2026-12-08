@@ -1,0 +1,15 @@
+https://acir.aphis.usda.gov/s/ (document detail, found with Country = China)
+
+Captured 2026-12-08 in a browser by reading the rendered ACIR document. Requirement lines are verbatim; ACIR prints numbers with no space, one space was added.
+
+Commodity Import Requirements
+Published Date 11/19/2026
+Processed Products from the Solanales Order (except Capsicum) from All Countries except Canada into All Ports Doc 1
+
+Import Requirements
+1 No permit is required for this commodity. Letter of No Permit Required is optional and may facilitate clearance of the commodity through the port of entry. To obtain a Letter of No Permit Required go to APHIS eFile and submit a PPQ587 application.
+2 This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 319.56-3.
+3 Produce Preserved in Liquid 3.1 The following are admissible only in commercial consignments: Commodities preserved in liquid (e.g. syrup, brine, oil, vinegar, or alcohol); Commodities immersed in water with antimicrobials, and destined for further processing
+4 Canned Commodities 4.1 Canned commodities must be commercially produced, shelf stable and can come in a variety of airtight containers including glass.
+
+Capture notes: Only ACIR result for Lycium barbarum with Country=China. Header lists Lycium, Lycium barbarum, Lycium chinense, Goji Berry, Wolfberry. Region: All Countries except Canada. The Processed State list does NOT include Dried, so plain dried goji berries are not covered by this or any document returned. Note title on the document page says Solanales (search table showed Solanaceae).

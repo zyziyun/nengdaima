@@ -25,9 +25,9 @@ export function resolveItem(it) {
     }
     bySrc.get(quote.src).quotes.push(quote.text);
   }
-  if (it.acir) {
-    const doc = ACIR_DOCS[it.acir];
-    if (!doc) throw new Error(`${it.slug}: unknown ACIR doc ${it.acir}`);
+  for (const key of [].concat(it.acir ?? [])) {
+    const doc = ACIR_DOCS[key];
+    if (!doc) throw new Error(`${it.slug}: unknown ACIR doc ${key}`);
     sources.push({ agency: 'USDA APHIS', title: `ACIR: ${doc.title}`, url: SOURCES.acir.url, quotes: doc.quotes, published: doc.published, acir: true });
   }
   if (it.link) {

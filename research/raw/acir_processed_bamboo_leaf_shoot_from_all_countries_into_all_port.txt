@@ -1,0 +1,13 @@
+https://acir.aphis.usda.gov/s/ (document detail, found with Country = China)
+
+Captured 2026-12-08 in a browser by reading the rendered ACIR document. Requirement lines are verbatim; ACIR prints numbers with no space, one space was added.
+
+Commodity Import Requirements
+Published Date 3/4/2025
+Processed Bamboo (Leaf, Shoot) from All Countries into All Ports Doc 2
+
+Import Requirements
+1 No permit is required for this commodity. Letter of No Permit Required is optional and may facilitate clearance of the commodity through the port of entry. To obtain a Letter of No Permit Required go to APHIS eFile and submit a PPQ587 application.
+2 This commodity is subject to inspection at the port of entry and all general requirements of 7 CFR 319.56-3.
+
+Capture notes: Doc 2 lists genus Phyllostachys; Doc 1 (same date, same requirements) lists Bambusa, Dendrocalamus and others. Plant Part: Leaf, Shoot. Region on document: All Countries (document was also returned by ACIR search with Country = China).
