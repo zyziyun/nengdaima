@@ -1,0 +1,12 @@
+---
+import { AFFILIATE } from '../config/site';
+const a = AFFILIATE.travelInsurance;
+const on = a.enabled && a.url.startsWith('https://');
+---
+{on && (
+  <aside class="aff no-print">
+    <strong>{a.nameZh}</strong>
+    <p>{a.blurbZh} <a href={a.url} rel="sponsored noopener" target="_blank" data-aff="insurance">去看看</a></p>
+    <p class="small muted">{a.disclosureZh}</p>
+  </aside>
+)}

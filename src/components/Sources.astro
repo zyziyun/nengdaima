@@ -1,0 +1,17 @@
+---
+interface Src { agency: string; title: string; url: string; quotes: string[]; published?: string; acir?: boolean }
+const { sources, verified } = Astro.props as { sources: Src[]; verified: string };
+---
+<section aria-labelledby="src-h">
+  <h2 id="src-h">官方原文</h2>
+  <p class="muted small">下面是官网原话，英文照抄不改。我们在 {verified} 核对过。</p>
+  {sources.map((s) => (
+    <div class="source">
+      <div class="agency">{s.agency}</div>
+      <a href={s.url} rel="noopener" target="_blank">{s.title}</a>
+      {s.acir && <p class="small muted">ACIR 页面需要在官网搜索。打开后搜商品英文名或学名，找标题一致的文件{s.published ? `，发布日期 ${s.published}` : ''}。</p>}
+      {s.quotes.map((q) => <blockquote lang="en">{q}</blockquote>)}
+      {s.quotes.length === 0 && <p class="small">这个工具可以按商品和国家查具体要求。我们没在旅客页面找到针对这一项的条款。</p>}
+    </div>
+  ))}
+</section>

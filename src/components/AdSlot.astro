@@ -1,0 +1,13 @@
+---
+import { ADS } from '../config/site';
+const { slot } = Astro.props as { slot: keyof typeof ADS.slots };
+const on = ADS.enabled && !ADS.client.includes('X');
+---
+{on && (
+  <div class="ad no-print">
+    <div class="ad-label">广告</div>
+    <ins class="adsbygoogle" style="display:block" data-ad-client={ADS.client} data-ad-slot={ADS.slots[slot]} data-ad-format="auto" data-full-width-responsive="true"></ins>
+    <script is:inline async src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADS.client}`} crossorigin="anonymous"></script>
+    <script is:inline>(window.adsbygoogle = window.adsbygoogle || []).push({});</script>
+  </div>
+)}
