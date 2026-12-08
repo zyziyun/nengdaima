@@ -10,19 +10,19 @@
 export const VERIFIED = '2026-12-08';
 
 export const CATEGORIES = [
-  { key: 'mooncake', zh: '月饼', en: 'Mooncakes', icon: '🥮' },
-  { key: 'bakery', zh: '糕点饼干', en: 'Pastries and cookies', icon: '🍪' },
-  { key: 'meat', zh: '肉和肉制品', en: 'Meat products', icon: '🥓' },
-  { key: 'egg_dairy', zh: '蛋和奶', en: 'Eggs and dairy', icon: '🥚' },
-  { key: 'snack', zh: '零食糖果', en: 'Snacks and candy', icon: '🍬' },
-  { key: 'sauce', zh: '调料酱料', en: 'Sauces and seasonings', icon: '🫙' },
-  { key: 'instant', zh: '方便速食', en: 'Instant and frozen food', icon: '🍜' },
-  { key: 'tea_drink', zh: '茶和饮品', en: 'Tea and drinks', icon: '🍵' },
-  { key: 'dried', zh: '干货坚果', en: 'Dried goods and nuts', icon: '🍄' },
-  { key: 'tcm', zh: '中药材补品', en: 'Herbs and tonics', icon: '🌿' },
-  { key: 'fresh', zh: '新鲜蔬果', en: 'Fresh fruit and vegetables', icon: '🍎' },
-  { key: 'seafood', zh: '水产海鲜', en: 'Seafood', icon: '🦐' },
-  { key: 'seed_plant', zh: '种子植物', en: 'Seeds and plants', icon: '🌱' },
+  { key: 'mooncake', zh: '月饼', en: 'Mooncakes', icon: '🥮', kw: ['月饼'] },
+  { key: 'bakery', zh: '糕点饼干', en: 'Pastries and cookies', icon: '🍪', kw: ['糕点', '点心', '饼干', '零食'] },
+  { key: 'meat', zh: '肉和肉制品', en: 'Meat products', icon: '🥓', kw: ['肉', '肉类', '肉制品', '熟食', '卤味'] },
+  { key: 'egg_dairy', zh: '蛋和奶', en: 'Eggs and dairy', icon: '🥚', kw: ['蛋', '鸡蛋', '奶', '奶制品', '乳制品'] },
+  { key: 'snack', zh: '零食糖果', en: 'Snacks and candy', icon: '🍬', kw: ['零食', '糖', '糖果', '小吃'] },
+  { key: 'sauce', zh: '调料酱料', en: 'Sauces and seasonings', icon: '🫙', kw: ['调料', '酱', '酱料', '调味料', '佐料'] },
+  { key: 'instant', zh: '方便速食', en: 'Instant and frozen food', icon: '🍜', kw: ['速食', '速冻', '方便食品'] },
+  { key: 'tea_drink', zh: '茶和饮品', en: 'Tea and drinks', icon: '🍵', kw: ['茶', '饮料', '饮品'] },
+  { key: 'dried', zh: '干货坚果', en: 'Dried goods and nuts', icon: '🍄', kw: ['干货', '坚果', '南北货'] },
+  { key: 'tcm', zh: '中药材补品', en: 'Herbs and tonics', icon: '🌿', kw: ['中药', '药材', '补品', '中药材', '保健品'] },
+  { key: 'fresh', zh: '新鲜蔬果', en: 'Fresh fruit and vegetables', icon: '🍎', kw: ['水果', '蔬菜', '蔬果', '生鲜'] },
+  { key: 'seafood', zh: '水产海鲜', en: 'Seafood', icon: '🦐', kw: ['海鲜', '水产', '海产品', '鱼'] },
+  { key: 'seed_plant', zh: '种子植物', en: 'Seeds and plants', icon: '🌱', kw: ['种子', '植物', '花', '苗'] },
 ];
 
 export const ITEMS = [
@@ -133,7 +133,7 @@ export const ITEMS = [
     why_en: 'Pork from an African swine fever affected country is not allowed.',
     q: ['meatAffected', 'cbpMeat', 'chinaAsf'] },
   { slug: 'cured-pork', zh: '腊肉', en: 'Cured pork belly', cat: 'meat', label: 'banned',
-    alias: ['咸肉', '烟熏腊肉', '酱肉'],
+    alias: ['咸肉', '烟熏腊肉', '酱肉', 'bacon', 'la rou'],
     why: '腌制或风干的猪肉，不允许入境。',
     why_en: 'Cured or dried pork is not allowed.',
     q: ['meatAffected', 'cbpMeat'] },
@@ -426,7 +426,7 @@ export const ITEMS = [
 
   // 茶和饮品
   { slug: 'tea-leaves', zh: '茶叶', en: 'Tea leaves', cat: 'tea_drink', label: 'ok',
-    alias: ['绿茶', '红茶', '乌龙茶', '普洱', '白茶', '龙井', '铁观音', 'tea'],
+    alias: ['绿茶', '红茶', '乌龙茶', '普洱', '白茶', '龙井', '铁观音', '大红袍', '茉莉花茶', 'tea', 'oolong', 'green tea', 'black tea', 'pu-erh', 'jasmine tea'],
     why: '纯茶叶不限量，只要申报。',
     why_en: 'Pure tea leaves are allowed in any quantity once declared.',
     q: ['tea'] },
@@ -657,7 +657,7 @@ export const ITEMS = [
 
   // 新鲜蔬果
   { slug: 'fresh-fruit', zh: '新鲜水果', en: 'Fresh fruit', cat: 'fresh', label: 'banned',
-    alias: ['水果', '苹果', '橘子', '橙子', '葡萄'],
+    alias: ['水果', '鲜果', '苹果', '橘子', '桔子', '橙子', '葡萄', '香蕉', '桃子', '水蜜桃', '樱桃', '车厘子', '榴莲', '芒果', '草莓', '西瓜', '哈密瓜', '猕猴桃', '奇异果', '柿子', '枇杷', '杨梅', '山竹', '火龙果', '菠萝', '柠檬', '李子', '杏', '鲜枣', '冬枣', '石榴', '蓝莓', 'fruit', 'apple', 'orange', 'banana', 'mango', 'strawberry', 'peach', 'cherry', 'grapes', 'watermelon', 'durian', 'kiwi', 'persimmon', 'tangerine'],
     why: '几乎所有新鲜水果蔬菜都不能入境，飞机上发的也一样。',
     why_en: 'Almost all fresh fruit and vegetables are prohibited, including ones handed out on the plane.',
     q: ['fresh'] },
@@ -837,7 +837,7 @@ export const ITEMS = [
     acir: ['ginger_china'],
     q: ['fresh'] },
   { slug: 'fresh-vegetables', zh: '新鲜蔬菜', en: 'Fresh vegetables', cat: 'fresh', label: 'banned',
-    alias: ['蔬菜', '葱', '青菜', '辣椒', '香菜'],
+    alias: ['蔬菜', '青菜', '葱', '小葱', '大葱', '辣椒', '鲜辣椒', '香菜', '土豆', '白菜', '大白菜', '菠菜', '番茄', '西红柿', '黄瓜', '茄子', '萝卜', '胡萝卜', '莲藕', '冬瓜', '南瓜', '玉米', '韭菜', '芹菜', '鲜笋', '竹笋', '蒜苗', '豆角', '四季豆', 'vegetables', 'potato', 'tomato', 'cabbage', 'bok choy', 'scallion', 'green onion', 'cucumber', 'eggplant', 'carrot', 'corn', 'lotus root'],
     why: '几乎所有新鲜蔬菜都不能入境。',
     why_en: 'Almost all fresh vegetables are prohibited.',
     q: ['fresh'] },

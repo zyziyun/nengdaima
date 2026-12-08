@@ -65,3 +65,27 @@ describe('search', () => {
     expect(search(index, '电脑')).toEqual([]);
   });
 });
+
+describe('round 2 queries', () => {
+  it('strips 能带/带 prefixes, trailing 吗 and homemade modifiers', () => {
+    for (const q of ['能带月饼吗', '月饼吗', '带月饼', '自制月饼', '妈妈做的月饼']) {
+      expect(slugs(q, 7), q).toEqual(expect.arrayContaining(['lotus-paste-mooncake', 'meat-mooncake']));
+    }
+  });
+  it('maps traditional characters', () => {
+    expect(slugs('月餅')).toContain('lotus-paste-mooncake');
+    expect(top('臘腸')).toBe('chinese-sausage');
+  });
+  it('sends fresh produce to the fresh rows, not the dried ones', () => {
+    for (const q of ['香蕉', '桃子', '樱桃', '榴莲', '芒果', '草莓', '西瓜', 'banana', 'orange', 'mango', 'apple']) expect(top(q), q).toBe('fresh-fruit');
+    for (const q of ['青菜', '土豆', 'potato']) expect(top(q), q).toBe('fresh-vegetables');
+  });
+  it('covers common English words', () => {
+    expect(top('oolong')).toBe('tea-leaves');
+    expect(top('bacon')).toBe('cured-pork');
+  });
+  it('lists a category for a category word', () => {
+    expect(search(index, '中药').length).toBeGreaterThan(5);
+    expect(search(index, '海鲜').map((h) => h.row.c)).toContain('seafood');
+  });
+});

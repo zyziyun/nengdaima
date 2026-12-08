@@ -10,6 +10,7 @@ export interface IndexRow {
   a: string[]; // aliases (Chinese or English)
   p: string[]; // full pinyin of Chinese names
   i: string[]; // pinyin initials of Chinese names
+  g?: string[]; // category name and keywords
 }
 
 export interface Hit {
@@ -23,11 +24,23 @@ const FILLER = [
   'can i bring', 'can you bring', 'into the us', 'into us', 'to the us', 'to us', 'through customs', 'customs', 'allowed',
 ];
 
+// Words that describe how the food was made or who made it. The rule depends on the food, so drop them.
+const MODIFIERS = ['妈妈做的', '家里做的', '自己做的', '自家做的', '老家的', '自家', '自制', '手工', '家做', '一点', '一些', 'homemade', 'home made'];
+
+// Traditional characters that show up in food names, mapped to simplified.
+const TRAD = '餅饼麵面雞鸡鴨鸭魚鱼蝦虾臘腊腸肠醬酱蘿萝蔔卜薑姜蔥葱參参棗枣黃黄蓮莲銀银燒烧鹹咸葉叶豬猪乾干鮮鲜龍龙筍笋條条涼凉麥麦漿浆鹽盐紅红綠绿蘋苹種种魷鱿貝贝蠔蚝窩窝膠胶藥药頭头餃饺湯汤圓圆絲丝優优鳳凤糰团閘闸雜杂糧粮穀谷餡馅鬆松鍋锅餞饯凍冻熱热螄蛳牛牛滷卤糖糖際际國国葯药蟲虫雙双罐罐乳乳脫脱餐餐飯饭茶茶點点鬱郁貢贡橘橘醃腌燻熏蠶蚕蘇苏東东瑪玛';
+const TRAD_MAP = new Map<string, string>();
+for (let k = 0; k < TRAD.length; k += 2) TRAD_MAP.set(TRAD[k], TRAD[k + 1]);
+
 const HAN = /\p{Script=Han}/u;
 
 export function normalize(q: string): string {
-  let s = q.toLowerCase().normalize('NFKC').trim();
+  let s = [...q.toLowerCase().normalize('NFKC').trim()].map((ch) => TRAD_MAP.get(ch) ?? ch).join('');
   for (const f of FILLER) s = s.split(f).join(' ');
+  for (const m of MODIFIERS) s = s.split(m).join(' ');
+  s = s.trim()
+    .replace(/^(我|请问)?(能不能|可不可以|能|可以|想|要)?带(点|些|一点|一些)?(?=\p{Script=Han}{2})/u, '')
+    .replace(/(吗|嘛|呢|吧|么)+[?？]*$/u, '');
   return s.replace(/[?？!！。，,.、'"“”‘’()（）\[\]【】:：;；/\\-]/g, ' ').replace(/\s+/g, ' ').trim();
 }
 
@@ -111,6 +124,8 @@ export function search(index: IndexRow[], query: string, limit = 20): Hit[] {
       const hanPart = [...q].filter((ch) => HAN.test(ch)).join('');
       const latinPart = q.replace(/\p{Script=Han}/gu, ' ').replace(/\s+/g, ' ').trim();
       score = scoreHan(hanPart, [row.z, ...row.a]);
+      // A category word such as 中药 or 海鲜 lists that category, below any direct name match.
+      if (score < 30 && row.g?.some((g) => g === hanPart)) score = 30;
       if (latinPart) score = Math.max(score, scoreLatin(latinPart, row) - 10);
     } else {
       score = scoreLatin(q, row);
