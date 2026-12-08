@@ -7,6 +7,7 @@ export interface IndexRow {
   e: string; // English name
   c: string; // category
   l: string; // label
+  w?: string; // one-line reason
   a: string[]; // aliases (Chinese or English)
   p: string[]; // full pinyin of Chinese names
   i: string[]; // pinyin initials of Chinese names

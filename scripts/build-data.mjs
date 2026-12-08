@@ -63,7 +63,7 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   fs.writeFileSync('src/data/items.json', JSON.stringify(out, null, 1));
   // Lean index shipped to the browser for search.
   const catWords = Object.fromEntries(out.categories.map((c) => [c.key, [c.zh, ...(c.kw ?? [])]]));
-  const index = out.items.map((i) => ({ s: i.slug, z: i.zh, e: i.en, c: i.cat, g: catWords[i.cat], l: i.label, a: i.alias, p: i.py, i: i.pyi }));
+  const index = out.items.map((i) => ({ s: i.slug, z: i.zh, e: i.en, c: i.cat, g: catWords[i.cat], l: i.label, w: i.why, a: i.alias, p: i.py, i: i.pyi }));
   fs.writeFileSync('public/search-index.json', JSON.stringify(index));
   console.log(`items: ${out.items.length}`);
 }

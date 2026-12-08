@@ -11,6 +11,8 @@ export const SITE = {
   repo: 'https://github.com/zyziyun/nengdaima',
   // "Report a change" opens a prefilled GitHub issue.
   reportUrl: 'https://github.com/zyziyun/nengdaima/issues/new',
+  // Optional no-login form (Tally, Google Forms). When set, report links show it first.
+  reportFormUrl: '',
   // Sister product: visa travel checker.
   visaCheckUrl: 'https://visa-travel-check.vercel.app/zh/',
 };

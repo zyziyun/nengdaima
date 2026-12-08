@@ -1,0 +1,9 @@
+---
+// "Report a change" link. Uses the no-login form when the owner sets one, else a GitHub issue.
+import { SITE } from '../config/site';
+const { title = '', body = '', text = '报告规定变化' } = Astro.props as { title?: string; body?: string; text?: string };
+const gh = `${SITE.reportUrl}${title ? `?title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}` : ''}`;
+---
+{SITE.reportFormUrl
+  ? <><a href={SITE.reportFormUrl} rel="noopener" target="_blank">{text}</a><span class="muted">，或</span><a href={gh} rel="noopener" target="_blank">在 GitHub 提交</a></>
+  : <a href={gh} rel="noopener" target="_blank">{text}</a>}

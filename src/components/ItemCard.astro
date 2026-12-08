@@ -1,14 +1,17 @@
 ---
 import Badge from './Badge.astro';
+import Mark from './Mark.astro';
 import type { Label } from '../lib/labels';
-interface Props { item: { slug: string; zh: string; en: string; label: Label; why: string } }
-const { item } = Astro.props;
+interface Props { item: { slug: string; zh: string; en: string; label: string; why: string; why_en?: string }; en?: boolean }
+const { item, en = false } = Astro.props;
+const label = item.label as Label;
 ---
-<li class="card result">
-  <div>
-    <a class="title" href={`/item/${item.slug}/`}>{item.zh}</a>
-    <div class="en" lang="en">{item.en}</div>
+<li class="result">
+  <Mark label={label} />
+  <div class="head">
+    <a class="title" href={`/item/${item.slug}/`} lang={en ? 'en' : undefined}>{en ? item.en : item.zh}</a>
+    <span class="en" lang={en ? 'zh-CN' : 'en'}>{en ? item.zh : item.en}</span>
   </div>
-  <Badge label={item.label} />
-  <p class="why">{item.why}</p>
+  <Badge label={label} en={en} />
+  <p class="why" lang={en ? 'en' : undefined}>{en ? item.why_en : item.why}</p>
 </li>

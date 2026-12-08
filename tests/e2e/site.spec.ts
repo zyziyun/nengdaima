@@ -6,7 +6,7 @@ test.describe('search', () => {
     await page.fill('#q', '肉松');
     const first = page.locator('#results li').first();
     await expect(first).toContainText('肉松');
-    await expect(first.locator('.badge')).toHaveText('禁止');
+    await expect(first.locator('.badge')).toHaveText('禁止携带');
     await first.locator('a.title').click();
     await expect(page).toHaveURL(/\/item\/pork-floss\/$/);
     await expect(page.getByTestId('verdict')).toContainText('禁止携带');
@@ -142,5 +142,40 @@ test.describe('mobile layout and PWA basics', () => {
     await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', 'https://nengdaima-us.vercel.app/item/chinese-sausage/');
     const ld = await page.locator('script[type="application/ld+json"]').first().textContent();
     expect(JSON.parse(ld!)['@type']).toBe('FAQPage');
+  });
+});
+
+test.describe('sizing', () => {
+  test('body text is at least 17px and tap targets at least 48px on a phone', async ({ page }) => {
+    for (const url of ['/', '/item/egg-yolk-mooncake/', '/list/', '/c/meat/']) {
+      await page.goto(url);
+      const body = await page.evaluate(() => parseFloat(getComputedStyle(document.body).fontSize));
+      expect(body, url).toBeGreaterThanOrEqual(17);
+      const small = await page.evaluate(() =>
+        [...document.querySelectorAll<HTMLElement>('header a, header button, .chips button, .btn, .search button, footer nav a')]
+          .filter((el) => el.offsetParent !== null && !el.hidden)
+          .map((el) => ({ t: el.textContent?.trim(), h: el.getBoundingClientRect().height }))
+          .filter((r) => r.h < 47.5),
+      );
+      expect(small, url).toEqual([]);
+    }
+  });
+
+  test('item page keeps a slim verdict bar after the verdict scrolls away', async ({ page }) => {
+    await page.goto('/item/pork-floss/');
+    await expect(page.locator('#vbar')).not.toHaveClass(/show/);
+    await page.evaluate(() => window.scrollTo(0, 1400));
+    await expect(page.locator('#vbar')).toHaveClass(/show/);
+    await expect(page.locator('#vbar')).toContainText('禁止携带');
+  });
+
+  test('desktop uses three panes at 1440px with 18px body text', async ({ page }) => {
+    await page.setViewportSize({ width: 1440, height: 900 });
+    await page.goto('/item/egg-yolk-mooncake/');
+    expect(await page.evaluate(() => parseFloat(getComputedStyle(document.body).fontSize))).toBe(18);
+    const boxes = await Promise.all(['.side', 'main', '.rail'].map((s) => page.locator(s).boundingBox()));
+    for (const b of boxes) expect(b!.width).toBeGreaterThan(200);
+    expect(boxes[2]!.x + boxes[2]!.width - boxes[0]!.x).toBeGreaterThan(1300);
+    await expect(page.locator('.rail')).toContainText('同类还有');
   });
 });

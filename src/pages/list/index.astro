@@ -2,7 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import Disclaimer from '../../components/Disclaimer.astro';
 import data from '../../data/items.json';
-import { LABELS } from '../../lib/labels';
+import { LABELS, MARKS } from '../../lib/labels';
 
 const mini = Object.fromEntries(data.items.map((i) => [i.slug, { z: i.zh, e: i.en, l: i.label }]));
 const labels = Object.fromEntries(Object.entries(LABELS).map(([k, v]) => [k, { zh: v.zh, short: v.short }]));
@@ -39,12 +39,12 @@ const labels = Object.fromEntries(Object.entries(LABELS).map(([k, v]) => [k, { z
   </div>
 
   <Disclaimer />
-  <script type="application/json" id="mini" set:html={JSON.stringify({ items: mini, labels })} />
+  <script type="application/json" id="mini" set:html={JSON.stringify({ items: mini, labels, marks: MARKS })} />
 </Base>
 
 <script>
   import { readList, writeList } from '../../lib/list';
-  const { items, labels } = JSON.parse(document.getElementById('mini')!.textContent!);
+  const { items, labels, marks } = JSON.parse(document.getElementById('mini')!.textContent!);
   const order = ['banned', 'depends', 'unknown', 'ok'];
   const advice: Record<string, string> = {
     banned: '建议留在家里。带了就一定申报，交给官员处理。',
@@ -63,7 +63,7 @@ const labels = Object.fromEntries(Object.entries(LABELS).map(([k, v]) => [k, { z
       .map((l) => {
         const rows = list.filter((s) => items[s].l === l);
         if (!rows.length) return '';
-        return `<section><h2><span class="badge ${l}">${esc(labels[l].short)}</span> ${esc(labels[l].zh)}</h2><p class="small">${advice[l]}</p><ul class="packed">${rows
+        return `<section><h2 class="group-h"><span class="mark ${l}" aria-hidden="true">${marks[l]}</span>${esc(labels[l].zh)}</h2><p class="small">${advice[l]}</p><ul class="packed">${rows
           .map((s) => `<li><a href="/item/${s}/">${esc(items[s].z)}</a><button class="btn small" type="button" data-remove="${s}" aria-label="从清单移除 ${esc(items[s].z)}">移除</button></li>`)
           .join('')}</ul></section>`;
       })

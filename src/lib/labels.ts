@@ -12,3 +12,7 @@ export const ALWAYS_DECLARE_ZH = '所有食品都必须申报';
 export const ALWAYS_DECLARE_EN = 'Declare all food';
 export const ORIGIN_NOTE_ZH = '以上按中国大陆出发';
 export const ORIGIN_NOTE_EN = 'For trips from mainland China';
+
+// Glyph shown in the colored square next to each item. Decorative; the label text carries the meaning.
+export const MARKS: Record<Label, string> = { ok: '✓', depends: '!', banned: '✕', unknown: '?' };
+export const trustLine = (agencies: string[]) => `逐条对照 ${[...new Set(agencies)].join('、')} 官网原文`;

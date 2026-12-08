@@ -51,3 +51,32 @@ export function wireAddButtons() {
   window.addEventListener('storage', () => syncButtons());
   syncButtons();
 }
+
+// Right-rail preview of the list. Loads the search index only when the list has something in it.
+export function wireMiniList() {
+  const ul = document.querySelector<HTMLElement>('[data-mini-list]');
+  const empty = document.querySelector<HTMLElement>('[data-mini-empty]');
+  if (!ul || !empty) return;
+  let names: Promise<Map<string, { z: string; l: string }>> | null = null;
+  const esc = (s: string) => s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!);
+  const render = async () => {
+    const list = readList();
+    empty.hidden = list.length > 0;
+    if (!list.length) { ul.innerHTML = ''; return; }
+    names ??= fetch('/search-index.json').then((r) => r.json()).then((rows: { s: string; z: string; l: string }[]) => new Map(rows.map((r) => [r.s, r])));
+    const map = await names;
+    const { LABELS } = await import('./labels');
+    ul.innerHTML = list
+      .filter((s) => map.has(s))
+      .slice(0, 8)
+      .map((s) => {
+        const r = map.get(s)!;
+        const L = LABELS[r.l as keyof typeof LABELS];
+        return `<li><a href="/item/${s}/">${esc(r.z)}</a><span class="badge ${r.l}">${esc(L.zh)}</span></li>`;
+      })
+      .join('');
+  };
+  document.addEventListener('ndm:list', render);
+  window.addEventListener('storage', render);
+  render();
+}

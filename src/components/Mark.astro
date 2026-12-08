@@ -1,0 +1,5 @@
+---
+import { MARKS, type Label } from '../lib/labels';
+const { label } = Astro.props as { label: Label };
+---
+<span class={`mark ${label}`} aria-hidden="true">{MARKS[label]}</span>

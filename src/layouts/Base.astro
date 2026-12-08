@@ -1,8 +1,10 @@
 ---
 import '../styles/global.css';
 import { SITE, ANALYTICS } from '../config/site';
+import { THEME_COLOR } from '../config/theme';
 import data from '../data/items.json';
 import { ORIGIN_NOTE_ZH } from '../lib/labels';
+import Report from '../components/Report.astro';
 
 interface Props {
   title: string;
@@ -12,19 +14,23 @@ interface Props {
   ogType?: string;
   lang?: string;
   noindex?: boolean;
+  /** Category key to highlight in the left sidebar. */
+  cat?: string;
 }
-const { title, description, path, jsonld, ogType = 'website', lang = 'zh-CN', noindex = false } = Astro.props;
+const { title, description, path, jsonld, ogType = 'website', lang = 'zh-CN', noindex = false, cat } = Astro.props;
 const canonical = new URL(path, SITE.url).href;
 const og = new URL('/og.png', SITE.url).href;
 const nav = [
   { href: '/', label: '查询' },
   { href: '/c/', label: '分类' },
-  { href: '/declare/', label: '怎么申报' },
-  { href: '/list/', label: '我的清单' },
-  { href: '/about/', label: '关于' },
+  { href: '/declare/', label: '申报' },
+  { href: '/list/', label: '清单' },
+  { href: '/about/', label: '关于', wide: true },
 ];
 const current = (href: string) => (href === '/' ? path === '/' : path.startsWith(href));
 const ld = jsonld ? (Array.isArray(jsonld) ? jsonld : [jsonld]) : [];
+const counts = Object.fromEntries(data.categories.map((c) => [c.key, data.items.filter((i) => i.cat === c.key).length]));
+const isHome = path === '/';
 ---
 <!doctype html>
 <html lang={lang}>
@@ -35,7 +41,7 @@ const ld = jsonld ? (Array.isArray(jsonld) ? jsonld : [jsonld]) : [];
   <meta name="description" content={description} />
   <link rel="canonical" href={canonical} />
   {noindex && <meta name="robots" content="noindex" />}
-  <meta name="theme-color" content="#b4372b" />
+  <meta name="theme-color" content={THEME_COLOR} />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="/icon-192.png" />
   <link rel="manifest" href="/manifest.webmanifest" />
@@ -58,33 +64,65 @@ const ld = jsonld ? (Array.isArray(jsonld) ? jsonld : [jsonld]) : [];
 <body>
   <a class="skip" href="#main">跳到正文</a>
   <header class="top">
-    <div class="wrap">
+    <div class="shell">
       <a class="logo" href="/" aria-label={`${SITE.nameZh} 首页`}>
-        <svg width="28" height="28" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#fff"/><path d="M14 22h36l-3 30H17z" fill="#b4372b"/><path d="M24 22a8 8 0 0 1 16 0" stroke="#b4372b" stroke-width="4" fill="none"/><path d="M25 37l5 5 9-10" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        <span>{SITE.nameZh} <small>{SITE.nameEn}</small></span>
+        <span class="mk" aria-hidden="true">能</span>
+        <span>{SITE.nameZh}</span><small lang="en">{SITE.nameEn}</small>
       </a>
+      {!isHome && (
+        <form class="hsearch" role="search" action="/" method="get">
+          <label for="hq" class="sr-only">搜索食品</label>
+          <input id="hq" name="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="搜食品：月饼、rousong、beef jerky" />
+        </form>
+      )}
       <nav class="nav" aria-label="主导航">
         {nav.map((n) => (
-          <a href={n.href} aria-current={current(n.href) ? 'page' : undefined}>
+          <a href={n.href} class={n.wide ? 'wide' : undefined} aria-current={current(n.href) ? 'page' : undefined}>
             {n.label}{n.href === '/list/' && <span class="list-count" data-list-count></span>}
           </a>
         ))}
       </nav>
     </div>
   </header>
-  <main id="main">
-    <div class="wrap">
+  <div class="shell layout">
+    <aside class="side" aria-label="分类">
+      <p class="panel-label">分类</p>
+      <ul>
+        {data.categories.map((c) => (
+          <li><a href={`/c/${c.key}/`} aria-current={cat === c.key ? 'page' : undefined}><span aria-hidden="true">{c.icon}</span>{c.zh}<small>{counts[c.key]}</small></a></li>
+        ))}
+      </ul>
+    </aside>
+    <main id="main">
       <slot />
-    </div>
-  </main>
+    </main>
+    <aside class="rail" aria-label="清单和申报">
+      <slot name="rail" />
+      {path !== '/list/' && (
+        <div class="panel no-print" data-rail-list>
+          <p class="panel-label">我的清单</p>
+          <ul class="mini-list" data-mini-list></ul>
+          <p class="small muted" data-mini-empty>还没加东西。在食品页点“加入清单”，出发前生成一张中英对照的个人清单。</p>
+          <a class="btn small" href="/list/">打开清单</a>
+        </div>
+      )}
+      {path !== '/declare/' && (
+        <div class="panel no-print">
+          <p class="panel-label">怎么申报</p>
+          <p>申报单农产品那题选 Yes，见官员时说 <span lang="en">“I have food to declare.”</span> 原包装别拆。</p>
+          <a href="/declare/">完整步骤和罚款原文</a>
+        </div>
+      )}
+    </aside>
+  </div>
   <footer>
-    <div class="wrap">
+    <div class="shell">
       <p><strong>信息参考，不构成法律意见，以美国海关现场为准。</strong> {ORIGIN_NOTE_ZH}，数据最近核对于 {data.verified}。</p>
-      <p>This site is general information, not legal advice. The CBP officer at your port of entry makes the final call.</p>
+      <p lang="en">This site is general information, not legal advice. The CBP officer at your port of entry makes the final call.</p>
       <nav aria-label="页脚">
         <a href="/declare/">怎么申报和罚款</a>
         <a href="/about/">数据来源和方法</a>
-        <a href={SITE.reportUrl} rel="noopener">报告规定变化</a>
+        <Report />
         <a href="/en/">English</a>
         <a href="/privacy/">隐私</a>
         <a href={SITE.visaCheckUrl} rel="noopener">签证旅行查询</a>
@@ -93,8 +131,9 @@ const ld = jsonld ? (Array.isArray(jsonld) ? jsonld : [jsonld]) : [];
     </div>
   </footer>
   <script>
-    import { wireAddButtons } from '../lib/list';
+    import { wireAddButtons, wireMiniList } from '../lib/list';
     wireAddButtons();
+    wireMiniList();
     if ('serviceWorker' in navigator && location.hostname !== 'localhost' && location.hostname !== '127.0.0.1') {
       window.addEventListener('load', () => navigator.serviceWorker.register('/sw.js').catch(() => {}));
     }

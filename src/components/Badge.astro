@@ -1,5 +1,6 @@
 ---
+// The full four-state label. Never shortened, so 申报后 is always shown.
 import { LABELS, type Label } from '../lib/labels';
-const { label, long = false } = Astro.props as { label: Label; long?: boolean };
+const { label, en = false } = Astro.props as { label: Label; en?: boolean };
 ---
-<span class={`badge ${label}`}>{long ? LABELS[label].zh : LABELS[label].short}</span>
+<span class={`badge ${label}`}>{en ? LABELS[label].en : LABELS[label].zh}</span>
