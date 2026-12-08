@@ -1,2 +1,4 @@
-import { defineConfig } from 'vitest/config';
-export default defineConfig({ test: { include: ['tests/unit/**/*.test.ts'] } });
+/// <reference types="vitest" />
+import { getViteConfig } from 'astro/config';
+// Astro's Vite config lets unit tests render .astro components with the container API.
+export default getViteConfig({ test: { include: ['tests/unit/**/*.test.ts'] } });

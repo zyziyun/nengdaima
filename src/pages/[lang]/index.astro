@@ -88,7 +88,7 @@ const client = { locale, labels: Object.fromEntries(LABEL_KEYS.map((k) => [k, m.
     </ul>
   </div>
 
-  <AdSlot slot="home" locale={locale} />
+  <AdSlot name="home" locale={locale} />
   <Disclaimer locale={locale} />
   <script type="application/json" id="home-i18n" set:html={JSON.stringify(client)} />
 </Base>

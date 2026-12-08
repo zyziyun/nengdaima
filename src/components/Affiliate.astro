@@ -9,7 +9,7 @@ const on = a.enabled && a.url.startsWith('https://');
 {on && (
   <aside class="aff no-print">
     <strong>{m.name}</strong>
-    <p>{m.blurb} <a href={a.url} rel="sponsored noopener" target="_blank" data-aff="insurance">{m.go}</a></p>
+    <p>{m.blurb} <a href={a.url} rel="sponsored noopener" target="_blank" data-aff="insurance" class="plausible-event-name=Affiliate+Click">{m.go}</a></p>
     <p class="small muted">{m.disclosure}</p>
   </aside>
 )}

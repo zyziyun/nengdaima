@@ -19,8 +19,20 @@ interface Props {
   /** Category key to highlight in the left sidebar. */
   cat?: string;
 }
-const { locale, title, description, path, jsonld, ogType = 'website', noindex = false, cat } = Astro.props;
+const { locale, title: rawTitle, description: rawDescription, path, jsonld, ogType = 'website', noindex = false, cat } = Astro.props;
 const m = t(locale);
+// Search results cut long titles and descriptions, so drop the brand suffix from long titles
+// and clip descriptions at a sentence end near 155 characters.
+const title = rawTitle.length > 60 ? rawTitle.replace(/\s*[｜|]\s*(能带吗|Customs Snack Check)$/, '') : rawTitle;
+function clip(s: string, max = 155): string {
+  if (s.length <= max) return s;
+  const cut = s.slice(0, max);
+  const end = Math.max(...['。', '. ', '！', '？', '; ', '；'].map((p) => cut.lastIndexOf(p)));
+  if (end > max * 0.5) return cut.slice(0, end + 1).trim();
+  const sp = cut.lastIndexOf(' ');
+  return (sp > max * 0.6 ? cut.slice(0, sp) : cut).replace(/[，,、：:\s]+$/, '') + '…';
+}
+const description = clip(rawDescription);
 const href = (p: string) => localePath(locale, p);
 const abs = (l: Locale) => new URL(localePath(l, path), SITE.url).href;
 const canonical = abs(locale);
@@ -72,7 +84,7 @@ const hreflang: Record<Locale, string> = { zh: 'zh-CN', en: 'en', fr: 'fr', es: 
   <a class="skip" href="#main">{m.nav.skip}</a>
   <header class="top">
     <div class="shell">
-      <a class="logo" href={href('/')} aria-label={m.nav.home}>
+      <a class="logo" href={href('/')}>
         <span class="mk" aria-hidden="true">能</span>
         <span>{SITE.nameZh}</span><small lang="en">{SITE.nameEn}</small>
       </a>
@@ -91,7 +103,7 @@ const hreflang: Record<Locale, string> = { zh: 'zh-CN', en: 'en', fr: 'fr', es: 
         <a href={href('/about/')} class="wide" aria-current={current('/about/') ? 'page' : undefined}><span class="nl">{m.nav.about}</span></a>
       </nav>
       <details class="langs">
-        <summary aria-label={m.lang.label}><span aria-hidden="true">文A</span> <span>{m.lang[locale]}</span></summary>
+        <summary aria-label={`${m.lang[locale]} · ${m.lang.label}`}><span aria-hidden="true">文A</span> <span>{m.lang[locale]}</span></summary>
         <ul>
           {LOCALES.map((l) => (
             <li><a href={localePath(l, path)} hreflang={hreflang[l]} lang={hreflang[l]} data-lang={l} aria-current={l === locale ? 'true' : undefined}>{m.lang[l]}</a></li>

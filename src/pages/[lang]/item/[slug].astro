@@ -82,7 +82,7 @@ const jsonld = [
   </section>
 
   <Affiliate locale={locale} />
-  <AdSlot slot="item" locale={locale} />
+  <AdSlot name="item" locale={locale} />
   <Disclaimer locale={locale} />
   <p class="small muted">{fmt(m.item.lastChecked, { date: item.verified })} <Report locale={locale} title={fmt(m.item.reportTitle, { name: item.zh })} body={fmt(m.item.reportBody, { url: SITE.url + localePath(locale, path) })} text={m.item.report} /></p>
 
