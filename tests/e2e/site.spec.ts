@@ -161,6 +161,23 @@ test.describe('sizing', () => {
     }
   });
 
+  test('cigarettes get an out-of-scope note, not a verdict', async ({ page }) => {
+    await page.goto('/en/');
+    await page.fill('#q', 'cigarettes');
+    await expect(page.locator('#scope')).toBeVisible();
+    await expect(page.locator('#scope-lead')).toContainText('not covered');
+    await expect(page.locator('#no-result')).toBeHidden();
+    await expect(page.locator('#results li')).toHaveCount(0);
+  });
+
+  test('Lunar New Year page groups the foods by verdict', async ({ page }) => {
+    await page.goto('/zh/');
+    await page.click('.cny-link a');
+    await expect(page).toHaveURL(/\/zh\/cny\/$/);
+    await expect(page.locator('h2').first()).toContainText('禁止携带');
+    await expect(page.locator('.cat-note')).toBeVisible();
+  });
+
   test('text never touches the screen edge on a phone', async ({ page }) => {
     for (const url of ['/zh/item/egg-yolk-mooncake/', '/zh/c/meat/', '/fr/', '/es/list/']) {
       await page.goto(url);

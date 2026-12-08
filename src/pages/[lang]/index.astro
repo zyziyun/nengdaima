@@ -29,7 +29,7 @@ const jsonld = {
 };
 const [toolsA, toolsRest] = splitAt(h.missTools, 'acir');
 const [toolsB, toolsC] = splitAt(toolsRest, 'vs');
-const client = { locale, labels: Object.fromEntries(LABEL_KEYS.map((k) => [k, m.labels[k].full])), found: h.found, none: h.none, missLead: h.missLead };
+const client = { locale, labels: Object.fromEntries(LABEL_KEYS.map((k) => [k, m.labels[k].full])), found: h.found, none: h.none, missLead: h.missLead, scopeLead: h.scopeLead, scopes: h.scopes };
 ---
 <Base locale={locale} title={h.title} description={fmt(h.description, { n: ITEMS.length })} path="/" jsonld={jsonld}>
   <section class="hero">
@@ -49,6 +49,10 @@ const client = { locale, labels: Object.fromEntries(LABEL_KEYS.map((k) => [k, m.
     <p class="rule-note"><strong>{m.always}</strong> · {m.origin}</p>
   </section>
 
+  <div id="scope" class="panel scope-note" hidden>
+    <p id="scope-lead"></p>
+    <p><a href="https://www.cbp.gov/travel/us-citizens/know-before-you-go/prohibited-and-restricted-items" rel="noopener" target="_blank">{h.scopeLink}</a></p>
+  </div>
   <p id="search-status" class="muted small" aria-live="polite"></p>
   <ul class="results" id="results" aria-label={h.resultsLabel}></ul>
   <ItemCard locale={locale} template />
@@ -60,6 +64,7 @@ const client = { locale, labels: Object.fromEntries(LABEL_KEYS.map((k) => [k, m.
   </div>
 
   <div id="browse">
+    <p class="cny-link"><a class="btn" href={localePath(locale, '/cny/')}>{m.cny.banner}</a></p>
     <h2>{h.popular}</h2>
     <ul class="results">
       {popular.map((i) => <ItemCard item={i} locale={locale} />)}
@@ -87,11 +92,11 @@ const client = { locale, labels: Object.fromEntries(LABEL_KEYS.map((k) => [k, m.
 </Base>
 
 <script>
-  import { search, type IndexRow } from '../../core/search';
+  import { search, scopeOf, type IndexRow } from '../../core/search';
   import { fmt } from '../../core/i18n';
   import { fillCard } from '../../lib/card';
   import type { Label } from '../../core/labels';
-  const C = JSON.parse(document.getElementById('home-i18n')!.textContent!) as { locale: string; labels: Record<string, string>; found: string; none: string; missLead: string };
+  const C = JSON.parse(document.getElementById('home-i18n')!.textContent!) as { locale: string; labels: Record<string, string>; found: string; none: string; missLead: string; scopeLead: string; scopes: Record<string, string> };
   const input = document.getElementById('q') as HTMLInputElement;
   const clear = document.querySelector('.search .clear') as HTMLButtonElement;
   const list = document.getElementById('results')!;
@@ -99,6 +104,8 @@ const client = { locale, labels: Object.fromEntries(LABEL_KEYS.map((k) => [k, m.
   const none = document.getElementById('no-result')!;
   const browse = document.getElementById('browse')!;
   const missLead = document.getElementById('miss-lead')!;
+  const scopeBox = document.getElementById('scope')!;
+  const scopeLead = document.getElementById('scope-lead')!;
   let index: IndexRow[] | null = null;
   let loading: Promise<IndexRow[]> | null = null;
   let timer = 0;
@@ -120,13 +127,21 @@ const client = { locale, labels: Object.fromEntries(LABEL_KEYS.map((k) => [k, m.
       list.innerHTML = '';
       status.textContent = '';
       none.hidden = true;
+      scopeBox.hidden = true;
       browse.hidden = false;
       return;
     }
     const idx = index ?? (await load());
-    const hits = search(idx, q, 12);
+    const scope = scopeOf(q);
+    scopeBox.hidden = !scope;
+    if (scope) scopeLead.textContent = fmt(C.scopeLead, { topic: C.scopes[scope] });
+    const hits = scope ? search(idx, q, 12).filter((h) => h.score >= 80) : search(idx, q, 12);
     browse.hidden = true;
-    if (!hits.length) {
+    if (!hits.length && scope) {
+      list.innerHTML = '';
+      none.hidden = true;
+      status.textContent = '';
+    } else if (!hits.length) {
       list.innerHTML = '';
       none.hidden = false;
       missLead.textContent = fmt(C.missLead, { q });

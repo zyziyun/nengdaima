@@ -20,6 +20,7 @@ const names = items.slice(0, 6).map((i) => itemText(i, locale).name).join(m.meta
 <Base locale={locale} title={fmt(m.cat.title, { cat: name, n: items.length })} description={fmt(m.cat.description, { names, cat: name })} path={`/c/${cat.key}/`} cat={cat.key}>
   <p class="crumbs"><a href={localePath(locale, '/')}>{m.item.home}</a> / <a href={localePath(locale, '/c/')}>{m.cat.crumb}</a></p>
   <h1 class="cat-h"><CatIcon name={cat.icon} size={36} />{name}</h1>
+  <p class="cat-note">{m.cat.notes[cat.key as keyof typeof m.cat.notes]}</p>
   <p class="lede">{m.cat.lede}</p>
   {groups.map((g) => (
     <section>

@@ -146,3 +146,21 @@ export function search(index: IndexRow[], query: string, limit = 20): Hit[] {
   hits.sort((a, b) => b.score - a.score || a.row.z.length - b.row.z.length);
   return hits.slice(0, limit);
 }
+
+/** Things people search for that are not human food. The site does not rule on them. */
+export type Scope = 'tobacco' | 'pet' | 'medicine';
+const SCOPE: Record<Scope, { han: string[]; hanExact: string[]; latin: string[] }> = {
+  tobacco: { han: ['香烟', '烟草', '雪茄', '电子烟', '烟丝', '卷烟'], hanExact: ['烟', '一条烟', '两条烟'], latin: ['cigarette', 'cigarettes', 'cigar', 'cigars', 'tobacco', 'vape', 'vapes', 'e cigarette', 'tabac', 'cigarrillo', 'cigarrillos', 'tabaco', 'puro', 'puros'] },
+  pet: { han: ['狗粮', '猫粮', '宠物', '狗零食', '猫零食', '猫条', '狗咬胶'], hanExact: [], latin: ['pet food', 'dog food', 'cat food', 'dog treats', 'cat treats', 'pet treats', 'croquettes', 'nourriture pour chien', 'nourriture pour chat', 'comida para perro', 'comida para gato', 'comida para perros', 'comida para gatos', 'pienso'] },
+  medicine: { han: ['西药', '处方药', '维生素', '保健品', '鱼油', '褪黑素', '感冒药', '退烧药', '布洛芬', '钙片'], hanExact: ['药', '药品', '药物'], latin: ['vitamin', 'vitamins', 'medicine', 'medicines', 'medication', 'medications', 'supplement', 'supplements', 'melatonin', 'fish oil', 'ibuprofen', 'medicament', 'medicaments', 'vitamine', 'vitamines', 'complement alimentaire', 'medicamento', 'medicamentos', 'vitamina', 'vitaminas', 'suplemento', 'suplementos'] },
+};
+
+export function scopeOf(query: string): Scope | null {
+  const q = normalize(query);
+  if (!q) return null;
+  const padded = ` ${q} `;
+  for (const [k, v] of Object.entries(SCOPE) as [Scope, (typeof SCOPE)[Scope]][]) {
+    if (v.hanExact.includes(q) || v.han.some((w) => q.includes(w)) || v.latin.some((w) => padded.includes(` ${w} `))) return k;
+  }
+  return null;
+}

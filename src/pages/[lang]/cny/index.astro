@@ -1,0 +1,27 @@
+---
+import Base from '../../../layouts/Base.astro';
+import ItemCard from '../../../components/ItemCard.astro';
+import Disclaimer from '../../../components/Disclaimer.astro';
+import { t, fmt, type Locale } from '../../../core/i18n';
+import { CNY, bySlug, labelOf } from '../../../core/items';
+import { GROUP_ORDER } from '../../../core/labels';
+import { langPaths } from '../../../lib/paths';
+
+export const getStaticPaths = langPaths;
+const { locale } = Astro.props as { locale: Locale };
+const m = t(locale);
+const items = CNY.map((s) => bySlug(s)!);
+const groups = GROUP_ORDER.map((l) => ({ l, items: items.filter((i) => labelOf(i) === l) })).filter((g) => g.items.length);
+---
+<Base locale={locale} title={m.cny.title} description={fmt(m.cny.description, { n: items.length })} path="/cny/">
+  <h1>{m.cny.h1}</h1>
+  <p class="cat-note">{fmt(m.cny.lede, { n: items.length })}</p>
+  <p class="lede">{m.cat.lede}</p>
+  {groups.map((g) => (
+    <section>
+      <h2>{m.labels[g.l].full}<span class="muted small">{fmt(m.cat.groupCount, { n: g.items.length })}</span></h2>
+      <ul class="results">{g.items.map((i) => <ItemCard item={i} locale={locale} />)}</ul>
+    </section>
+  ))}
+  <Disclaimer locale={locale} />
+</Base>

@@ -24,3 +24,6 @@ export const agenciesOf = (item: ItemRow) => [...new Set(item.sources.map((s) =>
 
 /** Items shown under "most asked" on the home page of every shell. */
 export const POPULAR = ['pork-floss', 'egg-yolk-mooncake', 'chinese-sausage', 'tea-leaves', 'dried-shiitake', 'instant-noodles', 'latiao', 'milk-powder', 'beef-jerky', 'red-dates', 'chenpi', 'fresh-fruit'];
+
+/** Foods people most often pack after a Lunar New Year trip home. */
+export const CNY = ['chinese-sausage', 'cured-pork', 'pork-floss', 'beef-jerky', 'meat-zongzi', 'veg-zongzi', 'rice-cake', 'tangyuan', 'salted-duck-egg', 'sunflower-seeds', 'white-rabbit-candy', 'nougat', 'peanut-candy', 'sachima', 'pineapple-cake', 'tea-leaves', 'red-dates', 'dried-longan', 'dried-shiitake', 'pomelo', 'fresh-fruit'];
