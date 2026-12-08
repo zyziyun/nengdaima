@@ -1,0 +1,29 @@
+---
+import Base from '../../layouts/Base.astro';
+import data from '../../data/items.json';
+import { LABELS, type Label } from '../../lib/labels';
+import { SITE } from '../../config/site';
+const order: Label[] = ['banned', 'depends', 'unknown', 'ok'];
+const byCat = data.categories.map((c) => ({ c, items: data.items.filter((i) => i.cat === c.key).sort((a, b) => order.indexOf(a.label as Label) - order.indexOf(b.label as Label)) }));
+---
+<Base title="Can I bring this Chinese food into the US? Item list with official sources" description={`Mooncakes, pork floss, Chinese sausage, tea and ${data.items.length - 4} more foods from mainland China, each with the USDA APHIS, CBP or FDA rule it is based on.`} path="/en/" lang="en">
+  <h1>Bringing food from China into the US</h1>
+  <p class="lede">{SITE.nameEn} is the English index of 能带吗. Each food links to a page with the official rule quoted word for word. Declare all food. The officer decides. This is not legal advice.</p>
+  <ul class="legend">
+    {order.map((k) => <li><span class={`badge ${k}`}>{LABELS[k].shortEn}</span> <span>{LABELS[k].en}</span></li>)}
+  </ul>
+  {byCat.map(({ c, items }) => (
+    <section>
+      <h2>{c.icon} {c.en}</h2>
+      <ul class="results">
+        {items.map((i) => (
+          <li class="card result">
+            <div><a class="title" href={`/item/${i.slug}/`}>{i.en}</a><div class="en" lang="zh-CN">{i.zh}</div></div>
+            <span class={`badge ${i.label}`}>{LABELS[i.label as Label].shortEn}</span>
+            <p class="why">{i.why_en}</p>
+          </li>
+        ))}
+      </ul>
+    </section>
+  ))}
+</Base>

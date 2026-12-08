@@ -1,0 +1,28 @@
+---
+import Base from '../../layouts/Base.astro';
+import ItemCard from '../../components/ItemCard.astro';
+import Disclaimer from '../../components/Disclaimer.astro';
+import data from '../../data/items.json';
+import { LABELS, ALWAYS_DECLARE_ZH, ORIGIN_NOTE_ZH, type Label } from '../../lib/labels';
+
+export function getStaticPaths() {
+  return data.categories.map((c) => ({ params: { cat: c.key }, props: { cat: c } }));
+}
+const { cat } = Astro.props as { cat: (typeof data.categories)[number] };
+const order: Label[] = ['banned', 'depends', 'unknown', 'ok'];
+const items = data.items.filter((i) => i.cat === cat.key);
+const groups = order.map((l) => ({ l, items: items.filter((i) => i.label === l) })).filter((g) => g.items.length);
+const names = items.slice(0, 6).map((i) => i.zh).join('、');
+---
+<Base title={`${cat.zh}能带进美国吗？${items.length} 项逐一查｜能带吗`} description={`${names}等${cat.zh}从中国大陆带进美国的规定，按禁止、看情况、没查到、通常放行分组，附官方原文。`} path={`/c/${cat.key}/`}>
+  <p class="crumbs"><a href="/">首页</a> / <a href="/c/">分类</a></p>
+  <h1>{cat.icon} {cat.zh}</h1>
+  <p class="lede"><span lang="en">{cat.en}</span>。{ORIGIN_NOTE_ZH}，{ALWAYS_DECLARE_ZH}。</p>
+  {groups.map((g) => (
+    <section>
+      <h2>{LABELS[g.l].zh}<span class="muted small"> · {g.items.length} 项</span></h2>
+      <ul class="results">{g.items.map((i) => <ItemCard item={i as any} />)}</ul>
+    </section>
+  ))}
+  <Disclaimer />
+</Base>

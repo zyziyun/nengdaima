@@ -1,0 +1,41 @@
+---
+import Base from '../../layouts/Base.astro';
+import Badge from '../../components/Badge.astro';
+import { SOURCES } from '../../../data/sources.mjs';
+import { SITE, PAYPAL } from '../../config/site';
+import data from '../../data/items.json';
+import { LABELS, type Label } from '../../lib/labels';
+const counts = Object.fromEntries((Object.keys(LABELS) as Label[]).map((k) => [k, data.items.filter((i) => i.label === k).length]));
+const srcs = Object.values(SOURCES);
+---
+<Base title="数据来源和方法｜能带吗" description="能带吗的每条结论怎么来的：只用 USDA APHIS、CBP、FDA 等官方页面，原文照抄，逐条标核对日期。" path="/about/">
+  <h1>数据来源和方法</h1>
+  <p class="lede">能带吗是一个非官方的查询工具，帮从中国大陆去美国的人查行李里的食品能不能入境。</p>
+
+  <h2>结论从哪来</h2>
+  <p>每一项结论都来自美国政府官网：USDA APHIS 的旅客页面和 ACIR 数据库、CBP、FDA、美国鱼类及野生动物管理局。每一项都附上官网原文，英文一字不改，并写明我们哪天核对的。</p>
+  <p>我们不用 AI 现场生成答案。所有结论来自一份人工整理的清单，代码里有自动测试，逐条检查引用的原文确实出现在官网页面的存档里。</p>
+  <p>官网没写清楚的，我们标“没查到官方规定”，不靠论坛和经验帖去猜。</p>
+
+  <h2>四种结论</h2>
+  <ul class="legend">
+    {(Object.keys(LABELS) as Label[]).map((k) => <li><Badge label={k} /> <span>{LABELS[k].zh}，{counts[k]} 项</span></li>)}
+  </ul>
+  <p>我们不给“可以带”。按 APHIS 和 CBP 的要求，所有食品都要申报，最后由现场官员决定。</p>
+
+  <h2>覆盖范围</h2>
+  <p>只覆盖从中国大陆出发、随身行李里的自用食品，一共 {data.items.length} 项，最近一次全部核对在 {data.verified}。台湾、香港、日本、韩国出发的规定不同，暂时没做。商业货物、快递、给宠物的食品也不在范围内。</p>
+
+  <h2>和官方的关系</h2>
+  <p>本站与美国政府没有任何关系，也不是 USDA 的“Can I Bring It?”宣传活动。我们只是把官方信息整理成中文。</p>
+
+  <h2>发现过时了？</h2>
+  <p>规定会随疫情变化。看到不一致的地方，<a href={SITE.reportUrl} rel="noopener">在 GitHub 提一个 issue</a>，附上官方链接，我们核对后更新。源代码在 <a href={SITE.repo} rel="noopener">GitHub</a>。</p>
+  {PAYPAL.enabled && PAYPAL.url && <p>觉得有用，可以<a href={PAYPAL.url} rel="noopener" target="_blank">请我喝杯咖啡</a>。</p>}
+
+  <h2>用到的官方页面</h2>
+  <ul>
+    {srcs.map((s) => <li><span class="small muted">{s.agency}</span> <a href={s.url} rel="noopener" target="_blank">{s.title}</a>{s.page_updated && <span class="small muted"> · 页面更新 {s.page_updated}</span>}</li>)}
+  </ul>
+  <p class="small muted">The site is a Chinese-language guide to official USDA APHIS, CBP and FDA rules on bringing food from mainland China into the United States. It is not affiliated with any government agency.</p>
+</Base>

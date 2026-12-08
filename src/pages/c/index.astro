@@ -1,0 +1,15 @@
+---
+import Base from '../../layouts/Base.astro';
+import data from '../../data/items.json';
+import { ALWAYS_DECLARE_ZH, ORIGIN_NOTE_ZH } from '../../lib/labels';
+const counts = Object.fromEntries(data.categories.map((c) => [c.key, data.items.filter((i) => i.cat === c.key).length]));
+---
+<Base title="按分类查：哪些中国食品能带进美国｜能带吗" description={`${data.categories.length} 个分类、${data.items.length} 种中国常见食品的入境美国规定，每项附官方原文。`} path="/c/">
+  <h1>按分类查</h1>
+  <p class="lede">{data.items.length} 种常见食品，{ORIGIN_NOTE_ZH}。{ALWAYS_DECLARE_ZH}。</p>
+  <ul class="cats">
+    {data.categories.map((c) => (
+      <li><a href={`/c/${c.key}/`}><span class="ic" aria-hidden="true">{c.icon}</span><span><span class="n">{c.zh}</span><span class="c">{c.en}，{counts[c.key]} 项</span></span></a></li>
+    ))}
+  </ul>
+</Base>

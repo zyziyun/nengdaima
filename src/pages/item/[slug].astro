@@ -1,0 +1,105 @@
+---
+import Base from '../../layouts/Base.astro';
+import Sources from '../../components/Sources.astro';
+import ItemCard from '../../components/ItemCard.astro';
+import Disclaimer from '../../components/Disclaimer.astro';
+import AdSlot from '../../components/AdSlot.astro';
+import Affiliate from '../../components/Affiliate.astro';
+import data from '../../data/items.json';
+import { SITE } from '../../config/site';
+import { LABELS, ALWAYS_DECLARE_ZH, ALWAYS_DECLARE_EN, ORIGIN_NOTE_ZH, ORIGIN_NOTE_EN, type Label } from '../../lib/labels';
+
+export function getStaticPaths() {
+  return data.items.map((item) => ({ params: { slug: item.slug }, props: { item } }));
+}
+const { item } = Astro.props as { item: (typeof data.items)[number] };
+const label = item.label as Label;
+const L = LABELS[label];
+const cat = data.categories.find((c) => c.key === item.cat)!;
+const related = data.items.filter((i) => i.cat === item.cat && i.slug !== item.slug).slice(0, 6);
+const path = `/item/${item.slug}/`;
+const title = `${item.zh}能带进美国吗？${L.short}｜能带吗`;
+const description = `从中国大陆带${item.zh}入境美国：${L.zh}。${item.why} 附 ${item.sources.map((s) => s.agency).filter((v, i, a) => a.indexOf(v) === i).join('、')} 官方原文，${item.verified} 核对。`;
+const report = `${SITE.reportUrl}?title=${encodeURIComponent(`规定变化：${item.zh}`)}&body=${encodeURIComponent(`页面：${SITE.url}${path}\n官方链接：\n变化内容：`)}`;
+const jsonld = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: [
+      {
+        '@type': 'Question',
+        name: `${item.zh}能带进美国吗？`,
+        acceptedAnswer: { '@type': 'Answer', text: `${L.zh}。${item.why}${ALWAYS_DECLARE_ZH}。${ORIGIN_NOTE_ZH}。` },
+      },
+      {
+        '@type': 'Question',
+        name: `Can I bring ${item.en.toLowerCase()} into the US from China?`,
+        acceptedAnswer: { '@type': 'Answer', text: `${L.en}. ${item.why_en} ${ALWAYS_DECLARE_EN}.` },
+      },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: '能带吗', item: SITE.url + '/' },
+      { '@type': 'ListItem', position: 2, name: cat.zh, item: `${SITE.url}/c/${cat.key}/` },
+      { '@type': 'ListItem', position: 3, name: item.zh, item: SITE.url + path },
+    ],
+  },
+];
+---
+<Base title={title} description={description} path={path} jsonld={jsonld} ogType="article">
+  <p class="crumbs"><a href="/">首页</a> / <a href={`/c/${cat.key}/`}>{cat.zh}</a></p>
+  <h1>{item.zh}能带进美国吗？</h1>
+  <p class="lede" lang="en">Can I bring {item.en.toLowerCase()} into the US from China?</p>
+
+  <div class={`verdict ${label}`} data-testid="verdict">
+    <p class="state">{L.zh}</p>
+    <p class="state-en" lang="en">{L.en}</p>
+    <p>{item.why}</p>
+    <p class="must">{ALWAYS_DECLARE_ZH}。{ORIGIN_NOTE_ZH}。</p>
+  </div>
+
+  {item.tip && <p class="tip"><strong>建议：</strong>{item.tip}</p>}
+
+  <div class="row no-print">
+    <button class="btn primary" type="button" data-add={item.slug} aria-pressed="false">加入清单</button>
+    <a class="btn" href="/declare/">怎么申报</a>
+    <button class="btn" type="button" id="share">分享</button>
+  </div>
+  {item.alias.length > 0 && <p class="small muted">也叫：{item.alias.join('、')}</p>}
+
+  <Sources sources={item.sources} verified={item.verified} />
+
+  <section lang="en" aria-labelledby="en-h">
+    <h2 id="en-h">In English</h2>
+    <p><strong>{L.en}.</strong> {item.why_en}</p>
+    <p class="small">{ALWAYS_DECLARE_EN}. {ORIGIN_NOTE_EN}. Last checked {item.verified}. This is not legal advice; the CBP officer decides.</p>
+  </section>
+
+  <Affiliate />
+  <AdSlot slot="item" />
+
+  {related.length > 0 && (
+    <section>
+      <h2>同类还有</h2>
+      <ul class="results">{related.map((r) => <ItemCard item={r as any} />)}</ul>
+      <p><a href={`/c/${cat.key}/`}>看全部{cat.zh}</a></p>
+    </section>
+  )}
+
+  <Disclaimer />
+  <p class="small muted">最近核对 {item.verified}。规定变了？<a href={report} rel="noopener">报告变化</a></p>
+</Base>
+
+<script>
+  const btn = document.getElementById('share');
+  btn?.addEventListener('click', async () => {
+    const data = { title: document.title, url: location.href };
+    try {
+      if (navigator.share) await navigator.share(data);
+      else { await navigator.clipboard.writeText(location.href); btn.textContent = '链接已复制'; }
+    } catch { /* user cancelled */ }
+  });
+</script>

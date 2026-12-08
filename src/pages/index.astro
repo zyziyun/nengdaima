@@ -1,0 +1,147 @@
+---
+import Base from '../layouts/Base.astro';
+import ItemCard from '../components/ItemCard.astro';
+import Badge from '../components/Badge.astro';
+import Disclaimer from '../components/Disclaimer.astro';
+import AdSlot from '../components/AdSlot.astro';
+import data from '../data/items.json';
+import { SITE } from '../config/site';
+import { LABELS, ALWAYS_DECLARE_ZH, ORIGIN_NOTE_ZH, type Label } from '../lib/labels';
+
+const popular = ['pork-floss', 'egg-yolk-mooncake', 'chinese-sausage', 'tea-leaves', 'dried-shiitake', 'instant-noodles', 'latiao', 'egg-roll-cookie', 'beef-jerky', 'milk-powder', 'chenpi', 'fresh-fruit']
+  .map((s) => data.items.find((i) => i.slug === s)!)
+  .filter(Boolean);
+const hints = ['月饼', '肉松', '方便面', '茶叶', '中药', '水果'];
+const counts = Object.fromEntries(data.categories.map((c) => [c.key, data.items.filter((i) => i.cat === c.key).length]));
+const jsonld = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: `${SITE.nameZh} ${SITE.nameEn}`,
+  url: SITE.url + '/',
+  inLanguage: ['zh-CN', 'en'],
+  potentialAction: { '@type': 'SearchAction', target: `${SITE.url}/?q={search_term_string}`, 'query-input': 'required name=search_term_string' },
+};
+---
+<Base title="能带吗：从中国带吃的进美国，逐项查官方规定" description={`月饼、肉松、腊肠、茶叶、中药材能不能带进美国？${data.items.length} 种常见食品逐项给出结论和 USDA、CBP、FDA 官方原文。所有食品都必须申报。`} path="/" jsonld={jsonld}>
+  <h1>从中国带吃的进美国，能带吗？</h1>
+  <p class="lede">输入食品名，中文、拼音、英文都行。每一项都附官方原文链接。</p>
+
+  <form class="search" role="search" action="/" method="get" id="search-form">
+    <label for="q" class="sr-only">搜索食品</label>
+    <input id="q" name="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="比如 月饼、rousong、beef jerky" aria-describedby="search-status" aria-controls="results" />
+    <button type="button" class="clear" aria-label="清空" hidden>×</button>
+  </form>
+  <div class="hints" aria-label="常搜">
+    {hints.map((h) => <button type="button" data-hint={h}>{h}</button>)}
+  </div>
+  <div class="notice">
+    <span class="pill declare">{ALWAYS_DECLARE_ZH}</span>
+    <span class="pill">{ORIGIN_NOTE_ZH}</span>
+  </div>
+
+  <p id="search-status" class="muted small" aria-live="polite"></p>
+  <ul class="results" id="results" aria-label="搜索结果"></ul>
+  <div id="no-result" class="empty" hidden>
+    <p><span class="badge unknown">没查到</span> <strong>{LABELS.unknown.zh}</strong></p>
+    <p class="small">我们的清单里没有“<span id="miss-q"></span>”。我们不会猜。可以去官方工具查：植物类用 <a href="https://acir.aphis.usda.gov/s/" rel="noopener" target="_blank">APHIS ACIR</a>，肉蛋奶类用 <a href="https://efile.aphis.usda.gov/s/vs-permitting-assistant" rel="noopener" target="_blank">VS Permitting Assistant</a>。到了美国一律申报。</p>
+    <p class="small"><a id="miss-report" href={SITE.reportUrl} rel="noopener">告诉我们这个东西，我们查到官方规定后加进来</a></p>
+  </div>
+
+  <section id="browse">
+    <h2>四种结论</h2>
+    <ul class="legend">
+      {(Object.keys(LABELS) as Label[]).map((k) => (
+        <li><Badge label={k} /> <span>{LABELS[k].zh}</span></li>
+      ))}
+    </ul>
+    <p class="small muted">没有“可以带”这个结论。按 APHIS 和 CBP 的要求，所有农产品和食品入境都要申报，申报了就算被没收也不会罚款。</p>
+
+    <h2>大家最常问</h2>
+    <ul class="results">
+      {popular.map((i) => <ItemCard item={i as any} />)}
+    </ul>
+
+    <h2>按分类看</h2>
+    <ul class="cats">
+      {data.categories.map((c) => (
+        <li><a href={`/c/${c.key}/`}><span class="ic" aria-hidden="true">{c.icon}</span><span><span class="n">{c.zh}</span><span class="c">{counts[c.key]} 项</span></span></a></li>
+      ))}
+    </ul>
+
+    <h2>第一次申报？</h2>
+    <p>海关申报单第 11 题勾“Yes”，把食品放在好拿的地方，原包装别拆。<a href="/declare/">看完整申报步骤和罚款规定</a></p>
+  </section>
+
+  <AdSlot slot="home" />
+  <Disclaimer />
+</Base>
+
+<script>
+  import { search, type IndexRow } from '../lib/search';
+  const LABEL_SHORT: Record<string, string> = { ok: '通常放行', depends: '看情况', banned: '禁止', unknown: '没查到' };
+  const input = document.getElementById('q') as HTMLInputElement;
+  const clear = document.querySelector('.search .clear') as HTMLButtonElement;
+  const list = document.getElementById('results')!;
+  const status = document.getElementById('search-status')!;
+  const none = document.getElementById('no-result')!;
+  const browse = document.getElementById('browse')!;
+  const missQ = document.getElementById('miss-q')!;
+  const missReport = document.getElementById('miss-report') as HTMLAnchorElement;
+  let index: IndexRow[] | null = null;
+  let loading: Promise<IndexRow[]> | null = null;
+  let timer = 0;
+  let lastLogged = '';
+
+  const load = () => (loading ??= fetch('/search-index.json').then((r) => r.json()).then((d) => (index = d)));
+  const esc = (s: string) => s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!);
+
+  async function run(q: string, push = true) {
+    clear.hidden = !q;
+    const url = new URL(location.href);
+    if (q) url.searchParams.set('q', q); else url.searchParams.delete('q');
+    if (push) history.replaceState(null, '', url);
+    if (!q.trim()) {
+      list.innerHTML = '';
+      status.textContent = '';
+      none.hidden = true;
+      browse.hidden = false;
+      return;
+    }
+    const idx = index ?? (await load());
+    const hits = search(idx, q, 12);
+    browse.hidden = true;
+    if (!hits.length) {
+      list.innerHTML = '';
+      none.hidden = false;
+      missQ.textContent = q;
+      missReport.href = `${missReport.href.split('?')[0]}?title=${encodeURIComponent('新增食品：' + q)}`;
+      status.textContent = '没有找到匹配的食品';
+    } else {
+      none.hidden = true;
+      status.textContent = `找到 ${hits.length} 项`;
+      list.innerHTML = hits
+        .map(({ row }) => `<li class="card result"><div><a class="title" href="/item/${row.s}/">${esc(row.z)}</a><div class="en" lang="en">${esc(row.e)}</div></div><span class="badge ${row.l}">${LABEL_SHORT[row.l]}</span></li>`)
+        .join('');
+    }
+    const w = window as unknown as { plausible?: (n: string, o?: object) => void };
+    clearTimeout(timer);
+    timer = window.setTimeout(() => {
+      if (q !== lastLogged) { lastLogged = q; w.plausible?.(hits.length ? 'Search' : 'Search Miss', { props: { q: q.slice(0, 40) } }); }
+    }, 1500);
+  }
+
+  input.addEventListener('focus', load, { once: true });
+  input.addEventListener('input', () => run(input.value));
+  document.getElementById('search-form')!.addEventListener('submit', (e) => {
+    e.preventDefault();
+    run(input.value);
+    const first = list.querySelector<HTMLAnchorElement>('a.title');
+    if (first && list.children.length === 1) location.href = first.href;
+  });
+  clear.addEventListener('click', () => { input.value = ''; run(''); input.focus(); });
+  document.querySelectorAll<HTMLButtonElement>('[data-hint]').forEach((b) =>
+    b.addEventListener('click', () => { input.value = b.dataset.hint!; run(input.value); }),
+  );
+  const initial = new URL(location.href).searchParams.get('q');
+  if (initial) { input.value = initial; run(initial, false); }
+</script>
