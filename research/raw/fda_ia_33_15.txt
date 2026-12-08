@@ -1,0 +1,7 @@
+https://www.accessdata.fda.gov/cms_ia/importalert_105.html
+
+Captured 2026-12-08 through a reader fetch, because this host refuses plain curl.
+
+Import Alert # 33-15
+Published Date: 12/01/2026
+Detention Without Physical Examination of Mini-cup Gel and Jelly Candies of Firm Consistency that Present Risk of Choking
