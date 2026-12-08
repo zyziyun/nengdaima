@@ -190,7 +190,7 @@ export const es: Messages = {
     adsOn: 'Los anuncios los sirve Google AdSense, que puede usar cookies. Puedes desactivar los anuncios personalizados en la configuración de anuncios de Google.',
     adsOff: 'Por ahora no hay anuncios.',
     aff: 'El enlace al seguro de viaje es un enlace de afiliado. Al hacer clic, se aplica la política de privacidad de ese sitio.',
-    host: 'El sitio está alojado en Vercel, que guarda los registros de acceso habituales del servidor.',
+    host: 'El sitio está alojado en Cloudflare Pages, que guarda los registros de acceso habituales del servidor.',
   },
   disclaimer: {
     strong: 'Información general, no asesoría legal. El oficial de la aduana de EE. UU. decide.',

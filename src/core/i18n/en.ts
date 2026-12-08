@@ -190,7 +190,7 @@ export const en: Messages = {
     adsOn: 'Ads are served by Google AdSense, which may use cookies. You can turn off personalized ads in your Google ad settings.',
     adsOff: 'There are no ads at the moment.',
     aff: 'The travel insurance link is an affiliate link. After you click it, that site’s privacy policy applies.',
-    host: 'The site is hosted on Vercel, which keeps standard server access logs.',
+    host: 'The site is hosted on Cloudflare Pages, which keeps standard server access logs.',
   },
   disclaimer: {
     strong: 'General information, not legal advice. The officer at US customs decides.',

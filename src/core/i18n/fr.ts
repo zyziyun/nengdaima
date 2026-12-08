@@ -190,7 +190,7 @@ export const fr: Messages = {
     adsOn: 'Les publicités sont diffusées par Google AdSense, qui peut utiliser des cookies. Vous pouvez désactiver les annonces personnalisées dans vos paramètres publicitaires Google.',
     adsOff: 'Il n’y a pas de publicité pour le moment.',
     aff: 'Le lien vers l’assurance voyage est un lien d’affiliation. Une fois que vous cliquez, la politique de confidentialité de ce site s’applique.',
-    host: 'Le site est hébergé par Vercel, qui conserve les journaux d’accès serveur habituels.',
+    host: 'Le site est hébergé par Cloudflare Pages, qui conserve les journaux d’accès serveur habituels.',
   },
   disclaimer: {
     strong: 'Information générale, pas un conseil juridique. C’est l’agent de la douane américaine qui décide.',

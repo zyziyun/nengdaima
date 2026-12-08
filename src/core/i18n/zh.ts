@@ -190,7 +190,7 @@ export const zh = {
     adsOn: '页面上的广告由 Google AdSense 提供，Google 可能使用 cookie 投放广告，你可以在 Google 广告设置里关闭个性化广告。',
     adsOff: '目前没有广告。',
     aff: '旅行保险链接是推广链接，点击后由对方网站的隐私政策管理。',
-    host: '网站托管在 Vercel，服务器会记录常规访问日志。',
+    host: '网站托管在 Cloudflare Pages，服务器会记录常规访问日志。',
   },
   disclaimer: {
     strong: '信息参考，不构成法律意见，以美国海关现场为准。',
