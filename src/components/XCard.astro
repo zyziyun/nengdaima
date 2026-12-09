@@ -1,0 +1,51 @@
+---
+// Follow card for the owner's X account. Hidden on first paint; it appears a few seconds after a real result
+// is on screen. Floats in the bottom right corner on wide screens and sits inline at the end of the result on
+// phones, where a floating card would cover content and the tab bar.
+import { t, type Locale } from '../core/i18n';
+const { locale, trigger = 'load' } = Astro.props as { locale: Locale; trigger?: 'load' | 'result' };
+const x = t(locale).xcard;
+---
+<aside class="xcard no-print" id="xcard" hidden data-trigger={trigger} data-delay="4000" aria-labelledby="xcard-h" data-testid="xcard">
+  <button type="button" class="xcard-close" aria-label={x.close}>
+    <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" /></svg>
+  </button>
+  <div class="xcard-who">
+    <img src="/x-avatar.jpg" width="48" height="48" alt="" loading="lazy" decoding="async" />
+    <div>
+      <p class="xcard-name">@Wendy_YunZi</p>
+      <p class="xcard-bio" lang="en">Software engineer, for now</p>
+    </div>
+  </div>
+  <p class="xcard-h" id="xcard-h">{x.headline}</p>
+  <p class="xcard-body">{x.body}</p>
+  <a class="btn primary xcard-follow" href="https://x.com/Wendy_YunZi" target="_blank" rel="noopener" lang="en">
+    <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" /></svg>
+    <span>Follow @Wendy_YunZi</span>
+  </a>
+</aside>
+
+<script>
+  const KEY = 'xcard:dismissed';
+  const card = document.getElementById('xcard');
+  const store = {
+    get: () => { try { return localStorage.getItem(KEY); } catch { return '1'; } },
+    set: () => { try { localStorage.setItem(KEY, '1'); } catch { /* private mode: hide for this page only */ } },
+  };
+  if (card && !store.get()) {
+    const delay = Number(card.dataset.delay) || 4000;
+    let armed = false;
+    const show = () => {
+      if (store.get()) return;
+      card.hidden = false;
+      requestAnimationFrame(() => card.classList.add('in'));
+    };
+    const arm = () => { if (armed) return; armed = true; window.setTimeout(show, delay); };
+    const dismiss = () => { store.set(); card.hidden = true; };
+    card.querySelector('.xcard-close')!.addEventListener('click', dismiss);
+    card.querySelector('.xcard-follow')!.addEventListener('click', () => { store.set(); window.setTimeout(() => (card.hidden = true), 0); });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !card.hidden) dismiss(); });
+    if (card.dataset.trigger === 'load') arm();
+    else window.addEventListener('ndm:result', arm);
+  }
+</script>

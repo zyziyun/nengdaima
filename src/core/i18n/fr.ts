@@ -206,4 +206,5 @@ export const fr: Messages = {
   cny: { title: "Nouvel An chinois : quels produits rapporter de Chine aux États-Unis", description: "Saucisse, porc séché, porc effiloché, gâteau de riz, graines de tournesol, bonbons White Rabbit : {n} produits du Nouvel An chinois vérifiés un par un selon les règles officielles américaines.", h1: "Rapporter des produits du Nouvel An chinois ?", lede: "Les {n} produits que l’on rapporte le plus souvent après le Nouvel An chinois, classés par verdict.", banner: "Vous rentrez pour le Nouvel An chinois ? Voir la liste" },
   ads: { label: 'Annonce' },
   aff: { go: 'Voir', name: 'Assurance voyage', blurb: 'Bagage retardé, vol annulé : une assurance voyage prise avant le départ vous évite bien des soucis.', disclosure: 'Lien affilié : si vous achetez par ce lien, nous pouvons toucher une commission, sans surcoût pour vous.' },
+  xcard: { headline: 'Vous êtes tombé dessus par hasard. Le prochain, peut-être pas.', body: 'Je fais de petits outils gratuits comme celui-ci. Suivez-moi pour ne pas rater le prochain.', close: 'Fermer' },
 };

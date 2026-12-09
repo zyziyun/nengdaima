@@ -6,6 +6,7 @@ import Report from '../../../components/Report.astro';
 import Disclaimer from '../../../components/Disclaimer.astro';
 import AdSlot from '../../../components/AdSlot.astro';
 import Affiliate from '../../../components/Affiliate.astro';
+import XCard from '../../../components/XCard.astro';
 import { SITE } from '../../../config/site';
 import { LOCALES, t, fmt, localePath, type Locale } from '../../../core/i18n';
 import { ITEMS, CATEGORIES, itemText, labelOf, agenciesOf, type ItemRow } from '../../../core/items';
@@ -71,6 +72,7 @@ const jsonld = [
   {tx.alias.length > 0 && <p class="small muted">{fmt(m.item.alias, { list: tx.alias.join(m.meta.listSep) })}</p>}
 
   <Sources sources={item.sources} verified={item.verified} locale={locale} />
+  <XCard locale={locale} />
 
   <section lang={altLocale === 'zh' ? 'zh-CN' : 'en'} aria-labelledby="alt-h">
     <h2 id="alt-h">{m.item.altHeading}</h2>

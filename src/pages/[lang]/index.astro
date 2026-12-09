@@ -11,6 +11,7 @@ import { t, fmt, localePath, type Locale } from '../../core/i18n';
 import { ITEMS, CATEGORIES, POPULAR, bySlug, countIn } from '../../core/items';
 import { LABEL_KEYS } from '../../core/labels';
 import { langPaths, splitAt } from '../../lib/paths';
+import XCard from '../../components/XCard.astro';
 
 export const getStaticPaths = langPaths;
 const { locale } = Astro.props as { locale: Locale };
@@ -56,6 +57,7 @@ const client = { locale, labels: Object.fromEntries(LABEL_KEYS.map((k) => [k, m.
   <p id="hit-note" class="cat-note" hidden></p>
   <p id="search-status" class="muted small" aria-live="polite"></p>
   <ul class="results" id="results" aria-label={h.resultsLabel}></ul>
+  <XCard locale={locale} trigger="result" />
   <ItemCard locale={locale} template />
   <div id="no-result" class="empty" hidden>
     <p><span class="badge unknown">{m.labels.unknown.full}</span></p>
@@ -159,6 +161,7 @@ const client = { locale, labels: Object.fromEntries(LABEL_KEYS.map((k) => [k, m.
       none.hidden = true;
       status.textContent = fmt(C.found, { n: hits.length });
       list.replaceChildren(...hits.map((h) => row(h.row)));
+      window.dispatchEvent(new Event('ndm:result'));
     }
     const w = window as unknown as { plausible?: (n: string, o?: object) => void };
     clearTimeout(timer);

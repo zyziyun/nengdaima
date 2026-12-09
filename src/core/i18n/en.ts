@@ -206,4 +206,5 @@ export const en: Messages = {
   cny: { title: "Lunar New Year: which New Year foods can you bring from China to the US", description: "Sausage, cured pork, pork floss, rice cake, sunflower seeds, White Rabbit and more: {n} Lunar New Year foods checked one by one against official US rules.", h1: "Bringing Lunar New Year food back from China?", lede: "The {n} foods people most often pack after a Lunar New Year trip, grouped by verdict.", banner: "Going home for Lunar New Year? See the New Year food list" },
   ads: { label: 'Ad' },
   aff: { go: 'Have a look', name: 'Travel insurance', blurb: 'Delayed bags and cancelled flights happen. Travel insurance bought before you fly takes the stress out.', disclosure: 'This is an affiliate link. If you buy through it we may earn a commission at no extra cost to you.' },
+  xcard: { headline: 'You found this one by luck. The next one might not find you.', body: 'I build small free tools like this one. Follow along to catch the next.', close: 'Close' },
 };

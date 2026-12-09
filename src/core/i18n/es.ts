@@ -206,4 +206,5 @@ export const es: Messages = {
   cny: { title: "Año Nuevo chino: qué comida puedes llevar de China a EE. UU.", description: "Salchicha, cerdo curado, carne deshebrada, pastel de arroz, pipas de girasol, caramelos White Rabbit: {n} alimentos del Año Nuevo chino revisados uno por uno según las normas oficiales de EE. UU.", h1: "¿Llevar comida del Año Nuevo chino?", lede: "Los {n} alimentos que más se llevan después del Año Nuevo chino, agrupados por veredicto.", banner: "¿Vas a casa por el Año Nuevo chino? Mira la lista" },
   ads: { label: 'Anuncio' },
   aff: { go: 'Echar un vistazo', name: 'Seguro de viaje', blurb: 'Maletas demoradas o vuelos cancelados pasan. Un seguro de viaje contratado antes de salir te ahorra preocupaciones.', disclosure: 'Es un enlace de afiliado. Si compras a través de él, podemos recibir una comisión sin costo extra para ti.' },
+  xcard: { headline: 'Diste con esto por casualidad. Con el próximo, quizá no.', body: 'Hago herramientas pequeñas y gratuitas como esta. Sígueme para no perderte la próxima.', close: 'Cerrar' },
 };
